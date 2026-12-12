@@ -30,6 +30,7 @@ def _rates(group: pd.DataFrame) -> pd.Series:
         {
             "n": n,
             "accuracy": group["is_correct"].mean(),
+            "accuracy_strict": group["is_correct_strict"].mean() if "is_correct_strict" in group else np.nan,
             "hallucination_rate": hallucinated / n if n else np.nan,
             "abstention_rate": group["is_abstention"].mean(),
             "hallucination_rate_when_answering": hallucinated / answered if answered else np.nan,

@@ -45,6 +45,22 @@ def select_device() -> str:
     return "cpu"
 
 
+def resolve_model_path(model_name: str) -> str:
+    """Use a manually downloaded copy in models/<model-name>/ if it exists.
+
+    Example: Qwen/Qwen2.5-1.5B-Instruct -> models/Qwen2.5-1.5B-Instruct/
+    (must contain config.json, the tokenizer files and model.safetensors).
+    Otherwise the model is downloaded from the Hugging Face Hub.
+    """
+    from .config import REPO_ROOT
+
+    local_dir = REPO_ROOT / "models" / model_slug(model_name)
+    if (local_dir / "config.json").exists() and any(local_dir.glob("*.safetensors")):
+        print(f"Using local model files from {local_dir}")
+        return str(local_dir)
+    return model_name
+
+
 def load_model(model_name: str, device: Optional[str] = None):
     """Load tokenizer and model. Half precision on GPU/MPS halves the memory use."""
     import torch
@@ -52,6 +68,7 @@ def load_model(model_name: str, device: Optional[str] = None):
 
     device = device or select_device()
     dtype = torch.float16 if device in ("cuda", "mps") else torch.float32
+    model_name = resolve_model_path(model_name)
 
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     tokenizer.padding_side = "left"  # decoder-only models must be padded on the left
