@@ -1,0 +1,601 @@
+qid,dataset,question,answers,relation,popularity
+popqa-5843852,popqa,Who was the director of Style?,"[""Raghava Lawrence"", ""Lawrence""]",director,3643.0
+popqa-1757186,popqa,Who is the father of Julia the Elder?,"[""Augustus"", ""Caesar Augustus"", ""Gaius Julius Caesar"", ""Gaius Julius Caesar Augustus"", ""Gaius Octavius Thurinus"", ""Emperor of Rome Octavius Caesar"", ""Emperor of Rome Augustus"", ""Emperor of Rome Octavian"", ""Emperor of Rome Gaius Julius Caesar Octavianus"", ""Octavian"", ""Imperator Gaius Julius Caesar Octavianus Divi Filius Augustus"", ""Gaius Octavius"", ""Gaius Octavian"", ""Caesar Octavianus"", ""Octavianus"", ""Gaius Julius Caesar Octavianus Augustus"", ""Gaius Julius Caesar Octavianus"", ""Gaius Octavius Caepias"", ""Augustus Caesar"", ""Octavius Caesar""]",father,18207.0
+popqa-2335818,popqa,What sport does Gridiron Australia play?,"[""American football"", ""gridiron football"", ""\ud83c\udfc8"", ""football"", ""American rules football""]",sport,628.0
+popqa-152871,popqa,In what country is Neau?,"[""France"", ""fr"", ""R\u00e9publique fran\u00e7aise"", ""La France"", ""Republic of France"", ""French Republic"", ""FRA"", ""the Hexagon""]",country,101.0
+popqa-621561,popqa,Who was the producer of Man of the Year?,"[""Barry Levinson""]",producer,6709.0
+popqa-3237207,popqa,Who was the screenwriter for After Hours?,"[""Halsted Sullivan"", ""Warren Lieberstein"", ""Warren Keith Lieberstein""]",screenwriter,3042.0
+popqa-905814,popqa,Who was the producer of 2 On?,"[""Jon Redwine"", ""Mustard"", ""Dijon Isaiah McFarlane"", ""Dijon McFarlane"", ""DJ Mustard""]",producer,4443.0
+popqa-2114057,popqa,Who was the director of Action?,"[""John Ford"", ""Jack Ford"", ""John Martin Feeney""]",director,256.0
+popqa-5959348,popqa,Who was the producer of The Test?,"[""Harry S. Webb""]",producer,88.0
+popqa-3467034,popqa,What color is Rosa 'Ingrid Bergman'?,"[""red"", ""red color""]",color,541.0
+popqa-398906,popqa,Who was the producer of Super?,"[""Akkineni Nagarjuna"", ""Nagarjuna Akkineni"", ""Nagarjuna"", ""Akkineni Nagarjuna Rao""]",producer,6570.0
+popqa-5624764,popqa,In what city was Rolland Golden born?,"[""New Orleans"", ""NOLA"", ""New Orleans, Louisiana"", ""New Orleans, LA"", ""The Big Easy"", ""Crescent City""]",place of birth,142.0
+popqa-2334482,popqa,Who is the author of Eldest?,"[""Christopher Paolini"", ""Christopher James Paolini""]",author,4519.0
+popqa-4329724,popqa,Who was the composer of Happy New Year?,"[""Cole Porter"", ""Cole Albert Porter""]",composer,165.0
+popqa-503136,popqa,What genre is Prom?,"[""romance film"", ""romance genre"", ""romantic film"", ""comedy-drama"", ""dramedy"", ""comedic drama"", ""tragicomedy"", ""seriocomedy"", ""comedy drama"", ""dramatic comedy"", ""Comedy-drama, dramedy""]",genre,6623.0
+popqa-4673212,popqa,Who was the director of Ji?,"[""N. Lingusamy""]",director,2909.0
+popqa-6549760,popqa,What is the capital of Eritrea?,"[""Asmara"", ""Asmera""]",capital,129272.0
+popqa-3061785,popqa,What is Alex Reid's occupation?,"[""actor"", ""actress"", ""actors"", ""actresses""]",occupation,8236.0
+popqa-5536574,popqa,Who was the director of The Fan?,"[""Otto Preminger"", ""Otto L. Preminger""]",director,667.0
+popqa-4727928,popqa,What sport does John Muse play?,"[""polo"", ""equestrian polo""]",sport,1534.0
+popqa-111819,popqa,Who was the screenwriter for Student?,"[""Darezhan Omirbaev""]",screenwriter,199.0
+popqa-755565,popqa,In what country is Sueca?,"[""Spain"", ""Espa\u00f1a"", ""Kingdom of Spain"", ""ES"", ""ESP""]",country,324.0
+popqa-805475,popqa,Who was the composer of Queen?,"[""Amit Trivedi""]",composer,10356.0
+popqa-6340427,popqa,What is Alexandria the capital of?,"[""Alexandria Governorate"", ""al-Iskandariyya"", ""Governorate of Alexandria""]",capital of,74284.0
+popqa-4111969,popqa,What sport does First division play?,"[""baseball"", ""America's pastime"", ""\u26be""]",sport,371.0
+popqa-2190379,popqa,"In what country is Barice, Donji Vakuf?","[""Bosnia and Herzegovina"", ""Bosnia-Herzegovina"", ""Bosnia"", ""BiH"", ""Bosnia & Herzegovina"", ""B&H"", ""\ud83c\udde7\ud83c\udde6"", ""ba""]",country,44.0
+popqa-185033,popqa,What genre is Push?,"[""thriller"", ""suspense"", ""thriller television program"", ""thriller TV program"", ""thriller television show"", ""thriller TV show"", ""suspense television program"", ""suspense TV program"", ""suspense television show"", ""suspense TV show"", ""science fiction film"", ""sci-fi film"", ""science fiction movie"", ""sci-fi movie"", ""scifi film"", ""scifi movie"", ""sci fi film"", ""sci fi movie"", ""scifi-film"", ""scifi""]",genre,20295.0
+popqa-1441334,popqa,Who is the author of New Testament?,"[""Luke the Evangelist"", ""Saint Luke"", ""Luke"", ""Lukas"", ""Lucanus"", ""Peter"", ""Saint Peter"", ""Simon Peter"", ""Shimon"", ""Simeon"", ""Simon"", ""Petrus"", ""Peter the Apostle"", ""Pope Peter"", ""Saint Peter the Apostle"", ""Matthew the Apostle"", ""Saint Matthew"", ""Matthew"", ""Matthew the Evangelist"", ""James, son of Alphaeus"", ""James the Less"", ""James the Lesser"", ""Paul"", ""Paul the Apostle"", ""Paul of Tarsus"", ""Saint Paul"", ""St. Paul"", ""St Paul"", ""Saul"", ""Saul of Tarsus"", ""The Apostle Paul"", ""Paulus"", ""Saint Paulus"", ""Paulus von Tarsus"", ""of Tarsus, the Apostle, Saint Paul"", ""the Apostle, Saint Paul"", ""Saint Paul the Apostle"", ""Apostle Paul""]",author,76533.0
+popqa-670165,popqa,What genre is The Demon?,"[""slasher film"", ""slasher movie"", ""slasher""]",genre,528.0
+popqa-2729308,popqa,Who is the author of Message to Adolf?,"[""Osamu Tezuka"", ""Tezuka Osamu""]",author,1881.0
+popqa-3800204,popqa,What genre is Crew?,"[""funk rock""]",genre,154.0
+popqa-285278,popqa,Who was the producer of The Rink?,"[""Charlie Chaplin"", ""Charles Spencer Chaplin"", ""Charles Chaplin"", ""Sir Charles Spencer Chaplin""]",producer,726.0
+popqa-2277386,popqa,"Who was the composer of Das neugeborne Kindelein, BWV 122?","[""Johann Sebastian Bach"", ""Bach"", ""J.S. Bach"", ""J. S. Bach"", ""J S Bach""]",composer,153.0
+popqa-5717624,popqa,In what country is Selkirk Generating Station?,"[""Canada"", ""Dominion of Canada"", ""British North America"", ""CAN"", ""CA"", ""Can.""]",country,91.0
+popqa-3017758,popqa,Who was the screenwriter for The Innocent?,"[""Ian McEwan"", ""Ian Russell McEwan""]",screenwriter,1922.0
+popqa-2923694,popqa,Who was the screenwriter for Seven Songs for Malcolm X?,"[""John Akomfrah""]",screenwriter,229.0
+popqa-2487104,popqa,Who is the author of K?,"[""Kylie Minogue"", ""Kylie Ann Minogue""]",author,112.0
+popqa-5358173,popqa,What is Otto Frankel's occupation?,"[""geneticist""]",occupation,220.0
+popqa-3550407,popqa,"In what country is Borzymy, Kolno County?","[""Poland"", ""POL"", ""Republic of Poland"", ""PL"", ""Polska""]",country,56.0
+popqa-4249065,popqa,Who is the father of Gladys Eleanor Guggenheim?,"[""Daniel Guggenheim""]",father,287.0
+popqa-2780416,popqa,Who was the composer of Delta?,"[""Rob Hubbard"", ""John York""]",composer,230.0
+popqa-1808330,popqa,Who is the author of Mechanics?,"[""Aristotle"", ""Aristoteles"", ""Aristotelis""]",author,410.0
+popqa-4443973,popqa,Who was the screenwriter for Little Man?,"[""Keenen Ivory Wayans"", ""Keenen Ivory Desuma Wayans Sr."", ""Keenen Ivory Desuma Wayans""]",screenwriter,17771.0
+popqa-6098405,popqa,Who was the director of Venetian Bird?,"[""Ralph Thomas"", ""Ralph Philip Thomas""]",director,510.0
+popqa-5282041,popqa,Who was the director of News Night 2.0?,"[""Alex Graves"", ""Alexander Graves"", ""Alexander John Graves""]",director,237.0
+popqa-4781423,popqa,What is the capital of Meissen District?,"[""Meissen"", ""Mei\u00dfen""]",capital,332.0
+popqa-3718761,popqa,Who was the producer of Saptapadi?,"[""Uttam Kumar"", ""Arun Kumar Chatterjee"", ""\u200eUttam Guru; Mahanayak""]",producer,1832.0
+popqa-1093167,popqa,What is the religion of Jewish Theological Seminary of America?,"[""Judaism"", ""Jewish"", ""Jewish religion""]",religion,3209.0
+popqa-2181704,popqa,What is Atsushi Kaneko's occupation?,"[""mangaka"", ""manga artist""]",occupation,387.0
+popqa-1566943,popqa,In what city was Yuriy Vernydub born?,"[""Zhytomyr"", ""Zhitomir"", ""\u017dyt\u00f3myr"", ""\u017dit\u00f3mir"", ""\u017bytomierz"", ""\u017ditomir""]",place of birth,7397.0
+popqa-601728,popqa,Who was the producer of Fundamental?,"[""Trevor Horn"", ""Trevor Charles Horn""]",producer,1714.0
+popqa-1182127,popqa,Who is the author of I'll Be There?,"[""Iris Rainer Dart""]",author,520.0
+popqa-5341182,popqa,Who was the producer of Onaayum Aattukkuttiyum?,"[""Mysskin"", ""Myshkin""]",producer,5239.0
+popqa-1208048,popqa,What sport does Eran Biton play?,"[""association football"", ""football"", ""soccer""]",sport,257.0
+popqa-2173537,popqa,Who is the mother of Alessandra Mussolini?,"[""Anna Maria Villani Scicolone"", ""Maria Scicolone"", ""Maria Villani Scicolone""]",mother,70267.0
+popqa-3423860,popqa,Who was the screenwriter for Thirst?,"[""Park Chan-wook"", ""Chan-wook Park"", ""Park Chan-uk""]",screenwriter,19873.0
+popqa-6126841,popqa,In what country is WLRA?,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",country,203.0
+popqa-2837000,popqa,Who was the producer of Hot Water?,"[""Harold Lloyd"", ""Harold Clayton Lloyd"", ""Harold Clayton Lloyd, Sr.""]",producer,291.0
+popqa-3878768,popqa,Who was the producer of Day After Day?,"[""George Harrison"", ""The Quiet Beatle"", ""Nelson Wilbury"", ""00013482508 IPI""]",producer,3559.0
+popqa-85538,popqa,Who is the author of Max?,"[""Barbro Lindgren""]",author,81.0
+popqa-1038213,popqa,Who was the producer of Into the Sun?,"[""Steven Seagal"", ""Steven Frederic Seagal"", ""Steven Frederick Seagal""]",producer,1878.0
+popqa-493880,popqa,Who was the director of Inspector Pink Dragon?,"[""Gordon Chan""]",director,146.0
+popqa-3238609,popqa,What genre is Agboola Shadare?,"[""smooth jazz""]",genre,134.0
+popqa-4371247,popqa,Who was the screenwriter for The Good Night?,"[""Jake Paltrow"", ""Jacob Danner Paltrow""]",screenwriter,2038.0
+popqa-5312652,popqa,What genre is Notch?,"[""reggae"", ""reggae music""]",genre,1271.0
+popqa-6192469,popqa,What genre is William Michael Rooke?,"[""opera"", ""lyric drama"", ""European opera"", ""Western classical opera""]",genre,114.0
+popqa-3689415,popqa,What is Charles Harrison's occupation?,"[""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",occupation,51.0
+popqa-2669469,popqa,Who was the screenwriter for Tanu Weds Manu?,"[""Himanshu Sharma""]",screenwriter,14269.0
+popqa-6366281,popqa,"Who is the mother of Constantine I, King of Armenia?","[""Keran, Queen of Armenia""]",mother,161.0
+popqa-993118,popqa,Who was the screenwriter for No Tears for the Dead?,"[""Lee Jeong-beom""]",screenwriter,2827.0
+popqa-5584852,popqa,What genre is Rides?,"[""reality television"", ""reality TV"", ""reality television program"", ""reality TV program"", ""reality television show"", ""television reality program"", ""television reality show"", ""TV reality program"", ""TV reality show""]",genre,214.0
+popqa-2680672,popqa,Who was the director of Time and Tide?,"[""Tsui Hark""]",director,1479.0
+popqa-606374,popqa,What genre is Crush?,"[""thriller"", ""suspense"", ""thriller television program"", ""thriller TV program"", ""thriller television show"", ""thriller TV show"", ""suspense television program"", ""suspense TV program"", ""suspense television show"", ""suspense TV show""]",genre,3426.0
+popqa-1816280,popqa,Who was the producer of Normal?,"[""Carl Bessai""]",producer,3636.0
+popqa-1652607,popqa,Who was the screenwriter for Insheeption?,"[""Trey Parker"", ""Randolph Severn Parker"", ""Randolph Parker"", ""Randolph Severn Parker III""]",screenwriter,1642.0
+popqa-6302842,popqa,Who was the screenwriter for U Turn?,"[""John Ridley""]",screenwriter,9785.0
+popqa-4900350,popqa,Who is the author of LETTERS?,"[""John Barth"", ""John Simmons Barth""]",author,499.0
+popqa-268976,popqa,Who is the father of Remco Campert?,"[""Jan Campert"", ""Jan Remco Theodoor Campert""]",father,408.0
+popqa-1781815,popqa,Who was the screenwriter for Solo Sunny?,"[""Wolfgang Kohlhaase""]",screenwriter,317.0
+popqa-1683089,popqa,Who is the author of LinkedIn?,"[""Reid Hoffman"", ""Reid Garrett Hoffman"", ""Reid G. Hoffman""]",author,278148.0
+popqa-2867800,popqa,What genre is Light?,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sciencefiction""]",genre,1161.0
+popqa-1237971,popqa,Who was the director of Middle of the Night?,"[""Delbert Mann"", ""Delbert Martin Mann, Jr.""]",director,1112.0
+popqa-4265255,popqa,What is Henk Bleker's occupation?,"[""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",occupation,139.0
+popqa-4331173,popqa,Who was the composer of Hard to Say?,"[""Dan Fogelberg"", ""Daniel Grayling Fogelberg""]",composer,920.0
+popqa-561379,popqa,Who is the author of Yellow?,"[""Makoto Tateno""]",author,188.0
+popqa-1141199,popqa,Who was the composer of Piano Trio?,"[""Claude Debussy"", ""Claud Debussy"", ""Debussy"", ""Claude Achille Debussy"", ""Achille Claude Debussy"", ""C. Debussy"", ""Claude-Achille Debussy"", ""Achille-Claude"", ""Achille-Claude Debussy""]",composer,390.0
+popqa-2198171,popqa,Who was the screenwriter for Believe in Me?,"[""Israel Horovitz""]",screenwriter,284.0
+popqa-6025553,popqa,"Who is the author of Tough, Tough Toys for Tough, Tough Boys?","[""Will Self"", ""William Woodard Self""]",author,174.0
+popqa-650179,popqa,What is Gaziza Zhubanova's occupation?,"[""composer""]",occupation,128.0
+popqa-468395,popqa,Who is the father of Louis?,"[""Rorgon I, Count of Maine""]",father,72.0
+popqa-589254,popqa,Who was the screenwriter for The Blade?,"[""Tsui Hark""]",screenwriter,2592.0
+popqa-1327142,popqa,What sport does 1995–96 Norwich City F.C. season play?,"[""association football"", ""football"", ""soccer""]",sport,280.0
+popqa-4290975,popqa,Who was the screenwriter for Growing Up?,"[""Hou Hsiao-Hsien"", ""Hou Xiaoxian"", ""Hou Hsiao Hsen""]",screenwriter,288.0
+popqa-689074,popqa,Who was the producer of Son of God?,"[""Roma Downey""]",producer,7085.0
+popqa-1405876,popqa,In what country is Ch'uch'u Apachita?,"[""Bolivia"", ""Plurinational State of Bolivia"", ""bo"", ""bol"", ""\ud83c\udde7\ud83c\uddf4"", ""Republic of Bolivia"", ""Bolivia (Plurinational State of)""]",country,53.0
+popqa-6159701,popqa,Who was the producer of Western Jamboree?,"[""Smiley Burnette"", ""Lester Alvin Burnett"", ""Gene Autry"", ""Orvon Grover Autry"", ""Orvon Gene Autry"", ""Jean Rouverol"", ""Jean Rouverol Butler""]",producer,129.0
+popqa-2590251,popqa,Who was the producer of Black and White?,"[""Nik Powell""]",producer,905.0
+popqa-5990053,popqa,Who was the producer of Thursday Afternoon?,"[""Brian Eno"", ""Eno"", ""Brian Peter George Eno"", ""Brian Peter George St John le Baptiste de la Salle Eno""]",producer,1301.0
+popqa-6308524,popqa,Who was the director of Parents?,"[""Bob Balaban"", ""Robert Elmer \""Bob\"" Balaban"", ""Robert Elmer Balaban""]",director,10368.0
+popqa-325841,popqa,In what city was John of Garland born?,"[""England""]",place of birth,293.0
+popqa-1367376,popqa,What genre is Zipper?,"[""political thriller""]",genre,2557.0
+popqa-3987120,popqa,In what city was Edgar Manas born?,"[""Istanbul"", ""\u0130stanbul""]",place of birth,434.0
+popqa-5315051,popqa,Who is the father of Now What?,"[""Chance Play""]",father,59.0
+popqa-312966,popqa,Who was the screenwriter for La Notte?,"[""Michelangelo Antonioni"", ""An-tung-ni-ao-ni""]",screenwriter,4701.0
+popqa-2385440,popqa,Who is the father of Goldust?,"[""Dusty Rhodes"", ""The American Dream"", ""Virgil Riley Runnels"", ""Virgil Runnels""]",father,51174.0
+popqa-5965529,popqa,What genre is The Wood?,"[""romantic comedy"", ""romedy"", ""romcom""]",genre,6989.0
+popqa-1820354,popqa,Who was the screenwriter for Stories of Lost Souls?,"[""Deborra-Lee Furness""]",screenwriter,934.0
+popqa-4315768,popqa,In what country is Habit?,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",country,72.0
+popqa-3195572,popqa,Who was the producer of A Christmas Story 2?,"[""Brian Levant"", ""Brian Michael Levant""]",producer,3220.0
+popqa-5459792,popqa,Who is the author of Places I Never Meant to Be?,"[""Judy Blume"", ""Judith Blume"", ""Judith Sussman""]",author,362.0
+popqa-1576553,popqa,What is Aim's occupation?,"[""disc jockey"", ""DJ"", ""dee jay"", ""D.J."", ""disk jockey"", ""dee-jay"", ""deejay"", ""disquaire"", ""discaire""]",occupation,1155.0
+popqa-5489994,popqa,What is the religion of Mark Twain?,"[""atheism"", ""unbelief""]",religion,146014.0
+popqa-4591787,popqa,What is the capital of Murray Shire?,"[""Mathoura"", ""Mathoura, New South Wales"", ""Mathoura, New South Wales, Australia""]",capital,211.0
+popqa-4280000,popqa,What genre is Peter Paul Rubens?,"[""landscape art"", ""landscape painting"", ""landscape"", ""history painting"", ""historical painting"", ""historical art""]",genre,31008.0
+popqa-2155451,popqa,What is Michael Jackson's occupation?,"[""record producer"", ""music producer"", ""beatboxing"", ""Human beat box"", ""film director"", ""movie director"", ""director"", ""motion picture director"", ""screenwriter"", ""scenarist"", ""writer"", ""screen writer"", ""script writer"", ""scriptwriter"", ""actor"", ""actress"", ""actors"", ""actresses"", ""composer"", ""businessperson"", ""business person"", ""dealer"", ""businesswoman"", ""business man"", ""business woman"", ""businessman"", ""singer-songwriter"", ""singer songwriter"", ""singer/songwriter"", ""singersongwriter"", ""poet"", ""poetess"", ""bard"", ""musician"", ""musical artist"", ""songwriter"", ""song writer""]",occupation,753723.0
+popqa-3047606,popqa,Who was the director of Passport?,"[""Georgiy Daneliya"", ""Georgy Nikolayevich Daneliya"", ""Georgiy Nikolayevich Daneliya""]",director,382.0
+popqa-2490193,popqa,What genre is Good Times?,"[""musical film"", ""musical movie""]",genre,1498.0
+popqa-2085702,popqa,Who was the producer of The King and I?,"[""Charles Brackett"", ""Charles William Brackett""]",producer,29613.0
+popqa-1945024,popqa,Who was the producer of Viruddh... Family Comes First?,"[""Amitabh Bachchan"", ""Big B""]",producer,2970.0
+popqa-5584661,popqa,Who was the composer of Ride?,"[""Vedala Hemachandra""]",composer,2761.0
+popqa-4482534,popqa,In what city was Antoine Richard born?,"[""Fontainebleau"", ""Fontaine-la-Montagne"", ""Fontaine-le-Vallon""]",place of birth,143.0
+popqa-1227698,popqa,Who was the producer of Kiss?,"[""Andy Warhol"", ""Andrew Warhola"", ""Andrew Warhol"", ""Drella"", ""Andrej Varchol"", ""Andrej Warhol""]",producer,1023.0
+popqa-6305221,popqa,Who is the author of More Than Human?,"[""Theodore Sturgeon"", ""E. Waldo Hunter"", ""Edward Hamilton Waldo"", ""Ted Sturgeon""]",author,2312.0
+popqa-6493916,popqa,In what country is Ava?,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",country,1376.0
+popqa-778964,popqa,In what country is Husainid Dynasty?,"[""Tunisia"", ""Republic of Tunisia"", ""Tunisian Republic"", ""tn"", ""\ud83c\uddf9\ud83c\uddf3"", ""TUN""]",country,1204.0
+popqa-2381396,popqa,What is Melbourne the capital of?,"[""Victoria"", ""VIC"", ""Victoria, Australia"", ""State of Victoria"", ""State of VIC"", ""Vic.""]",capital of,115941.0
+popqa-5812793,popqa,Who is the author of Stand By Your Screen?,"[""Roy Minton""]",author,58.0
+popqa-4760447,popqa,What is Judith Rakers's occupation?,"[""journalist"", ""journo"", ""journalists"", ""television presenter"", ""host"", ""hostess"", ""TV host"", ""television host"", ""TV presenter"", ""TV anchor"", ""television anchor""]",occupation,1118.0
+popqa-3888188,popqa,Who was the director of Space Seed?,"[""Marc Daniels"", ""Danny Marcus""]",director,6497.0
+popqa-1657474,popqa,Who is the father of Wayne Gretzky?,"[""Walter Gretzky""]",father,210751.0
+popqa-1138488,popqa,Who was the composer of In Summer?,"[""Robert Lopez"", ""Robert Joseph Lopez"", ""Kristen Anderson-Lopez"", ""Kristen Anderson"", ""Kristen Jane Anderson""]",composer,536.0
+popqa-6101642,popqa,Who was the producer of Vessel of Wrath?,"[""Charles Laughton"", ""Laughton"", ""Erich Pommer""]",producer,235.0
+popqa-5156801,popqa,What is the religion of Humbert of Silva Candida?,"[""Catholic Church"", ""Roman Catholic Church"", ""Church"", ""Roman Apostolic Catholic Church""]",religion,725.0
+popqa-6290198,popqa,Who is the father of Princess Tōchi?,"[""Temmu"", ""Emperor Temmu"", ""Tenmu-tenn\u014d"", ""Tenmu"", ""Emperor Tenmu""]",father,330.0
+popqa-2108675,popqa,What genre is Modern Talking?,"[""synth-pop"", ""synthesizer pop"", ""techno-pop"", ""synthpop""]",genre,28763.0
+popqa-2088053,popqa,What sport does Mr. Olympia play?,"[""bodybuilding"", ""body building"", ""body-building""]",sport,316448.0
+popqa-243029,popqa,Who was the producer of The Tomb?,"[""Fred Olen Ray"", ""Fabulous Freddie Valentine""]",producer,878.0
+popqa-2250993,popqa,What is Yannis Ritsos's occupation?,"[""poet"", ""poetess"", ""bard""]",occupation,1534.0
+popqa-74884,popqa,What genre is Celebration?,"[""rock music"", ""rock and roll"", ""rock""]",genre,620.0
+popqa-2480274,popqa,Who was the producer of All Because of You?,"[""Butch Walker""]",producer,114.0
+popqa-5725044,popqa,In what city was Sevil Atasoy born?,"[""Istanbul"", ""\u0130stanbul""]",place of birth,234.0
+popqa-5420456,popqa,Who was the producer of Periya Kudumbam?,"[""Ravi Shankar"", ""Pandit Ravi Shankar"", ""Robindro Shaunkor Chowdhury""]",producer,1138.0
+popqa-2551213,popqa,Who is the author of Pan?,"[""Knut Hamsun"", ""Knut Pedersen Hamsun"", ""Hamsun""]",author,1154.0
+popqa-285881,popqa,Who is the author of Britannicus?,"[""Jean Racine"", ""Jean Baptiste Racine"", ""Jean-Baptiste Racine""]",author,684.0
+popqa-1446642,popqa,What is Rodrigo Cortés's occupation?,"[""film director"", ""movie director"", ""director"", ""motion picture director"", ""screenwriter"", ""scenarist"", ""writer"", ""screen writer"", ""script writer"", ""scriptwriter""]",occupation,1894.0
+popqa-1504893,popqa,Who was the composer of The O.C.?,"[""Christopher Tyng""]",composer,69564.0
+popqa-666358,popqa,Who was the producer of Posse?,"[""Kirk Douglas"", ""Issur Danielovitch"", ""Izzy Demsky"", ""Isador Demsky"", ""Issur Danielovich""]",producer,1254.0
+popqa-4739577,popqa,Who was the director of Low Life?,"[""Im Kwon-taek""]",director,445.0
+popqa-2665068,popqa,Who was the producer of Images?,"[""Lucio Battisti""]",producer,149.0
+popqa-1941,popqa,What is Hallsberg the capital of?,"[""Hallsberg Municipality"", ""Hallsbergs kommun""]",capital of,326.0
+popqa-1909249,popqa,What genre is The Awakening?,"[""horror film"", ""horror movie""]",genre,24807.0
+popqa-540848,popqa,Who was the director of Tattoo?,"[""Johannes Schaaf""]",director,186.0
+popqa-1085889,popqa,Who was the director of The Den?,"[""Zachary Donohue""]",director,3870.0
+popqa-3654180,popqa,Who was the screenwriter for Cash?,"[""Ben Elton"", ""Benjamin Charles Elton"", ""Rik Mayall"", ""Richard Michael Mayall"", ""Lise Mayer""]",screenwriter,926.0
+popqa-4767525,popqa,Who is the author of Gerald's Game?,"[""Stephen King"", ""Stephen Edwin King"", ""Richard Bachman"", ""John Swithen""]",author,17670.0
+popqa-632385,popqa,"Who was the director of Honey, We Shrunk Ourselves?","[""Dean Cundey"", ""Dean Raymond Cundey""]",director,9886.0
+popqa-329810,popqa,Who was the screenwriter for A Double Life?,"[""Garson Kanin"", ""Ruth Gordon"", ""Ruth Gordon Jones""]",screenwriter,2247.0
+popqa-5945781,popqa,Who was the screenwriter for The Only Way?,"[""Charles Dickens"", ""Dickens"", ""C.Dickens"", ""Charles John Huffam Dickens"", ""Boz""]",screenwriter,252.0
+popqa-1001163,popqa,Who is the author of Me Talk Pretty One Day?,"[""David Sedaris"", ""David Raymond Sedaris""]",author,5614.0
+popqa-3479252,popqa,Who was the director of Between God?,"[""Marino Girolami""]",director,269.0
+popqa-1562438,popqa,In what country is Marshall?,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",country,4077.0
+popqa-1887723,popqa,Who was the composer of Christmas Eve?,"[""Nikolai Rimsky-Korsakov"", ""Nikolai Andreyevich Rimsky-Korsakov"", ""Nikolai Rimsky-Korsakoff"", ""Nikolai Andreyevich Rimsky-Korsakoff"", ""Rimsky-Korsakov"", ""Rimsky-Korsakoff"", ""N. Rimsky\u2010Korsakoff"", ""Nikolay Rimsky-Korsakov"", ""Nikolay Rimskiy-Korsakov""]",composer,553.0
+popqa-4741585,popqa,What is John Williams Tobey's occupation?,"[""architect""]",occupation,89.0
+popqa-6388189,popqa,What sport does Mark Jonas play?,"[""association football"", ""football"", ""soccer""]",sport,141.0
+popqa-4915538,popqa,In what city was Karl-Hans Riehm born?,"[""Konz""]",place of birth,108.0
+popqa-5026333,popqa,Who was the composer of Lovely?,"[""Anoop Rubens"", ""Anup Rubens"", ""Anup"", ""Enoch Rubens""]",composer,1592.0
+popqa-588420,popqa,Who was the producer of The Incredible Burt Wonderstone?,"[""Chris Bender"", ""Steve Carell"", ""Steven John \""Steve\"" Carell"", ""Steven John Carell""]",producer,10114.0
+popqa-671587,popqa,Who was the director of Chef?,"[""Jon Favreau"", ""Jonathan Favreau"", ""Jonathan Kolia Favreau""]",director,41346.0
+popqa-6533971,popqa,Who was the director of Cut?,"[""Kimble Rendall""]",director,1250.0
+popqa-1068785,popqa,Who is the author of The Culture of Collaboration?,"[""Evan Rosen""]",author,89.0
+popqa-569345,popqa,In what country is The Met?,"[""Thailand"", ""Kingdom of Thailand"", ""th"", ""Siam"", ""\ud83c\uddf9\ud83c\udded"", ""Land of Smiles"", ""THA""]",country,223.0
+popqa-4628474,popqa,Who was the screenwriter for Anything Else?,"[""Woody Allen"", ""Allan Stewart Konigsberg"", ""Allen Stewart Konigsberg"", ""Heywood Allen""]",screenwriter,3897.0
+popqa-6415231,popqa,Who was the producer of Revenge?,"[""Kevin Costner"", ""Kevin Michael Costner""]",producer,13703.0
+popqa-2197943,popqa,In what city was Belarmino Mario Chipongue born?,"[""Lubango""]",place of birth,50.0
+popqa-2982700,popqa,Who is the author of Jack?,"[""John Farnham"", ""John Peter Farnham""]",author,185.0
+popqa-55383,popqa,What is the religion of Seventh-day Adventist Church?,"[""Christianity"", ""Christian faith""]",religion,95550.0
+popqa-284236,popqa,Who was the screenwriter for The Circle?,"[""Jafar Panahi""]",screenwriter,1505.0
+popqa-5046496,popqa,Who is the author of M?,"[""John Cage"", ""John Milton Cage Jr."", ""John Milton Cage, Jr."", ""John Milton, Jr. Cage"", ""J. C.""]",author,143.0
+popqa-879565,popqa,Who is the father of Legion?,"[""Professor X"", ""Charles Xavier"", ""Professor Charles Xavier""]",father,24526.0
+popqa-2806266,popqa,Who is the author of For the Win?,"[""Cory Doctorow"", ""craphound"", ""Cory Efram Doctorow""]",author,545.0
+popqa-1722071,popqa,What is Rhea Silvia's occupation?,"[""Vestal Virgin""]",occupation,6512.0
+popqa-5278055,popqa,Who is the author of New Keywords?,"[""Tony Bennett"", ""Anthony Dominick Benedetto"", ""Anthony Dominick \""Tony\"" Benedetto"", ""Anthony Benedetto"", ""Lawrence Grossberg""]",author,79.0
+popqa-1983309,popqa,Who was the director of Miracle on 34th Street?,"[""Les Mayfield""]",director,9285.0
+popqa-3714873,popqa,Who is the mother of Lucy DeVito?,"[""Rhea Perlman"", ""Rhea Jo Perlman""]",mother,38381.0
+popqa-5884629,popqa,Who was the director of Target?,"[""Sandip Ray""]",director,261.0
+popqa-1746948,popqa,Who was the producer of The Island?,"[""Michael Bay"", ""Michael Benjamin Bay""]",producer,36020.0
+popqa-4990707,popqa,In what city was Brian Kerwin born?,"[""Chicago"", ""Chicago, Illinois"", ""The Windy City"", ""City by the Lake"", ""The Queen of the West"", ""Chi-Town"", ""Chitown"", ""The Second City"", ""City of Chicago"", ""City of Broad Shoulders"", ""Chi-Raq"", ""Chicago, IL""]",place of birth,9451.0
+popqa-1051164,popqa,Who was the director of Seek?,"[""Michael Weatherly""]",director,723.0
+popqa-6082176,popqa,In what country is Upper Midwest forest-savanna transition?,"[""United States of America"", ""the United States of America"", ""America"", ""U.S.A."", ""USA"", ""U.S."", ""US"", ""the US"", ""the USA"", ""US of A"", ""the United States"", ""U. S. A."", ""U. S."", ""the States"", ""the U.S."", ""'Merica"", ""U.S"", ""United States"", ""'Murica""]",country,261.0
+popqa-3825824,popqa,In what city was Dale Polley born?,"[""Georgetown"", ""Georgetown, KY"", ""Georgetown, Kentucky""]",place of birth,81.0
+popqa-4918133,popqa,Who was the composer of Gone?,"[""Kara DioGuardi"", ""Kara DioGuaradi"", ""Kara Elizabeth DioGuardi""]",composer,311.0
+popqa-5139062,popqa,Who is the mother of Melissa Benn?,"[""Caroline Benn"", ""Caroline Middleton DeCamp Benn"", ""Caroline Middleton DeCamp"", ""Viscountess Stansgate""]",mother,1326.0
+popqa-6531245,popqa,Who was the director of Ninja Gaiden?,"[""Tomonobu Itagaki""]",director,7453.0
+popqa-559571,popqa,Who was the director of Loving You?,"[""Hal Kanter""]",director,2614.0
+popqa-5895957,popqa,What is the capital of Friesland?,"[""Leeuwarden"", ""Ljouwert"", ""Liwwadden"", ""Luwt"", ""Leewadden""]",capital,21988.0
+popqa-6213518,popqa,Who is the author of World of Wonder?,"[""Fletcher Pratt"", ""Irvin Lester"", ""George U. Fletcher"", ""Murray Fletcher Pratt""]",author,51.0
+popqa-203286,popqa,In what city was Kensho Ono born?,"[""Fukuoka Prefecture""]",place of birth,14672.0
+popqa-781598,popqa,Who was the producer of Pan?,"[""Greg Berlanti"", ""Gregory Berlanti"", ""Berlanti Productions""]",producer,24515.0
+popqa-6340057,popqa,What sport does Daniel Manzato play?,"[""ice hockey""]",sport,92.0
+popqa-3467867,popqa,Who is the author of Bel Canto?,"[""Ann Patchett""]",author,3808.0
+popqa-4861552,popqa,Who is the author of Kin?,"[""Bruce McAllister""]",author,163.0
+popqa-4516392,popqa,What is the capital of Nelson County?,"[""Bardstown"", ""Bardstown, Kentucky""]",capital,1396.0
+popqa-4904216,popqa,Who was the composer of La permission de dix heures?,"[""Jacques Offenbach"", ""Offenbach""]",composer,119.0
+popqa-610091,popqa,Who was the producer of Sleep?,"[""Andy Warhol"", ""Andrew Warhola"", ""Andrew Warhol"", ""Drella"", ""Andrej Varchol"", ""Andrej Warhol""]",producer,1911.0
+popqa-4409015,popqa,Who was the screenwriter for Time Out?,"[""Laurent Cantet""]",screenwriter,710.0
+popqa-1974999,popqa,Who is the author of Tanya?,"[""Shneur Zalman of Liadi"", ""Rabbi Shneur Zalman of Liadi"", ""Alter Rebbe"", ""Baal HaTanya"", ""Baal HaTanya Vehashulchan Aruch"", ""Rabbi Shneur Zalman Baruchovitch""]",author,3697.0
+popqa-2584513,popqa,Who is the author of The Walking Dead?,"[""Robert Kirkman""]",author,38079.0
+popqa-2734110,popqa,Who is the author of Best Friends?,"[""Jacqueline Wilson"", ""Dame Jacqueline Wilson""]",author,873.0
+popqa-5021556,popqa,In what city was Louis H. Pollak born?,"[""New York City"", ""NYC"", ""New York"", ""the five boroughs"", ""Big Apple"", ""City of New York"", ""NY City"", ""New York, New York"", ""New York City, New York"", ""New York, NY"", ""New York City (NYC)""]",place of birth,253.0
+popqa-3287643,popqa,What is Alfredo Narciso's occupation?,"[""actor"", ""actress"", ""actors"", ""actresses""]",occupation,985.0
+popqa-5072270,popqa,What genre is Many Moons?,"[""fantasy"", ""fantasy fiction"", ""picture book"", ""children's picture book""]",genre,567.0
+popqa-1729013,popqa,Who was the screenwriter for Star Trek: First Contact?,"[""Brannon Braga""]",screenwriter,28689.0
+popqa-6029812,popqa,Who is the author of Trauma?,"[""Patrick McGrath"", ""Patrick J. McGrath""]",author,164.0
+popqa-4107960,popqa,Who was the director of Final?,"[""Campbell Scott"", ""Campbell Whalen Scott""]",director,286.0
+popqa-1554687,popqa,Who is the mother of Koxinga?,"[""Tagawa Matsu""]",mother,9747.0
+popqa-2836661,popqa,Who is the author of The Moving Toyshop?,"[""Edmund Crispin"", ""Robert Bruce Montgomery"", ""Bruce Montgomery""]",author,418.0
+popqa-5346275,popqa,Who is the author of Operator?,"[""David Williamson"", ""David Keith Williamson""]",author,70.0
+popqa-1611420,popqa,What sport does Los Angeles Galaxy play?,"[""association football"", ""football"", ""soccer""]",sport,49982.0
+popqa-5918227,popqa,Who was the director of The Comic?,"[""Carl Reiner"", ""Carlton Reiner""]",director,1215.0
+popqa-774480,popqa,What is Laishevo the capital of?,"[""Laishevsky District""]",capital of,166.0
+popqa-1159857,popqa,Who was the director of Mall?,"[""Joseph Hahn"", ""Joseph \""Joe\"" Hahn"", ""Joe Hahn""]",director,1185.0
+popqa-4269063,popqa,Who was the producer of Clue?,"[""Debra Hill"", ""John Landis""]",producer,72498.0
+popqa-2935603,popqa,Who was the producer of The Wild Life?,"[""Cameron Crowe"", ""Cameron Bruce Crowe""]",producer,3660.0
+popqa-414447,popqa,Who was the screenwriter for Universe?,"[""Rajkumar Santoshi""]",screenwriter,842.0
+popqa-917458,popqa,What is Bill Kintner's occupation?,"[""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",occupation,126.0
+popqa-1826568,popqa,What is the capital of Montenegro?,"[""Podgorica"", ""Capital of Montenegro"", ""Burguri\u00e7e"", ""Podgoritsa"", ""Titograd"", ""Podgoritza""]",capital,158112.0
+popqa-4689711,popqa,In what city was Joe English born?,"[""Newtownabbey""]",place of birth,240.0
+popqa-92163,popqa,Who was the screenwriter for The Singer?,"[""Xavier Giannoli""]",screenwriter,343.0
+popqa-3958710,popqa,Who was the producer of Dirty?,"[""Butch Vig"", ""Bryan David \""Butch\"" Vig"", ""Bryan David Vig"", ""Bryan Vig""]",producer,5497.0
+popqa-1465433,popqa,Who was the producer of The Overnight?,"[""Naomi Scott"", ""Naomi Grace Scott""]",producer,5657.0
+popqa-5901293,popqa,In what country is Tervola Radio and TV-Mast?,"[""Finland"", ""Republic of Finland"", ""Finnia"", ""Land of Thousand Lakes"", ""fi"", ""Suomi"", ""Suomen tasavalta"", ""Republiken Finland"", ""\ud83c\uddeb\ud83c\uddee"", ""FIN""]",country,28.0
+popqa-534816,popqa,What is the capital of Maryland?,"[""Annapolis"", ""Annapolis, Maryland""]",capital,256257.0
+popqa-734608,popqa,Who was the director of Cat People?,"[""Jacques Tourneur""]",director,27984.0
+popqa-1022353,popqa,What is the capital of Vermont?,"[""Montpelier"", ""Montpelier, Vermont""]",capital,234958.0
+popqa-3157421,popqa,What color is En Avant de Guingamp?,"[""red"", ""red color""]",color,5206.0
+popqa-6316142,popqa,In what country is Tokyo International Cruise Terminal Station?,"[""Japan"", ""State of Japan"", ""Land of the Rising Sun"", ""Nihon"", ""Nippon"", ""JP"", ""Nippon-koku"", ""Nihon-koku"", ""JA"", ""JPN"", ""JAP""]",country,118.0
+popqa-178508,popqa,Who was the composer of Magic of Love?,"[""Yasutaka Nakata""]",composer,150.0
+popqa-5913237,popqa,Who was the composer of The Body?,"[""Ron Geesin""]",composer,391.0
+popqa-206780,popqa,Who was the director of Thirteen?,"[""Catherine Hardwicke"", ""Helen Catherine Hardwicke""]",director,33121.0
+popqa-5196161,popqa,Who was the producer of Mod?,"[""Nagesh Kukunoor"", ""Nagesh Kukunoor Naidu""]",producer,1776.0
+popqa-1393634,popqa,Who was the screenwriter for 54?,"[""Mark Christopher""]",screenwriter,17300.0
+popqa-2341714,popqa,Who is the mother of Sigebert I?,"[""Ingund"", ""Ingonde de Wormsgau"", ""Ingund Of Thuringia""]",mother,2019.0
+popqa-204496,popqa,What genre is Mutants?,"[""horror film"", ""horror movie""]",genre,555.0
+popqa-5915554,popqa,Who was the director of The Cardinal?,"[""Sinclair Hill""]",director,145.0
+popqa-292838,popqa,Who was the producer of Seeking Justice?,"[""Tobey Maguire"", ""Tobias Vincent Maguire""]",producer,4411.0
+popqa-3096510,popqa,What genre is Silly?,"[""rock music"", ""rock and roll"", ""rock""]",genre,1091.0
+popqa-1046069,popqa,Who was the producer of October 1?,"[""Kunle Afolayan""]",producer,2765.0
+popqa-2426501,popqa,Who was the producer of Jungle?,"[""Ram Gopal Varma"", ""RGV"", ""Penmetsa Ram Gopal Varma""]",producer,5670.0
+popqa-801894,popqa,In what city was Juan Luis Guerra born?,"[""Santo Domingo"", ""Santo Domingo, Dominican Republic"", ""Santo Domingo de Guzman"", ""Santo Domingo de Guzm\u00e1n""]",place of birth,13336.0
+popqa-5223929,popqa,Who was the director of Destiny?,"[""Mario Mattoli""]",director,100.0
+popqa-1684735,popqa,In what city was Gerd Arntz born?,"[""Remscheid"", ""Kreisfreie Stadt Remscheid""]",place of birth,436.0
+popqa-1451981,popqa,What is Rich Brightman's occupation?,"[""singer-songwriter"", ""singer songwriter"", ""singer/songwriter"", ""singersongwriter""]",occupation,75.0
+popqa-4205838,popqa,Who was the director of Geordie?,"[""Frank Launder""]",director,1184.0
+popqa-2175983,popqa,What is Arafan Camara's occupation?,"[""politician"", ""political leader"", ""political figure"", ""polit."", ""pol""]",occupation,83.0
+popqa-5600889,popqa,What is Robert Gwilym's occupation?,"[""actor"", ""actress"", ""actors"", ""actresses""]",occupation,714.0
+popqa-1423912,popqa,What sport does Deontay Greenberry play?,"[""American football"", ""gridiron football"", ""\ud83c\udfc8"", ""football"", ""American rules football""]",sport,221.0
+popqa-71822,popqa,Who was the director of The Bells and Whistles?,"[""Craig Zisk""]",director,121.0
+popqa-1487383,popqa,What is Michael Costa's occupation?,"[""composer""]",occupation,365.0
+popqa-5058126,popqa,What is the capital of Maitraka?,"[""Vallabhipur"", ""Vallabhi"", ""Vala""]",capital,3250.0
+popqa-6002000,popqa,What genre is Toast: And Other Rusted Futures?,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sciencefiction""]",genre,154.0
+popqa-2876983,popqa,What is Maurizio Belpietro's occupation?,"[""journalist"", ""journo"", ""journalists"", ""television presenter"", ""host"", ""hostess"", ""TV host"", ""television host"", ""TV presenter"", ""TV anchor"", ""television anchor""]",occupation,333.0
+popqa-4983702,popqa,What is the capital of Zofingen District?,"[""Zofingen"", ""Zofingen AG""]",capital,109.0
+popqa-2912283,popqa,Who was the director of Jobs?,"[""Joshua Michael Stern""]",director,20528.0
+popqa-1000655,popqa,Who is the author of Hospital?,"[""Toby Litt""]",author,113.0
+popqa-5845627,popqa,Who is the author of Success?,"[""Jonathan Cape""]",author,281.0
+popqa-5901620,popqa,Who was the director of Test the Store?,"[""Brent Forrester""]",director,1472.0
+popqa-5015775,popqa,What is the capital of India?,"[""New Delhi"", ""New Delhi district"", ""Nayi Dilli""]",capital,1301086.0
+popqa-5674250,popqa,Who was the director of Salvage?,"[""Rod Hardy""]",director,951.0
+popqa-1980835,popqa,Who was the producer of Gravity?,"[""David Heyman"", ""David Jonathan Heyman""]",producer,52804.0
+popqa-6323540,popqa,Who was the director of Big?,"[""Penny Marshall"", ""Carol Penny Marshall"", ""Carol Penelope Masciarelli"", ""Carol Marshall""]",director,38538.0
+popqa-2840865,popqa,What sport does Israel Andrade play?,"[""basketball"", ""hoops"", ""b-ball"", ""basket ball"", ""BB""]",sport,86.0
+popqa-5762836,popqa,What genre is Simón Bolívar?,"[""biographical film"", ""biopic"", ""biography film"", ""biography movie"", ""biographical movie"", ""biographical picture""]",genre,124.0
+popqa-4455734,popqa,Who is the author of In America?,"[""Susan Sontag"", ""Susan Rosenblatt""]",author,882.0
+popqa-782698,popqa,What genre is Halloween?,"[""heavy metal"", ""heavy metal music"", ""Metal"", ""Metal music""]",genre,2188.0
+popqa-1556434,popqa,What genre is Gor?,"[""science fiction"", ""SF"", ""scifi"", ""sci Fi"", ""sci-Fi"", ""science-fiction"", ""sciencefiction""]",genre,12215.0
+popqa-481133,popqa,What genre is Micro?,"[""techno-thriller"", ""technothriller""]",genre,2251.0
+popqa-5906208,popqa,Who is the author of That Summer?,"[""Sarah Dessen""]",author,719.0
+popqa-4374533,popqa,In what city was Henry C Bailey JR born?,"[""Suffolk"", ""Suffolk, Virginia"", ""Suffolk, VA""]",place of birth,103.0
+popqa-3817483,popqa,In what country is Cześniki-Kolonia Górna?,"[""Poland"", ""POL"", ""Republic of Poland"", ""PL"", ""Polska""]",country,44.0
+popqa-1567993,popqa,What genre is Medicine?,"[""alternative rock"", ""alternative music"", ""alt-rock"", ""alternative"", ""alt rock"", ""pop/rock""]",genre,2868.0
+popqa-6269853,popqa,What is Jean-Baptiste de Lamarck's occupation?,"[""biologist"", ""biologists""]",occupation,14972.0
+popqa-3768945,popqa,Who is the author of Collision?,"[""Jeff Abbott""]",author,59.0
+popqa-5796224,popqa,What is the religion of Southwestern Christian University?,"[""International Pentecostal Holiness Church"", ""Methodist Wesleyan Church"", ""Pentecostal Holiness Church""]",religion,868.0
+popqa-3626526,popqa,Who was the director of Trance?,"[""Danny Boyle""]",director,12994.0
+popqa-2646541,popqa,Who was the screenwriter for The Women?,"[""Anita Loos"", ""Corinne Anita Loos"", ""Jane Murfin"", ""Jane Macklem"", ""Allan Langdon Martin"", ""Clare Boothe Luce"", ""Ann Clare Boothe Luce"", ""Clare Boothe"", ""Ann Clare Boothe"", ""Ann Boothe""]",screenwriter,6769.0
+popqa-3354763,popqa,What is the religion of Muslim?,"[""Islam"", ""Islamic religion"", ""Mohammedanism"", ""Muslim religion"", ""al-\u2019isl\u0101m"", ""religion of the Muslims""]",religion,68901.0
+popqa-3360673,popqa,What genre is Anymore?,"[""country music"", ""country and western"", ""country & western"", ""country"", ""Nashville sound""]",genre,964.0
+popqa-2761782,popqa,Who was the director of Chance?,"[""Amber Benson"", ""Amber Nicole Benson""]",director,625.0
+popqa-358526,popqa,Who was the composer of Samson?,"[""George Frideric Handel"", ""Handel"", ""G. F. Handel"", ""Georg Friedrich H\u00e4ndel"", ""George Frederick Handel"", ""G. F. H\u00e4ndel"", ""H\u00e4ndel"", ""George Frideric""]",composer,1533.0
+popqa-1861569,popqa,Who was the screenwriter for Drôle de Félix?,"[""Jacques Martineau"", ""Olivier Ducastel""]",screenwriter,303.0
+popqa-5988231,popqa,Who is the author of Three Days to Never?,"[""Tim Powers"", ""Timothy Thomas Powers"", ""Timotheus Powers"", ""Timothy Powers"", ""William Ashbless""]",author,196.0
+popqa-307811,popqa,What is the capital of Canton of Lucerne?,"[""Lucerne"", ""Luzern"", ""Lucerne, Switzerland"", ""Lucerne LU""]",capital,3163.0
+popqa-3813005,popqa,Who was the director of Cycle?,"[""Johny Antony""]",director,1554.0
+popqa-2104040,popqa,Who was the producer of The Descendants?,"[""Alexander Payne""]",producer,39993.0
+popqa-5878640,popqa,Who is the author of Talent?,"[""Christopher Golden""]",author,97.0
+popqa-37343,popqa,Who was the screenwriter for Live Show?,"[""Tina Fey"", ""Elizabeth Stamatina \""Tina\"" Fey"", ""Elizabeth Stamatina Fey"", ""Robert Carlock"", ""Robert Morgan Carlock""]",screenwriter,4160.0
+popqa-5000573,popqa,Who was the director of Superstar?,"[""Xavier Giannoli""]",director,267.0
+popqa-5826158,popqa,"Who is the father of Thomas Fane, 8th Earl of Westmorland?","[""Henry Fane of Brympton"", ""Henry Fane of Bristol"", ""Henry Fane""]",father,487.0
+popqa-437612,popqa,What is the capital of Montserrat?,"[""Brades"", ""Brades Estate""]",capital,64928.0
+popqa-755988,popqa,Who was the screenwriter for Alarm?,"[""Gerard Stembridge"", ""Gerry Stembridge""]",screenwriter,233.0
+nq-3480,nq_open,when does elena turn into a vampire in the tv series,"[""season four"", ""fourth season""]",open,
+nq-759,nq_open,who sang how long has this been going on song,"[""Ace""]",open,
+nq-32,nq_open,who is the lead singer of depeche mode,"[""David Gahan""]",open,
+nq-1536,nq_open,who wrote the song stop the world and let me off,"[""W. S. Stevenson"", ""Carl Belew""]",open,
+nq-411,nq_open,what is the setting of the book hoot,"[""Florida""]",open,
+nq-594,nq_open,who played nicky on the drew carey show,"[""Kate Walsh""]",open,
+nq-1117,nq_open,who are considered to be the founding fathers,"[""George Washington"", ""Benjamin Franklin"", ""John Adams"", ""Alexander Hamilton"", ""John Jay"", ""James Madison"", ""Thomas Jefferson""]",open,
+nq-2997,nq_open,who played mike stivic on all in the family,"[""Rob Reiner""]",open,
+nq-1611,nq_open,how many senators are there in the us senate,"[""100"", ""100 members""]",open,
+nq-1565,nq_open,what is the average salary for a us congressman,"[""$174,000""]",open,
+nq-1053,nq_open,what theater number was the aurora shooting in,"[""9"", ""Theater 9""]",open,
+nq-679,nq_open,host of the late show who was once a correspondent for the daily show,"[""Stephen Colbert"", ""Craig Kilborn""]",open,
+nq-1084,nq_open,when did they start vaccinating for whooping cough,"[""the 1920s"", ""the 1940s""]",open,
+nq-1108,nq_open,what happens when iron reacts with oxygen and water,"[""Rust""]",open,
+nq-402,nq_open,who was elected president in mexico in 2000,"[""Vicente Fox""]",open,
+nq-1080,nq_open,who sings gone gone gone she been gone so long,"[""Chilliwack""]",open,
+nq-790,nq_open,who was the 19th c. artist who was both painter and graphic designer,"[""Ren\u00e9 Georges Hermann-Paul""]",open,
+nq-752,nq_open,who created the pieta and also painted the ceiling of the sistine chapel,"[""Michelangelo""]",open,
+nq-1001,nq_open,who was the last nba player to get drafted out of high school,"[""Thon Maker""]",open,
+nq-3329,nq_open,star cast of ab tumhare hawale watan sathiyon,"[""Bobby Deol"", ""Akshay Kumar"", ""Divya Khosla Kumar"", ""Nagma"", ""Amitabh Bachchan"", ""Sandali Sinha""]",open,
+nq-2218,nq_open,a political leader during the roman empire was called,"[""emperors""]",open,
+nq-1164,nq_open,who was the chicago bears quarterback last year,"[""Matt Barkley"", ""Jay Cutler (5)"", ""Matt Barkley (6)"", ""Brian Hoyer"", ""Jay Cutler"", ""Brian Hoyer (5)""]",open,
+nq-2981,nq_open,where is dancing on ice filmed this year,"[""RAF Bovingdon""]",open,
+nq-527,nq_open,who built the tower of london in 1066,"[""William the Conqueror""]",open,
+nq-976,nq_open,who sings love will keep us alive by the eagles,"[""Timothy B. Schmit""]",open,
+nq-2487,nq_open,where are they playing the superbowl at this year,"[""Minneapolis, Minnesota""]",open,
+nq-26,nq_open,who plays matthew on anne with an e,"[""R. H. Thomson""]",open,
+nq-1395,nq_open,which apostle spoke at the council of jerusalem,"[""Paul"", ""James"", ""Barnabas"", ""Simon Peter""]",open,
+nq-3556,nq_open,who makes the decisions about what to produce in a market economy,"[""capital and financial markets""]",open,
+nq-3438,nq_open,who explored waters of cuba the bahamas and hispaniola,"[""Christopher Columbus""]",open,
+nq-3082,nq_open,who plays faith on when calls the heart,"[""Andrea Brooks""]",open,
+nq-2968,nq_open,bowler to take hattrick in both inning in test match,"[""leg spinner Jimmy Matthews"", ""Jimmy Matthews""]",open,
+nq-1052,nq_open,what is the main objective of criminal law,"[""Incapacitation"", ""Deterrence"", ""Retribution"", ""Restoration"", ""Rehabilitation""]",open,
+nq-1206,nq_open,who took over the dutch colony in north america,"[""England"", ""English""]",open,
+nq-1947,nq_open,doric ionic and corinthian orders all refer to types of,"[""architecture""]",open,
+nq-2697,nq_open,where are haploid cells found in the human body,"[""sperm"", ""sperm or egg cells"", ""ova""]",open,
+nq-2854,nq_open,is greenland part of europe or north america,"[""North America""]",open,
+nq-764,nq_open,where are the cones in the eye located,"[""the retina"", ""in the fovea centralis"", ""in the retina""]",open,
+nq-1909,nq_open,when is the season finale of designated survivor,"[""May\u00a016,\u00a02018""]",open,
+nq-2942,nq_open,author of the hymn great is thy faithfulness,"[""William M. Runyan"", ""written by Thomas Chisholm"", ""Thomas Chisholm""]",open,
+nq-325,nq_open,who is edmund on days of our lives,"[""Adam Caine""]",open,
+nq-251,nq_open,what caused the breakup of the democratic republican party,"[""the disputed 1824 presidential election""]",open,
+nq-1582,nq_open,who is the queen of hearts in alice in wonderland,"[""the primary antagonist""]",open,
+nq-3109,nq_open,what happened to the west wing of the white house during a christmas party in 1929,"[""electrical fire""]",open,
+nq-1114,nq_open,internet based test of english as a foreign language test,"[""TOEFL""]",open,
+nq-857,nq_open,what is on a mcchicken sandwich from mcdonalds,"[""a breaded chicken patty"", ""shredded lettuce"", ""mayonnaise"", ""breaded chicken patty"", ""toasted wheat bun"", ""a toasted wheat bun""]",open,
+nq-3401,nq_open,what is the spelling of lakh in english,"[""lakh""]",open,
+nq-1618,nq_open,which two regions grow most of china’s rice,"[""provinces along the Yangtze River"", ""provinces in the south""]",open,
+nq-3526,nq_open,public companies are part of what economic sector,"[""public sector"", ""The public sector""]",open,
+nq-314,nq_open,when will fairy tail final season be released,"[""2018""]",open,
+nq-2548,nq_open,what was the original purpose of the kremlin,"[""the tsar's Moscow residence""]",open,
+nq-432,nq_open,when was the young and the restless first aired,"[""March 26, 1973""]",open,
+nq-965,nq_open,when did holland become involved in world war 2,"[""15 May 1940"", ""10 May 1940""]",open,
+nq-2552,nq_open,the rule of the three rightly guided caliphs was called,"[""Rashidun"", ""the Rashidun"", ""The Rashidun Caliphs""]",open,
+nq-2110,nq_open,when does season 8 of vampire diaries come out,"[""October 21, 2016"", ""on October 21, 2016""]",open,
+nq-1116,nq_open,when is season 8 for game of thrones,"[""2019"", ""in 2019""]",open,
+nq-811,nq_open,when did the nfl adopt a salary cap,"[""the 1994 season"", ""for the 1994 season"", ""1994"", ""1994 season""]",open,
+nq-211,nq_open,why does kerosene oil rise up in the wick of lantern,"[""capillary action""]",open,
+nq-2484,nq_open,where is the ucla usc game being played,"[""UCLA"", ""USC"", ""Coliseum"", ""Rose Bowl""]",open,
+nq-3020,nq_open,where was the first high level language operating system created,"[""at IBM""]",open,
+nq-2933,nq_open,what are the 5 pillars of faith of islam,"[""concern for the needy"", ""the pilgrimage"", ""life"", ""self-purification"", ""prayer""]",open,
+nq-1995,nq_open,how many wins does tiger woods have on the pga tour,"[""79""]",open,
+nq-3539,nq_open,where does the last name waters come from,"[""Wales and Yorkshire"", ""Yorkshire"", ""Wales""]",open,
+nq-2651,nq_open,who wins the final fight in real steel,"[""Zeus""]",open,
+nq-33,nq_open,where did the butchers in the slaughterhouse cases live,"[""New Orleans""]",open,
+nq-1807,nq_open,what year did the golden state warriors win their first nba championship,"[""1947""]",open,
+nq-1615,nq_open,when does the team find out prentiss is alive,"[""In the season seven premiere"", ""the season seven premiere""]",open,
+nq-1862,nq_open,who sang in the movie i walk the line,"[""Reese Witherspoon"", ""Tyler Hilton"", ""Waylon Payne"", ""Johnathan Rice"", ""Shooter Jennings"", ""Joaquin Phoenix""]",open,
+nq-3426,nq_open,factories that assemble parts made in other countries,"[""special economic zones""]",open,
+nq-1957,nq_open,who was first governor general of british india,"[""Louis Mountbatten"", ""Warren Hastings""]",open,
+nq-889,nq_open,state with highest population growth rate in india 2011,"[""Dadra and Nagar Haveli"", ""Meghalaya""]",open,
+nq-270,nq_open,when was the last year the eagles went to the superbowl,"[""following the 2017 season"", ""2017""]",open,
+nq-2895,nq_open,who said beware of the ides of march,"[""the soothsayer"", ""a seer"", ""a haruspex named Spurinna""]",open,
+nq-881,nq_open,when does flash come back on season 4 episode 17,"[""May\u00a01,\u00a02018"", ""April\u00a010,\u00a02018""]",open,
+nq-1309,nq_open,when does the next season of wynonna earp start,"[""2018"", ""January 15, 2018""]",open,
+nq-2185,nq_open,who is the actress who plays baker on blue bloods,"[""Abigail Hawk""]",open,
+nq-120,nq_open,when does the day of the dead end,"[""November 2""]",open,
+nq-1110,nq_open,how many ammendments to the constitution have there been,"[""Twenty-seven"", ""Thirty-three""]",open,
+nq-999,nq_open,in the texas legislature the house has members and the senate has,"[""member"", ""31-member Senate""]",open,
+nq-2507,nq_open,where does some like it hot take place,"[""Chicago"", ""Miami""]",open,
+nq-2862,nq_open,who has won the 2017 mens singles mutua madrid open tennis,"[""Rafael Nadal""]",open,
+nq-2238,nq_open,who helped them recapture mycenae once they were old enough to fight,"[""Aegisthus""]",open,
+nq-1345,nq_open,who did michael showers play on vampire diaries,"[""The Man""]",open,
+nq-1174,nq_open,when is the strictly come dancing results show recorded,"[""Saturday"", ""Sunday night""]",open,
+nq-1765,nq_open,what is the longest river in the united states,"[""Missouri River""]",open,
+nq-2465,nq_open,who is the winner of bigg boss kannada season,"[""Chandan Shetty"", ""rapper Chandan Shetty""]",open,
+nq-149,nq_open,where did the jungle book story come from,"[""English author Rudyard Kipling""]",open,
+nq-70,nq_open,where does the white witch live in narnia,"[""her castle""]",open,
+nq-457,nq_open,who wrote got this feeling in my body,"[""Max Martin"", ""Johan Schuster"", ""Justin Timberlake""]",open,
+nq-1833,nq_open,when did goku first go super saiyan 4,"[""Dragon Ball GT""]",open,
+nq-196,nq_open,chief ministers of tamil nadu mentioned on wikipedia,"[""Ramakrishna Ranga Rao"", ""Tanguturi Prakasam"", ""P. Subbarayan"", ""M. G. Ramachandran"", ""Janaki Ramachandran"", ""P. T. Rajan"", ""J. Jayalalithaa"", ""M. Karunanidhi"", ""A. Subbarayalu Reddiar"", ""C. N. Annadurai"", ""P. S. Kumaraswamy Raja"", ""K. Palaniswami"", ""O. Panneerselvam"", ""V.R. Nedunchezhiyan"", ""Raja of Panagal"", ""O. P. Ramaswamy Reddiyar"", ""Kurma Venkata Reddy Naidu"", ""B. Munuswamy Naidu"", ""C. Rajagopalachari""]",open,
+nq-2318,nq_open,what is the main industry in the canadian shield,"[""mining""]",open,
+nq-1029,nq_open,to whom do the powers not given to the federal government by the constitution go,"[""the states or the people""]",open,
+nq-93,nq_open,when did amnesia the dark descent come out,"[""8 September 2010""]",open,
+nq-2325,nq_open,where does fungi go on a food web,"[""the end"", ""decomposers"", ""At the end""]",open,
+nq-1584,nq_open,where is the majority of phosphorous stored in the environment,"[""minerals"", ""rocks"", ""in rocks and minerals""]",open,
+nq-573,nq_open,where in the constitution is the executive branch referenced,"[""Article Two""]",open,
+nq-567,nq_open,what tectonic setting is responsible for the folded mountains of pennsylvania and the high himalaya,"[""a convergent plate boundary""]",open,
+nq-2522,nq_open,what is the salary of us secretary of state,"[""$205,700"", ""$205,700 annually""]",open,
+nq-3187,nq_open,who is playing halftime show super bowl 2018,"[""Justin Timberlake""]",open,
+nq-1041,nq_open,the lowest temperature at which a lubricant will flow is called the,"[""pour point""]",open,
+nq-2639,nq_open,when did come fly with me come out,"[""25 December 2010""]",open,
+nq-1641,nq_open,when does canada switch to daylight savings time,"[""the second Sunday of March""]",open,
+nq-3429,nq_open,when is the last time the jaguars won a playoff game,"[""2017""]",open,
+nq-387,nq_open,what is billy last name in where the red fern grows,"[""Colman"", ""Billy Colman""]",open,
+nq-2257,nq_open,who starred in the tv show even stevens,"[""Nick Spano"", ""Donna Pescow"", ""Christy Carlson Romano"", ""Shia LaBeouf"", ""Tom Virtue""]",open,
+nq-2478,nq_open,when did the age of new media began,"[""the 1980s""]",open,
+nq-2223,nq_open,how many wing stops are there in the united states,"[""1,000"", ""more than 1,000""]",open,
+nq-1583,nq_open,the octet rule states that in chemical compounds atoms tend to have the electron configuration of a,"[""noble gas""]",open,
+nq-1882,nq_open,the assassination of gianni versace american crime story season 2 episode 2,"[""Manhunt""]",open,
+nq-321,nq_open,star wars episode ii attack of the clones characters,"[""Chancellor Palpatine / Darth Sidious"", ""Anakin Skywalker"", ""Mace Windu"", ""Padm\u00e9 Amidala"", ""R2-D2"", ""Yoda"", ""Count Dooku / Darth Tyranus"", ""Obi-Wan Kenobi"", ""C-3PO""]",open,
+nq-2630,nq_open,what are the main functions of the stem,"[""Production of new living tissue"", ""Storage of nutrients""]",open,
+nq-3072,nq_open,when did red bull come to the united states,"[""1997""]",open,
+nq-3084,nq_open,how many seasons of prison break are on netflix,"[""five""]",open,
+nq-2114,nq_open,who does the voice of salem the cat,"[""Nicholas \""Nick\"" Bakay""]",open,
+nq-2872,nq_open,who has made the most premier league appearances,"[""Gareth Barry""]",open,
+nq-810,nq_open,what is the name of the gap between two front teeth,"[""diastema (plural diastemata)"", ""diastema""]",open,
+nq-1987,nq_open,when was the design period known as art deco,"[""1910\u20131939""]",open,
+nq-2934,nq_open,when does i'm a celebrity get me out of here start in the uk,"[""2018""]",open,
+nq-864,nq_open,who has won the most olympic medals in curling,"[""Torger Nerg\u00e5rd"", ""Eva Lund"", ""Anette Norberg"", ""Kevin Martin"", ""Cathrine Lindahl"", ""Anna Le Moine"", ""Mirjam Ott""]",open,
+nq-949,nq_open,who is the guy that jumped from space,"[""Felix Baumgartner""]",open,
+nq-3455,nq_open,what kind of beast is the beast from beauty and the beast,"[""a chimera""]",open,
+nq-298,nq_open,what year did the us hockey team won the olympics,"[""1960"", ""1960 and 1980"", ""1980""]",open,
+nq-315,nq_open,when did seat belts become law in ontario,"[""January 1, 1976""]",open,
+nq-1220,nq_open,when did the uk and us become allies,"[""Since 1940"", ""1940""]",open,
+nq-1173,nq_open,who played marius in the movie les miserables,"[""Eddie Redmayne""]",open,
+nq-1017,nq_open,what are the four requirements to establish criminal liability for gross negligence manslaughter,"[""the defendant breached this duty""]",open,
+nq-229,nq_open,who wrote and performed i can only imagine,"[""Bart Millard"", ""Christian rock band MercyMe"", ""MercyMe""]",open,
+nq-170,nq_open,when did the united states start using the death penalty,"[""the beginning"", ""1608""]",open,
+nq-2168,nq_open,who won the academy award for the deer hunter,"[""John Peverall"", ""Michael Deeley"", ""Peter Zinner"", ""William L. McCaughey"", ""Michael Cimino"", ""Barry Spikings"", ""Richard Portman"", ""Aaron Rochin"", ""C. Darin Knight"", ""Christopher Walken""]",open,
+nq-2772,nq_open,when does the new season of lost in space come out,"[""April 13, 2018""]",open,
+nq-2986,nq_open,when did the last volcano erupt in iceland,"[""2010""]",open,
+nq-1532,nq_open,what color is the golden gate bridge in san francisco,"[""orange vermilion called international orange"", ""red"", ""International Orange""]",open,
+nq-1074,nq_open,what's the highest point in the us,"[""Mount Whitney""]",open,
+nq-410,nq_open,who sang the song i wanna be sedated,"[""the Ramones""]",open,
+nq-2342,nq_open,who wrote were going on a bear hunt,"[""Michael Rosen""]",open,
+nq-557,nq_open,who plays izabella in transformers the last knight,"[""Isabela Moner""]",open,
+nq-134,nq_open,when did the royal mint move to wales,"[""1968"", ""the 1960s."", ""17 December 1968"", ""the 1960s""]",open,
+nq-3531,nq_open,when did god save the queen became the national anthem,"[""in the 1780s and 1790s"", ""After the Battle of Culloden""]",open,
+nq-964,nq_open,what is the big gold dome in jerusalem,"[""Dome of the Rock""]",open,
+nq-179,nq_open,where do they put the tomb vampires in order to burn them during founders day,"[""the Gilbert building""]",open,
+nq-2127,nq_open,when was child benefit paid for the first child,"[""1975""]",open,
+nq-2519,nq_open,who presides over the joint sessions of parliament,"[""President""]",open,
+nq-1320,nq_open,turkish finnish and hungarian belong to which family of languages,"[""Uralic languages""]",open,
+nq-3433,nq_open,where did students for a democratic society start,"[""Ann Arbor, Michigan""]",open,
+nq-51,nq_open,what is the name of the main artery which takes blood from the heart to the body,"[""The aorta"", ""aorta""]",open,
+nq-2155,nq_open,who won big brother head of household canada,"[""Kaela""]",open,
+nq-279,nq_open,who owns the crown plaza hotel in chicago illinois,"[""InterContinental Hotels Group""]",open,
+nq-1011,nq_open,who starred in the movie natural born killers,"[""Robert Downey Jr."", ""Robert Downey, Jr."", ""Woody Harrelson"", ""Juliette Lewis"", ""Tom Sizemore"", ""Tommy Lee Jones""]",open,
+nq-1748,nq_open,when did virgin australia (formerly virgin blue) commence flying in australia,"[""November 1999""]",open,
+nq-1850,nq_open,where are trigger points located in the body,"[""muscles""]",open,
+nq-3046,nq_open,who gave the famous objective co relative theory,"[""T.S. Eliot""]",open,
+nq-940,nq_open,what is the biggest determinant of climate in venezuela,"[""altitude""]",open,
+nq-3557,nq_open,who did the dominican republic gain its independence from,"[""Haiti""]",open,
+nq-903,nq_open,three largest cities in the world by population,"[""Beijing"", ""Shanghai"", ""Delhi""]",open,
+nq-1392,nq_open,where did the river thames start and end,"[""Thames Estuary, North Sea""]",open,
+nq-183,nq_open,where does tropic of cancer pass in india,"[""Chhattisgarh"", ""West Bengal"", ""Gujarat"", ""State of Tripura"", ""Jharkhand"", ""State of Mizoram"", ""Madhya Pradesh"", ""Rajasthan""]",open,
+nq-486,nq_open,what was the final episode of quantum leap,"[""\""Mirror Image\""""]",open,
+nq-139,nq_open,who voices randy in f is for family,"[""T.J. Miller""]",open,
+nq-3168,nq_open,who plays dorian tyrell when he puts on the mask,"[""Peter Greene""]",open,
+nq-2246,nq_open,who has hit a double century in the ranji trophy for jharkhand in 2016,"[""Jaydev Shah""]",open,
+nq-2486,nq_open,when does planet of the apes come out 2017,"[""July 14, 2017"", ""July\u00a014,\u00a02017""]",open,
+nq-184,nq_open,who made the song falling in love with you,"[""Hugo Peretti"", ""George David Weiss"", ""Elvis Presley"", ""Luigi Creatore""]",open,
+nq-3286,nq_open,who plays jimmy's mom in 8 mile,"[""Kim Basinger""]",open,
+nq-2907,nq_open,where did the battle of bonhomme richard take place,"[""near Flamborough Head""]",open,
+nq-2801,nq_open,when was the last time the denver nuggets made the playoffs,"[""2012\u201313"", ""2009\u201310"", ""1994\u201395""]",open,
+nq-893,nq_open,a synonym for the content component of communication is,"[""information""]",open,
+nq-1338,nq_open,which nfl coach has the most superbowl rings,"[""Bill Belichick""]",open,
+nq-2575,nq_open,what were the two causes of the dust bowl,"[""severe drought""]",open,
+nq-802,nq_open,who has sold more albums kelly or carrie,"[""Carrie"", ""Carrie Underwood""]",open,
+nq-3541,nq_open,when did the dust bowl end in oklahoma,"[""1940""]",open,
+nq-3123,nq_open,eukaryotes have how many origins of dna replication,"[""up to 100,000""]",open,
+nq-2329,nq_open,which indian actor has won most national awards,"[""Amitabh Bachchan""]",open,
+nq-351,nq_open,who proved that cells come from other cells,"[""Matthias Schleiden"", ""Robert Hooke"", ""Robert Remak"", ""Theodor Schwann"", ""Rudolf Virchow""]",open,
+nq-1760,nq_open,when was the last time nebraska voted democrat,"[""1964""]",open,
+nq-2461,nq_open,what is the term for circular movement around a central point,"[""angular rotation"", ""Coriolis effect""]",open,
+nq-479,nq_open,who plays the dad in pretty in pink,"[""Harry Dean Stanton""]",open,
+nq-3397,nq_open,which river separates the bronx in new york city from manhattan island,"[""Harlem River"", ""the Harlem River""]",open,
+nq-2401,nq_open,what do you say when you win bingo,"[""Yes"", ""Bingo"", ""Line"", ""House""]",open,
+nq-2685,nq_open,how many episodes in great british bake off 2017,"[""10""]",open,
+nq-291,nq_open,where did the battle of corinth take place,"[""in Corinth, Mississippi"", ""Corinth, Mississippi""]",open,
+nq-897,nq_open,who votes in the speaker of the house,"[""The House of Representatives""]",open,
+nq-2463,nq_open,who is considered as architect of india constitution,"[""B. R. Ambedkar""]",open,
+nq-2922,nq_open,how many episodes in season 3 of good witch,"[""10""]",open,
+nq-1510,nq_open,first jnanpith award was an autor of which language,"[""Malayalam""]",open,
+nq-1298,nq_open,who plays big momma in big mommas house,"[""Ella Mitchell"", ""Martin Lawrence""]",open,
+nq-3032,nq_open,who was involved in the mapp vs ohio case,"[""Dollree Mapp""]",open,
+nq-3037,nq_open,what breed of dog is the teddy bear dog,"[""Zuchon""]",open,
+nq-1729,nq_open,uruguay is located along what body of water,"[""Bay of Montevideo""]",open,
+nq-2153,nq_open,when did john hart play the lone ranger,"[""from 1952 until 1953""]",open,
+nq-2937,nq_open,when was the first time the internet was used,"[""1969"", ""November 22, 1977""]",open,
+nq-2525,nq_open,the mughal garden of rashtrapati bhavan is modelled on which garden,"[""the Persian gardens"", ""charbagh""]",open,
+nq-3232,nq_open,who is the present president of assam sahitya sabha,"[""Dhrubajyoti Bora""]",open,
+nq-2570,nq_open,what olympic athlete has won the most medals,"[""American swimmer Michael Phelps"", ""Marit Bj\u00f8rgen"", ""Michael Phelps""]",open,
+nq-670,nq_open,3 candidates for the democratic nomination in 1960,"[""George H. McLain"", ""Pat Brown"", ""John F. Kennedy""]",open,
+nq-2348,nq_open,green algae is an example of which type of reproduction,"[""alternation of generations"", ""alternation of generations.""]",open,
+nq-299,nq_open,what is the order of the netflix marvel shows,"[""Marvel's Iron Fist"", ""Marvel's Daredevil"", ""Marvel's The Punisher"", ""Marvel's Jessica Jones"", ""Marvel's The Defenders"", ""Marvel's Luke Cage""]",open,
+nq-1235,nq_open,when did how you remind me come out,"[""August\u00a021,\u00a02001"", ""August 21, 2001""]",open,
+nq-1491,nq_open,what country shares borders with both belarus and romania,"[""Ukraine""]",open,
+nq-2314,nq_open,the first permanent european settlement on future united states soil was located where,"[""Jamestown"", ""St. Augustine"", ""Puerto Rico""]",open,
+nq-599,nq_open,bruce springsteen we shall overcome the seeger sessions songs,"[""\""Old Dan Tucker\"""", ""\""Erie Canal\"""", ""\""Jacob's Ladder\"""", ""\""Shenandoah\"""", ""\""Mrs. McGrath\"""", ""\""We Shall Overcome\"""", ""\""My Oklahoma Home\"""", ""\""Jesse James\""""]",open,
+nq-1423,nq_open,who is the lead singer of collective soul,"[""Ed Roland""]",open,
+nq-3235,nq_open,most runs ever scored in a mlb inning,"[""18""]",open,
+nq-2584,nq_open,where does the sun hit the us first,"[""the summit of Cadillac Mountain""]",open,
+nq-1647,nq_open,how much square feet is a basketball court,"[""94 by 50 feet""]",open,
+nq-2822,nq_open,the old man and the sea page count,"[""127""]",open,
+nq-1105,nq_open,what does the adrenal gland produce that is necessary for the sympathetic nervous system to function,"[""epinephrine""]",open,
+nq-3345,nq_open,where did the crown of thorns starfish come from,"[""Indo-Pacific""]",open,
+nq-52,nq_open,who played solomon in little house on the prairie,"[""Todd Bridges""]",open,
+nq-2194,nq_open,where was the first sonic drive in located,"[""Woodward, Oklahoma""]",open,
+nq-2746,nq_open,where are mucosal associated lymphoid tissues present in the human body and why,"[""oral passage"", ""salivary glands"", ""gastrointestinal tract"", ""breast"", ""skin"", ""thyroid"", ""lung"", ""nasopharyngeal tract"", ""eye""]",open,
+nq-2715,nq_open,region of antarctica where march of the penguins filmed,"[""Dumont d'Urville in Ad\u00e9lie Land"", ""Dumont d'Urville Station"", ""Ad\u00e9lie Land""]",open,
+nq-2644,nq_open,a system of fortifications along france's border,"[""Maginot Line"", ""The Maginot Line""]",open,
+nq-2902,nq_open,what time is it in alaska time zone,"[""UTC\u221209:00""]",open,
+nq-1937,nq_open,the initial unification of upper and lower egypt took place during which period,"[""3000 BC"", ""c. 3000 BC""]",open,
+nq-3182,nq_open,who sings somebody's watching me with michael jackson,"[""Jermaine Jackson"", ""Rockwell""]",open,
+nq-3602,nq_open,where did immigrants enter the us on the west coast,"[""Angel Island Immigration Station"", ""San Francisco Bay""]",open,
+nq-2825,nq_open,when was looking for a sunset bird in winter written,"[""1923""]",open,
+nq-358,nq_open,how much for a passport in the philippines,"[""$60 abroad"", ""\u20b1950""]",open,
+nq-144,nq_open,who won the champions league final in 2016,"[""Real Madrid""]",open,
+nq-322,nq_open,what does hp mean in war and order,"[""hit points or health points""]",open,
+nq-1483,nq_open,who want to be a millionaire calls his dad,"[""Carpenter""]",open,
+nq-3384,nq_open,where was thomas and the magic railroad filmed,"[""the Isle of Man"", ""Isle of Man"", ""Toronto, Ontario, Canada""]",open,
+nq-76,nq_open,who sings she's like the wind lyrics,"[""Wendy Fraser"", ""Patrick Swayze""]",open,
+nq-3077,nq_open,when did the passion of the christ come out,"[""February 25, 2004"", ""February\u00a025,\u00a02004"", ""2004""]",open,
+nq-544,nq_open,real name of daya in taarak mehta ka ooltah chashmah,"[""Disha Vakani""]",open,
+nq-879,nq_open,how many episodes of the white princess will there be,"[""eight"", ""8""]",open,
+nq-17,nq_open,who is under the mask of darth vader,"[""Anakin Skywalker""]",open,
+nq-2230,nq_open,how long is the bridge between new brunswick and prince edward island,"[""12.9-kilometre""]",open,
+nq-3330,nq_open,who sings the theme song to all that,"[""TLC""]",open,
+nq-1898,nq_open,where is the inscription on the statue of liberty,"[""The New Colossus""]",open,
+nq-2423,nq_open,who played buffy the vampire slayer in the movie,"[""Kristy Swanson""]",open,
+nq-925,nq_open,where does half life 2 episode 2 take place,"[""outside City 17""]",open,
+nq-2954,nq_open,two atoms of the same element that are covalently bonded,"[""shared pairs or bonding pairs""]",open,
+nq-2273,nq_open,what are three different types of hotel properties,"[""Bed and breakfast"", ""Hotel barge"", ""Botel""]",open,
+nq-2820,nq_open,how many episodes is season 4 of the flash,"[""23 episodes"", ""19"", ""23""]",open,
+nq-3598,nq_open,who came up with the initial concept of protons and neutrons,"[""Dmitri Ivanenko"", ""Werner Heisenberg""]",open,
+nq-289,nq_open,who sang picking up pebbles and throwing them into the sea,"[""Matt Flinders""]",open,
+nq-3194,nq_open,what is the meaning of the name habib,"[""\""beloved\"""", ""beloved""]",open,
+nq-2095,nq_open,when do dwight and angela start dating again,"[""In \""A.A.R.M.\"""", ""Goodbye Toby"", ""\""Goodbye Toby\""""]",open,
+nq-621,nq_open,cast of law & order special victim unit,"[""Kelli Giddish"", ""Richard Belzer"", ""Stephanie March"", ""Diane Neal"", ""Ice-T"", ""Danny Pino"", ""Dann Florek"", ""Tamara Tunie"", ""Michaela McManus"", ""Mariska Hargitay"", ""Adam Beach"", ""B. D. Wong"", ""Christopher Meloni"", ""Ra\u00fal Esparza"", ""Michelle Hurd"", ""Peter Scanavino""]",open,
+nq-2228,nq_open,what is the latest version of chrome for linux,"[""67.0.3396"", ""67.0""]",open,
+nq-2996,nq_open,where does water come from in new york city,"[""The Catskill Aqueduct"", ""The Delaware Aqueduct"", ""The New Croton Aqueduct""]",open,
+nq-1927,nq_open,when did one child policy end in china,"[""January 1, 2016""]",open,
+nq-2606,nq_open,who took the first steps on the moon in 1969,"[""Neil Armstrong""]",open,
+nq-1725,nq_open,the road that connects the tombs is called,"[""\""Spirit Way\""""]",open,
+nq-1289,nq_open,who sang how can you mend a broken heart first,"[""Bee Gees"", ""the Bee Gees""]",open,
+nq-2586,nq_open,what is the name of the chief justice of ghana,"[""Sophia Akuffo""]",open,
+nq-817,nq_open,what is the rank of pakistan in population,"[""5""]",open,
+nq-602,nq_open,how many episodes are in chicago fire season 4,"[""23""]",open,
+nq-997,nq_open,where does summer of the monkeys take place,"[""Oklahoma"", ""Missouri""]",open,
+nq-3245,nq_open,who sings war don't let me down,"[""American production duo The Chainsmokers"", ""vocals of American singer Daya""]",open,
+nq-2462,nq_open,who was the first to say i'm going to disney world,"[""Jeana Yeager"", ""Phil Simms"", ""Dick Rutan""]",open,
+nq-3558,nq_open,who played little ricky on i love lucy show,"[""Keith Thibodeaux""]",open,
+nq-2247,nq_open,where is the hero golf challenge being played,"[""The Bahamas"", ""Albany development in the Bahamas""]",open,
+nq-2602,nq_open,where did the beer hall putsch take place,"[""Munich, Bavaria""]",open,
+nq-3247,nq_open,where does the saying get out of dodge come from,"[""the drama series Gunsmoke""]",open,
+nq-1586,nq_open,who was the father of the princes in the tower,"[""Edward IV of England"", ""Edward IV""]",open,
+nq-438,nq_open,when was the first temple built in jerusalem,"[""the mid-10th century BCE""]",open,
+nq-2196,nq_open,who does the voice of amy on futurama,"[""Lauren Tom""]",open,
+nq-30,nq_open,when was the first hunger games book published,"[""September 14, 2008"", ""2008""]",open,
+nq-203,nq_open,when did ole miss beat alabama in football,"[""October 3, 1970"", ""September 11, 1976"", ""October 13, 2001"", ""October 27, 1894"", ""October 18, 2003"", ""November 5, 1910"", ""October 8, 1988"", ""October 4, 2014"", ""September 19, 2015"", ""October 5, 1968""]",open,
+nq-3430,nq_open,what is the minimum number of parties required to enter into a deed,"[""two parties""]",open,
+nq-2464,nq_open,who was the girl that played cindy lou who,"[""Taylor Michel Momsen""]",open,
+nq-1071,nq_open,when did muhammad ali win an olympic gold medal,"[""1960""]",open,
+nq-3125,nq_open,when did world war 2 officially start and end,"[""1939"", ""1945"", ""2\u00a0September\u00a01945"", ""1\u00a0September\u00a01939""]",open,
+nq-807,nq_open,who is the current director of the us mint,"[""David J. Ryder"", ""David Motl""]",open,
+nq-969,nq_open,what is the symbol for christmas in brazil,"[""Nativity scene"", ""Christmas Tree""]",open,
+nq-2259,nq_open,what is the oasis in ready player one,"[""a virtual reality simulator""]",open,
+nq-461,nq_open,who is jojo in horton hears a who,"[""Jesse McCartney""]",open,
+nq-192,nq_open,who wins the next iron chef super chefs,"[""Zakarian"", ""Geoffrey Zakarian""]",open,
+nq-3394,nq_open,how do you spell padawan from star wars,"[""Padawan""]",open,
+nq-1178,nq_open,who sold the most records elvis or the beatles,"[""The Beatles""]",open,
+nq-2353,nq_open,who sang the song if loving you is wrong i don't want to be right,"[""The Emotions"", ""Luther Ingram""]",open,
+nq-2658,nq_open,when does panic at the disco album come out,"[""December 15, 2017""]",open,
+nq-166,nq_open,when is season 2 of jessica jones being released,"[""March 8, 2018""]",open,
+nq-3043,nq_open,which supreme court judge has surved in international court of justice,"[""Dalveer Bhandari""]",open,
+nq-1653,nq_open,what's the biggest country in western europe,"[""Russia*"", ""Russia"", ""France""]",open,
+nq-2057,nq_open,when is the new jurassic world game coming out,"[""June 12, 2018""]",open,
+nq-2686,nq_open,who was the first baseball player to be featured on a postage stamp,"[""Jackie Robinson""]",open,
+nq-578,nq_open,who was the girl in the video brenda got a baby,"[""Ethel \""Edy\"" Proctor""]",open,
+nq-1592,nq_open,the elements in each period have the same number of,"[""electron shells""]",open,
+nq-3276,nq_open,how long do former presidents get secret service protection,"[""lifetime protection"", ""lifetime""]",open,
+nq-1398,nq_open,when did men's curling start in the olympics,"[""1924"", ""1998"", ""1998 Nagano Games""]",open,
+nq-2817,nq_open,who introduced the first chrismas tree to the uk,"[""Charlotte of Mecklenburg-Strelitz""]",open,
+nq-3030,nq_open,who sang the song suddenly with olivia newton john,"[""Cliff Richard""]",open,
+nq-194,nq_open,who sings the whiskey ain't workin anymore,"[""Dennis Locorriere"", ""Marty Stuart"", ""Travis Tritt"", ""Tim Passmore"", ""Travis Tritt and Marty Stuart""]",open,
+nq-2078,nq_open,who played the king in the ten commandments,"[""Yul Brynner"", ""Woodrow Strode""]",open,
+nq-1553,nq_open,in texas how is the commissioner of insurance placed in office,"[""Appointed""]",open,
+nq-3489,nq_open,when boy meets girl waiting for a star to fall,"[""1988""]",open,
+nq-2855,nq_open,the boiling point of water is 100 degrees celsius express this in si units,"[""100\u00a0\u00b0C""]",open,
+nq-3265,nq_open,when was the last time ny rangers won stanley cup,"[""1993\u201394""]",open,
+nq-393,nq_open,where does the formation of atp take place,"[""plasma membrane in bacteria"", ""inner mitochondrial membrane"", ""thylakoid membrane"", ""mitochondrial membrane in eukaryotes""]",open,
+nq-2687,nq_open,what type of car is a g wagon,"[""Mercedes-Benz""]",open,
+nq-1064,nq_open,who played the girl in my two dads,"[""Staci Keanan""]",open,
+nq-3387,nq_open,when are general elections held in the us,"[""every two to six years""]",open,
+nq-2162,nq_open,which domain of life are humans members of,"[""Eukarya""]",open,
+nq-1242,nq_open,who did the united states win its independence from,"[""the British Empire"", ""Great Britain""]",open,
+nq-1803,nq_open,when did where are you now come out,"[""February 27, 2015"", ""February\u00a027,\u00a02015""]",open,
+nq-2752,nq_open,the plane of earth's orbit is called the,"[""ecliptic""]",open,
