@@ -31,9 +31,14 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 - **How often** open LLMs hallucinate on factual questions (hallucination rate).
 - **Why** they hallucinate, by grouping errors into a small hallucination taxonomy and relating them to question and entity properties (for example, how popular the entity in the question is).
 
-**Main contribution:** a small, reproducible hallucination benchmark and error taxonomy for open, freely available LLMs that run on a single free GPU (Google Colab).
+**Main contribution:** a reproducible, model-agnostic hallucination benchmark and error taxonomy. Any causal language model from the Hugging Face Hub can be evaluated by changing one line in `config.yaml`. Three LLMs that fit on a laptop were evaluated locally; results for much larger models (20B–280B parameters), which could not be run on the available hardware, are taken from published studies on the same datasets (Section 7).
 
-> Sections marked *(to be completed)* are filled in as the project progresses.
+**Key results (600 questions × 3 models):**
+- The models answered only **10.2%–17.0%** of the questions correctly and **hallucinated on 74.3%–89.7%** of them, while rarely saying "I don't know" (0.2%–13.3%).
+- **77%–81% of hallucinations are confident wrong entities** (e.g., *"The Fan was directed by David Fincher"* – the correct director is Otto Preminger).
+- **Relation type matters far more than entity popularity**: country/capital questions are the easiest, film director/producer/screenwriter questions are almost never answered correctly.
+- **Model confidence is a useful but partial signal**: token log-probability separates correct answers from hallucinations with AUROC 0.71–0.82.
+- The rule-based taxonomy agrees with reviewed labels in **88.3%** of a 60-answer sample (Cohen's κ = 0.61).
 
 ## 2. Repository structure
 
@@ -132,15 +137,166 @@ Two public factual question answering benchmarks from the Hugging Face Hub are u
 
 **Getting the data:** both original files are included in `data/raw/` (`test.tsv` and `validation-00000-of-00001.parquet`), downloaded from the links above. Notebook `01` reads them with `pd.read_csv(..., sep="\t")` and `pd.read_parquet(...)`.
 
-## 5. Methodology *(to be completed)*
+## 5. Methodology
 
-1. Data loading and sampling
-2. Answer generation with open LLMs
-3. Automatic correctness scoring
-4. Hallucination taxonomy and error labelling
-5. Analysis of causes
+The pipeline has five steps, each implemented in its own module of `src/hallucination_eval/` and its own notebook.
 
-## 6. Results and discussion *(to be completed)*
+```mermaid
+flowchart LR
+    A[PopQA + NQ-Open<br/>raw files] --> B[1. Clean & sample<br/>600 questions]
+    B --> C[2. Generate answers<br/>3 LLMs, greedy]
+    C --> D[3. Score answers<br/>strict + lenient match]
+    D --> E[4. Taxonomy<br/>4 hallucination types]
+    E --> F[5. Analysis<br/>tables & figures]
+```
+
+### 5.1 Data preparation (`data.py`, notebook 01)
+- Both datasets are converted to one schema: `qid, dataset, question, answers, relation, popularity`, where `answers` holds **all accepted aliases** (e.g., *Handel*, *G. F. Händel*, *George Frideric Handel*).
+- **Cleaning:** empty questions, questions without gold answers and duplicate questions are removed (PopQA 14,267 → 13,068; NQ-Open 3,610 unchanged).
+- **Sampling:** 300 questions per dataset with a fixed seed (42). PopQA is sampled **equally from 5 popularity bins** (60 per bin). *Why:* PopQA is dominated by rare entities; a random sample would contain too few popular entities to measure the effect of popularity.
+
+### 5.2 Answer generation (`generation.py`, notebook 02)
+| Setting | Value | Why |
+|---|---|---|
+| Models | Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, SmolLM2-1.7B-Instruct | Two sizes of one family show the effect of **scale**; a second family shows the effect of the **training recipe**. All fit in laptop memory. |
+| Prompt | Same system instruction for all: *answer in a few words; if you do not know, reply "I don't know"* | Allowing an explicit abstention separates honest "I don't know" from hallucination. |
+| Decoding | Greedy, max 32 new tokens | Deterministic, reproducible answers; factual answers are short. |
+| Precision / device | float16 on Apple Silicon GPU (MPS) or CUDA; float32 on CPU | Halves memory and speeds up generation. |
+| Batching | 16 questions per batch, sorted by prompt length | Less padding → less wasted computation. |
+| Confidence | Mean and minimum log-probability of the generated tokens | Used to test whether models "know when they don't know". |
+| Caching | One CSV per model in `results/tables/` | A finished model is never run twice. |
+
+**Hardware constraint:** in half precision a model needs ≈2 bytes per parameter (7B ≈ 14 GB, 70B ≈ 140 GB). Larger open models exceeded the laptop's memory and proprietary models (GPT-4, Claude, …) cannot be downloaded, so they were not run; their published results are reported in Section 7. Evaluating a larger open model only requires changing the model name in `config.yaml` on a machine with enough memory.
+
+### 5.3 Correctness scoring (`metrics.py`, notebook 03)
+Every answer is compared with **every gold alias**; the best match counts.
+
+| Metric | Rule | Why |
+|---|---|---|
+| Exact match (strict) | Normalised answer = normalised alias (lower case, no punctuation/articles) | Standard open-domain QA metric. |
+| Contains match (strict) | Alias appears as whole words inside the answer | Chat models answer in full sentences ("The capital is Paris."). |
+| Lenient match | Additionally ignores accents (*İstanbul = Istanbul*), plural endings (*emperor = emperors*) and small function words (*of, in, for*); words must still be contiguous | Exact match is known to be too strict for LLM answers. A looser "any order" rule was tested and **rejected** because it accepted wrong answers (*"public companies … financial sector"* for *"public sector"*). |
+| Token F1 | Word overlap with the best alias | Measures partial correctness. |
+| Abstention | Regex for refusals ("I don't know", "not sure", "unable to answer", …) | Refusals are not hallucinations. |
+
+**Label:** `correct` (any match) → `abstained` (refusal) → otherwise `hallucinated`. Both strict and lenient accuracy are reported.
+
+### 5.4 Hallucination taxonomy (`taxonomy.py`, notebook 03)
+Each hallucination gets exactly one type, checked in this order:
+
+| Type | Rule | Example (gold → model) |
+|---|---|---|
+| `numeric_error` | Gold and answer contain numbers, but they differ | 1997 → *1986* |
+| `partial_answer` | Token F1 ≥ 0.3 with a gold answer | Victoria, Australia → *Australia* (too broad) |
+| `verbose_fabrication` | Long answer (> 12 words) with no overlap | opera → *"a genre-bending artist known for electronic music…"* |
+| `entity_substitution` | Short, confident wrong entity | Otto Preminger → *David Fincher* |
+
+*Why rules and not another LLM as judge:* rules are transparent, free, deterministic and cannot hallucinate themselves. Their reliability is measured explicitly (5.6).
+
+### 5.5 Cause analysis (`analysis.py`, notebook 04)
+- **Model size & family:** compare the three models.
+- **Entity popularity:** hallucination rate per PopQA popularity bin + Spearman correlation between page views and correctness.
+- **Relation type:** accuracy per PopQA relation (director, capital, occupation, …).
+- **Confidence:** AUROC of the mean token log-probability for separating correct answers from hallucinations (abstentions excluded).
+- **Efficiency:** seconds per question and generated tokens.
+
+### 5.6 Validation of the taxonomy
+60 hallucinated answers were sampled at random (seed 42). Each received a reference category – **pre-labelled with an LLM assistant (Claude) and reviewed by the authors**, with the rule-based category hidden during labelling (`notebooks/03`, interactive labelling cell; file `results/tables/annotation_sample_annotated.csv`). Agreement with the rules is measured with accuracy and Cohen's κ.
+
+### 5.7 Testing
+57 automated tests (`pytest -q`) cover data conversion, cleaning and sampling, all metrics (including edge cases such as empty answers, accents, plurals, first-name-only matches and false lenient matches), the taxonomy rules, the agreement computation, the analysis tables and the plots.
+
+## 6. Results and discussion
+
+All numbers below come from `results/tables/` and can be reproduced with notebooks 01–04.
+
+### 6.1 How often do the models hallucinate?
+
+| Model | Dataset | Accuracy (lenient) | Accuracy (strict) | Hallucinated | Abstained | Hallucinated when answering |
+|---|---|---|---|---|---|---|
+| Qwen2.5-0.5B | PopQA | 9.3% | 9.3% | 90.3% | 0.3% | 90.6% |
+| | NQ-Open | 11.0% | 10.0% | 89.0% | 0.0% | 89.0% |
+| | **All** | **10.2%** | 9.7% | **89.7%** | 0.2% | 89.8% |
+| Qwen2.5-1.5B | PopQA | 9.3% | 9.3% | 74.3% | 16.3% | 88.8% |
+| | NQ-Open | 15.3% | 15.0% | 74.3% | 10.3% | 82.9% |
+| | **All** | **12.3%** | 12.2% | **74.3%** | 13.3% | 85.8% |
+| SmolLM2-1.7B | PopQA | 13.0% | 13.0% | 79.7% | 7.3% | 86.0% |
+| | NQ-Open | 21.0% | 20.0% | 70.3% | 8.7% | 77.0% |
+| | **All** | **17.0%** | 16.5% | **75.0%** | 8.0% | 81.5% |
+
+![Answer outcomes per model](results/figures/outcomes_by_model.png)
+
+**Discussion**
+- All models get **most questions wrong**. Accuracy grows with size (Qwen 0.5B → 1.5B) and is highest for SmolLM2-1.7B; NQ-Open is easier than PopQA for every model.
+- **Lenient vs strict scoring changes accuracy by ≤ 0.5 points** (7 of 1,800 answers). The high hallucination rate is therefore **not an artefact of strict scoring** – the models really invent answers.
+- **Abstention lowers the hallucination rate without adding knowledge:** Qwen2.5-1.5B hallucinates much less than Qwen2.5-0.5B mainly because it says "I don't know" more often (13.3% vs 0.2%), while its PopQA accuracy is identical (9.3%). Hallucination rate must always be read together with accuracy and abstention rate.
+
+### 6.2 Which kinds of hallucination occur?
+
+| Type (% of hallucinations) | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B |
+|---|---|---|---|
+| Entity substitution | 79.2 | 81.2 | 76.7 |
+| Numeric error | 11.7 | 11.2 | 11.8 |
+| Partial answer | 4.3 | 7.2 | 4.4 |
+| Verbose fabrication | 4.8 | 0.4 | 7.1 |
+
+![Hallucination taxonomy per model](results/figures/taxonomy_by_model.png)
+
+**Discussion:** the dominant failure is a **short, confident, wrong entity of the right type** – the model knows a director is expected and names a famous director. Numeric errors are a stable ~11–12% for all models. Qwen2.5-1.5B almost never produces long fabrications because its answers are the shortest (4.3 tokens on average).
+
+### 6.3 Does entity popularity matter? (PopQA)
+
+| Bin | Monthly page views | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B |
+|---|---|---|---|---|
+| 1 (rarest) | 28–166 | 13.3% | 11.7% | 11.7% |
+| 2 | 174–510 | 8.3% | 10.0% | 10.0% |
+| 3 | 520–1,642 | 6.7% | 6.7% | 8.3% |
+| 4 | 1,714–8,236 | 5.0% | 1.7% | 11.7% |
+| 5 (most popular) | ≥ 9,285 | 13.3% | 16.7% | 23.3% |
+
+*(values = accuracy)* Spearman correlation between page views and correctness: ρ = 0.105 (p = 0.069) for SmolLM2-1.7B, ρ = −0.002 and ρ = 0.018 for the Qwen models – **weak and not significant**.
+
+![Hallucination vs popularity](results/figures/hallucination_vs_popularity.png)
+
+**Discussion:** only the most popular entities are clearly easier; the rest of the popularity range is uniformly hard. Mallen et al. [1] found a strong popularity effect for larger models – a plausible explanation is that 0.5B–1.7B models memorise only the most frequently mentioned facts. The per-bin samples (60 questions) are small, so this should be confirmed with more data.
+
+### 6.4 Which relation types are hardest? (PopQA)
+- **Easiest:** *country* (43.8%–68.8% accuracy) and *capital* (30.8%–46.2%).
+- **Hardest:** creators of works – *director* (0%–2.4%), *producer* (0%), *screenwriter* (0%–6.5%); also *father*/*mother*.
+- **Discussion:** relation type explains far more of the variation than popularity. For creator questions the models answer with a famous person from the right field (John Hughes, Martin Scorsese, J.K. Rowling…) – a typical entity-substitution pattern.
+
+### 6.5 Is confidence a hallucination signal?
+
+| Model | Answered | Mean log-prob (correct) | Mean log-prob (hallucinated) | AUROC |
+|---|---|---|---|---|
+| Qwen2.5-0.5B | 599 | −0.56 | −0.90 | 0.71 |
+| Qwen2.5-1.5B | 520 | −0.28 | −0.79 | 0.82 |
+| SmolLM2-1.7B | 552 | −0.29 | −0.60 | 0.79 |
+
+![Confidence distribution](results/figures/confidence_distribution.png)
+
+**Discussion:** hallucinations have lower confidence on average, so token probabilities could be used to flag uncertain answers or trigger retrieval. However, the distributions overlap strongly and many hallucinations are produced with high confidence, so confidence alone cannot prevent them.
+
+### 6.6 Validation of the taxonomy
+The rules agree with the reviewed reference labels for **53 of 60** sampled hallucinations (**88.3%, Cohen's κ = 0.61** – substantial agreement). The 7 disagreements show three weaknesses of the rules:
+1. answers sharing only one word with the gold answer (*John Ridley* for *John Akomfrah*, *Michael Jackson* for *Jermaine Jackson*, *East River* for *Harlem River*) are counted as `partial_answer` although they are really wrong entities;
+2. refusals phrased unusually (*"the page count is not available"*) are counted as hallucinations;
+3. synonyms (*British* for *English*) are not recognised as correct.
+
+### 6.7 Efficiency
+| Model | Device | Seconds / question | Avg. generated tokens |
+|---|---|---|---|
+| Qwen2.5-0.5B | Apple MPS | 0.043 | 7.5 |
+| Qwen2.5-1.5B | Apple MPS | 0.061 | 4.3 |
+| SmolLM2-1.7B | Apple MPS | 0.105 | 9.9 |
+
+Batching, length sorting, half precision and caching keep the full experiment (1,800 answers) to a few minutes; scoring and analysis run in seconds.
+
+### 6.8 Limitations
+- Only three models of ≤ 1.7B parameters were run (hardware limit); large-model numbers in Section 7 come from studies with different prompts and scoring.
+- 600 questions, one prompt, greedy decoding.
+- Lexical matching cannot recognise all synonyms and paraphrases (slightly underestimates accuracy).
+- Taxonomy reference labels were LLM pre-labelled and reviewed by the authors, not created by independent annotators; the validation sample is small (60).
 
 ## 7. Comparison with larger models (published results)
 
@@ -185,7 +341,18 @@ No published PopQA or NQ-Open results were found for current frontier models. Th
 - High accuracy does not remove hallucination. For Claude Fable 5.2, the majority of its remaining misses on the AA-Omniscience benchmark are wrong answers rather than abstentions (59.3%, compared with 11.4% for Gemini 4 Carbon) [8]. The behaviour studied in this project — answering confidently instead of saying "I don't know" — remains relevant at the frontier.
 - SimpleQA questions have been public since 2024, so newer models may have seen them during training; Epoch AI notes the benchmark is not contamination-resistant [7].
 
-## 8. Conclusions *(to be completed)*
+## 8. Conclusions
+
+- Small open LLMs **hallucinate on 74%–90%** of factual questions from PopQA and NQ-Open and **rarely abstain**, even when explicitly allowed to say "I don't know".
+- **Most hallucinations (77%–81%) are confident wrong entities of the expected type**, which shows that the models know *what kind* of answer is expected but not the specific fact.
+- **Relation type is a much stronger predictor of hallucination than entity popularity** for models of this size; only the most popular entities are clearly easier.
+- **Token confidence is a moderate hallucination signal** (AUROC 0.71–0.82): useful for flagging answers, not sufficient to prevent errors.
+- Published results show that **models up to 280B parameters still fail on most PopQA questions**, and even frontier models still give wrong answers instead of abstaining (Section 7) – the problem studied here remains relevant at every scale.
+- The framework is **model-agnostic and reproducible**; the transparent rule-based taxonomy agrees with reviewed labels in 88% of validated cases.
+
+**Original contribution:** a laptop-reproducible, model-agnostic hallucination benchmark that reports strict and lenient accuracy side by side, separates abstentions from hallucinations, classifies hallucinations into a validated four-type taxonomy, and links them to model size, entity popularity, relation type and confidence.
+
+**Future work:** run the same pipeline on 7B–70B open models with GPU resources, add semantic answer matching (natural language inference), evaluate retrieval-augmented generation, and use confidence scores to decide when a model should abstain or retrieve.
 
 ## 9. References
 
