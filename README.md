@@ -64,7 +64,7 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 3. Run the first cell. It clones this repository and installs the dependencies:
 
 ```bash
-!git clone https://github.com/<github-user>/NLP-LLM-Hallucination-Evaluation-Gr4.git
+!git clone https://github.com/MelosYmeri/NLP-LLM-Hallucination-Evaluation-Gr4.git
 %cd NLP-LLM-Hallucination-Evaluation-Gr4
 !pip install -q -r requirements.txt
 !pip install -q -e .
@@ -73,7 +73,7 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 ### Option B – Local Jupyter
 
 ```bash
-git clone https://github.com/<github-user>/NLP-LLM-Hallucination-Evaluation-Gr4.git
+git clone https://github.com/MelosYmeri/NLP-LLM-Hallucination-Evaluation-Gr4.git
 cd NLP-LLM-Hallucination-Evaluation-Gr4
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
