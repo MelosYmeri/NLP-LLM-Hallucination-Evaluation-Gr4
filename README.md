@@ -39,20 +39,31 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 
 ```
 .
-├── assets/                  # Logo and images used in this README
+├── assets/                          # Logo and images used in this README
 ├── data/
-│   ├── raw/                 # Original datasets (downloaded by the notebooks, not committed)
-│   └── processed/           # Cleaned and sampled question sets used in the experiments
-├── notebooks/               # Jupyter / Colab notebooks, one per project stage
-├── src/hallucination_eval/  # Reusable Python package (data loading, generation, metrics, taxonomy)
-├── tests/                   # Automated tests (pytest)
+│   ├── raw/                         # Original dataset files (downloaded manually, not committed)
+│   └── processed/questions.csv      # Cleaned and sampled questions used in the experiments
+├── notebooks/
+│   ├── 01_data_preparation.ipynb    # download, clean, sample PopQA + NQ-Open
+│   ├── 02_answer_generation.ipynb   # generate answers with every model
+│   ├── 03_evaluation_and_taxonomy.ipynb  # scoring + hallucination categories
+│   └── 04_analysis_and_results.ipynb     # tables and figures
+├── src/hallucination_eval/
+│   ├── config.py                    # config.yaml loading, seeds, folders
+│   ├── data.py                      # dataset download, cleaning, sampling
+│   ├── generation.py                # batched answer generation + confidence scores
+│   ├── metrics.py                   # exact match, token F1, contains match, abstention
+│   ├── taxonomy.py                  # hallucination categories + manual agreement check
+│   ├── analysis.py                  # result tables and plots
+│   └── pipeline.py                  # end-to-end runner (command line)
+├── tests/                           # Automated tests (pytest)
 ├── results/
-│   ├── figures/             # Plots used in the README and paper
-│   └── tables/              # CSV tables with metrics and model outputs
-├── paper/                   # IEEE-format project report
-├── config.yaml              # Central experiment settings (models, sample sizes, seeds)
-├── requirements.txt         # Python dependencies
-└── pyproject.toml           # Makes src/ installable with `pip install -e .`
+│   ├── figures/                     # Plots used in the README and paper
+│   └── tables/                      # Model answers, scores and metric tables (CSV)
+├── paper/                           # IEEE-format project report
+├── config.yaml                      # Datasets, sample size, models, generation settings
+├── requirements.txt                 # Python dependencies
+└── pyproject.toml                   # Makes src/ installable with `pip install -e .`
 ```
 
 ## 3. Installation and usage
@@ -84,20 +95,42 @@ jupyter notebook
 
 Small models (≤ 1.5B parameters) run on a laptop CPU or Apple Silicon. Larger models need a GPU.
 
+### Running the project
+
+1. Download the two dataset files (see [Dataset](#4-dataset)) into `data/raw/`.
+2. Run the notebooks in order (`01` → `04`). The models are downloaded automatically from the Hugging Face Hub the first time (internet needed).
+
+The same steps can be run from the command line:
+
+```bash
+python -m hallucination_eval.pipeline              # full run with config.yaml
+python -m hallucination_eval.pipeline --sample 20  # quick demo: 20 questions per dataset
+python -m hallucination_eval.pipeline --stage analyze  # only re-create tables and figures
+```
+
 ### Running the tests
 
 ```bash
 pytest -q
 ```
 
-## 4. Dataset *(to be completed)*
+## 4. Dataset
 
-| Property | Value |
-|---|---|
-| Source | *(to be completed)* |
-| Number of questions | *(to be completed)* |
-| Attributes | *(to be completed)* |
-| Size | *(to be completed)* |
+Two public factual question answering benchmarks from the Hugging Face Hub are used.
+
+| Property | PopQA | NQ-Open |
+|---|---|---|
+| Source | [akariasai/PopQA](https://huggingface.co/datasets/akariasai/PopQA) (`test.tsv`) | [google-research-datasets/nq_open](https://huggingface.co/datasets/google-research-datasets/nq_open) (`nq_open/validation-00000-of-00001.parquet`) |
+| Origin | Wikidata facts turned into questions (Mallen et al., 2023) | Real Google search queries (Kwiatkowski et al., 2019) |
+| Questions (original) | 14,267 | 3,610 |
+| Questions after cleaning | 13,068 (duplicate questions removed) | 3,610 |
+| Attributes | 17 (question, accepted answers, subject, relation, subject popularity, Wikidata ids, …) | 2 (question, accepted answers) |
+| File size | 5.2 MB | 0.2 MB |
+| Used for | *Why* analysis: entity popularity and relation type | Realistic open-domain questions |
+
+**Why these two datasets:** both have short gold answers with aliases, so correctness can be checked automatically. PopQA additionally stores how popular the subject entity is (Wikipedia page views), which lets us test whether models hallucinate more about rare entities.
+
+**Getting the data:** download the two files from the links above and put them in `data/raw/` with their original file names (`test.tsv` and `validation-00000-of-00001.parquet`). Notebook `01` reads them with `pd.read_csv(..., sep="\t")` and `pd.read_parquet(...)`.
 
 ## 5. Methodology *(to be completed)*
 

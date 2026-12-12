@@ -9,14 +9,23 @@ paths:
   tables: results/tables
   figures: results/figures
 
-# Values below are filled in during the data and generation steps.
 data:
-  datasets: []
-  sample_size_per_dataset: null
+  # popqa: entity-centric questions with entity popularity (Mallen et al., 2023)
+  # nq_open: real Google search questions (Kwiatkowski et al., 2019)
+  datasets: [popqa, nq_open]
+  sample_size_per_dataset: 300   # questions per dataset; use 20-50 for a quick demo
+  popularity_bins: 5             # PopQA is sampled equally from 5 popularity bins
 
-models: []
+# Open models that run on a laptop (CPU / Apple Silicon) or a free Colab T4 GPU.
+# Two sizes of the same family (Qwen) + a second family (SmolLM2) allow
+# comparing the effect of model size and of model family.
+models:
+  - Qwen/Qwen2.5-0.5B-Instruct
+  - Qwen/Qwen2.5-1.5B-Instruct
+  - HuggingFaceTB/SmolLM2-1.7B-Instruct
 
 generation:
   max_new_tokens: 32
-  temperature: 0.0     # greedy decoding for reproducible answers
   batch_size: 16
+
+annotation_sample_size: 60       # hallucinated answers sampled for manual label checking

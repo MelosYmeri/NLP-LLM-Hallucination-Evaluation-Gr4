@@ -21,9 +21,8 @@ hf_cache/
 *.pt
 *.ckpt
 
-# Raw datasets are downloaded by the notebooks, not committed
+# Raw dataset files are downloaded manually (links in README.md), not committed
 data/raw/*
-!data/raw/README.md
 
 # Test and tool caches
 .pytest_cache/
