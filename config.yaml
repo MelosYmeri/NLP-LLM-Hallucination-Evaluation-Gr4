@@ -1,0 +1,22 @@
+# Central experiment settings. Notebooks and src/ read values from here,
+# so an experiment can be changed without editing code.
+
+seed: 42
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  tables: results/tables
+  figures: results/figures
+
+# Values below are filled in during the data and generation steps.
+data:
+  datasets: []
+  sample_size_per_dataset: null
+
+models: []
+
+generation:
+  max_new_tokens: 32
+  temperature: 0.0     # greedy decoding for reproducible answers
+  batch_size: 16

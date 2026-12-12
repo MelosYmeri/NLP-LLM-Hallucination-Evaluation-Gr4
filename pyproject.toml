@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hallucination_eval"
+version = "0.1.0"
+description = "Evaluation framework for hallucination in LLMs on factual question answering (NLP course project, University of Prishtina)"
+authors = [
+    { name = "Festina Klinaku" },
+    { name = "Melos Ymeri" },
+]
+requires-python = ">=3.9"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

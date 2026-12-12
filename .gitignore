@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face / model caches and weights
+.cache/
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Raw datasets are downloaded by the notebooks, not committed
+data/raw/*
+!data/raw/README.md
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
