@@ -41,7 +41,7 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 .
 ├── assets/                          # Logo and images used in this README
 ├── data/
-│   ├── raw/                         # Original dataset files (downloaded manually, not committed)
+│   ├── raw/                         # Original dataset files (test.tsv, validation-00000-of-00001.parquet)
 │   └── processed/questions.csv      # Cleaned and sampled questions used in the experiments
 ├── notebooks/
 │   ├── 01_data_preparation.ipynb    # download, clean, sample PopQA + NQ-Open
@@ -97,7 +97,7 @@ Small models (≤ 1.5B parameters) run on a laptop CPU or Apple Silicon. Larger 
 
 ### Running the project
 
-1. Download the two dataset files (see [Dataset](#4-dataset)) into `data/raw/`.
+1. Make sure the two dataset files are in `data/raw/` (they are included in the repository; sources in [Dataset](#4-dataset)).
 2. Run the notebooks in order (`01` → `04`). The models are downloaded automatically from the Hugging Face Hub the first time (internet needed).
 
 The same steps can be run from the command line:
@@ -130,7 +130,7 @@ Two public factual question answering benchmarks from the Hugging Face Hub are u
 
 **Why these two datasets:** both have short gold answers with aliases, so correctness can be checked automatically. PopQA additionally stores how popular the subject entity is (Wikipedia page views), which lets us test whether models hallucinate more about rare entities.
 
-**Getting the data:** download the two files from the links above and put them in `data/raw/` with their original file names (`test.tsv` and `validation-00000-of-00001.parquet`). Notebook `01` reads them with `pd.read_csv(..., sep="\t")` and `pd.read_parquet(...)`.
+**Getting the data:** both original files are included in `data/raw/` (`test.tsv` and `validation-00000-of-00001.parquet`), downloaded from the links above. Notebook `01` reads them with `pd.read_csv(..., sep="\t")` and `pd.read_parquet(...)`.
 
 ## 5. Methodology *(to be completed)*
 
