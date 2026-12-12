@@ -1,0 +1,4 @@
+model,n_answered,mean_conf_correct,mean_conf_hallucinated,auroc
+HuggingFaceTB/SmolLM2-1.7B-Instruct,552,-0.287,-0.5984,0.7921
+Qwen/Qwen2.5-0.5B-Instruct,599,-0.5622,-0.9019,0.7085
+Qwen/Qwen2.5-1.5B-Instruct,520,-0.2815,-0.7861,0.8223

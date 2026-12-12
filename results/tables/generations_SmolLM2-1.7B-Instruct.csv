@@ -1,0 +1,614 @@
+qid,model,prediction,raw_output,mean_logprob,min_logprob,n_tokens,seconds_per_question,device
+popqa-5843852,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gabriele Muccino,Gabriele Muccino,-0.9077229499816895,-2.5391311645507812,7,0.1047,mps
+popqa-1757186,HuggingFaceTB/SmolLM2-1.7B-Instruct,Julia the Elder's father is Emperor Claudius.,Julia the Elder's father is Emperor Claudius.,-0.4514063000679016,-1.713942527770996,10,0.1047,mps
+popqa-2335818,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gridiron Australia plays American football.,Gridiron Australia plays American football.,-0.19038720428943634,-0.4447890520095825,7,0.1047,mps
+popqa-152871,HuggingFaceTB/SmolLM2-1.7B-Instruct,Neau is located in France.,Neau is located in France.,-0.2840011715888977,-1.079199194908142,7,0.1047,mps
+popqa-621561,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Man of the Year is David Fincher.,The producer of Man of the Year is David Fincher.,-0.7790426015853882,-3.212207078933716,13,0.1047,mps
+popqa-3237207,HuggingFaceTB/SmolLM2-1.7B-Instruct,David Mamet,David Mamet,-0.5953055024147034,-1.4388298988342285,3,0.1047,mps
+popqa-905814,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jang Yoon-jin,Jang Yoon-jin,-1.3743715286254883,-2.666461706161499,6,0.1047,mps
+popqa-2114057,HuggingFaceTB/SmolLM2-1.7B-Instruct,Steven Spielberg,Steven Spielberg,-0.700035035610199,-2.8607375621795654,5,0.1047,mps
+popqa-5959348,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Test was produced by David Fincher.,The Test was produced by David Fincher.,-0.9113671183586121,-3.794508695602417,10,0.1047,mps
+popqa-3467034,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rosa 'Ingrid Bergman' is a pink color.,Rosa 'Ingrid Bergman' is a pink color.,-0.3778786361217499,-1.8279088735580444,13,0.1047,mps
+popqa-398906,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Super is David Gillespie.,The producer of Super is David Gillespie.,-1.1023565530776978,-3.1805930137634277,10,0.1047,mps
+popqa-5624764,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rolland Golden was born in New York City.,Rolland Golden was born in New York City.,-0.2601495385169983,-2.1752965450286865,11,0.1047,mps
+popqa-2334482,HuggingFaceTB/SmolLM2-1.7B-Instruct,Eldest is written by Christopher Paolini.,Eldest is written by Christopher Paolini.,-0.29723280668258667,-1.3255263566970825,10,0.1047,mps
+popqa-4329724,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.453502893447876,-2.0535647869110107,5,0.1047,mps
+popqa-503136,HuggingFaceTB/SmolLM2-1.7B-Instruct,Prom is a musical genre.,Prom is a musical genre.,-0.42513754963874817,-0.8222096562385559,6,0.1047,mps
+popqa-4673212,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ji was directed by Zhang Yimou.,Ji was directed by Zhang Yimou.,-0.6342992782592773,-1.9373875856399536,10,0.1047,mps
+popqa-6549760,HuggingFaceTB/SmolLM2-1.7B-Instruct,Asmara,Asmara,-0.17563320696353912,-0.5177255868911743,3,0.1047,mps
+popqa-3061785,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alex Reid's occupation is a professional footballer.,Alex Reid's occupation is a professional footballer.,-0.4495507776737213,-1.7209031581878662,10,0.1047,mps
+popqa-5536574,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Fan was directed by David Fincher.,The Fan was directed by David Fincher.,-0.5981897711753845,-2.3994901180267334,10,0.1047,mps
+popqa-4727928,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Muse plays in the sport of American football.,John Muse plays in the sport of American football.,-0.5546342134475708,-1.353266716003418,10,0.1047,mps
+popqa-111819,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5836910009384155,-2.642085552215576,5,0.1047,mps
+popqa-755565,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sueca is in Spain.,Sueca is in Spain.,-0.19635799527168274,-0.6479136943817139,7,0.1047,mps
+popqa-805475,HuggingFaceTB/SmolLM2-1.7B-Instruct,Freddie Mercury,Freddie Mercury,-0.20605681836605072,-0.47709301114082336,3,0.1047,mps
+popqa-6340427,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alexandria is the capital of Egypt.,Alexandria is the capital of Egypt.,-0.09434285759925842,-0.8116803169250488,9,0.1047,mps
+popqa-4111969,HuggingFaceTB/SmolLM2-1.7B-Instruct,First Division plays football.,First Division plays football.,-0.48646363615989685,-0.7561798095703125,5,0.1047,mps
+popqa-2190379,HuggingFaceTB/SmolLM2-1.7B-Instruct,Croatia,Croatia,-0.27016907930374146,-0.8095153570175171,3,0.1047,mps
+popqa-185033,HuggingFaceTB/SmolLM2-1.7B-Instruct,Push is a drama film.,Push is a drama film.,-0.4685460031032562,-1.0215094089508057,6,0.1047,mps
+popqa-1441334,HuggingFaceTB/SmolLM2-1.7B-Instruct,The author of the New Testament is unknown.,The author of the New Testament is unknown.,-0.2121250033378601,-0.7493042349815369,9,0.1047,mps
+popqa-670165,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Demon is a horror film.,The Demon is a horror film.,-0.25983691215515137,-0.5081355571746826,8,0.1047,mps
+popqa-2729308,HuggingFaceTB/SmolLM2-1.7B-Instruct,George Orwell,George Orwell,-1.0447509288787842,-2.026350498199463,2,0.1047,mps
+popqa-3800204,HuggingFaceTB/SmolLM2-1.7B-Instruct,Crew is a sci-fi thriller.,Crew is a sci-fi thriller.,-0.46121978759765625,-2.192610740661621,10,0.1047,mps
+popqa-285278,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Rink was produced by David L. Wolper.,The Rink was produced by David L. Wolper.,-0.7982167601585388,-3.216526508331299,12,0.1047,mps
+popqa-2277386,HuggingFaceTB/SmolLM2-1.7B-Instruct,Johann Sebastian Bach,Johann Sebastian Bach,-0.3056361973285675,-1.0727674961090088,4,0.1047,mps
+popqa-5717624,HuggingFaceTB/SmolLM2-1.7B-Instruct,Canada,Canada,-1.1431218385696411,-1.1431218385696411,1,0.1047,mps
+popqa-3017758,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Innocent was written by Joseph Mankiewicz.,The Innocent was written by Joseph Mankiewicz.,-0.6971823573112488,-2.7826616764068604,12,0.1047,mps
+popqa-2923694,HuggingFaceTB/SmolLM2-1.7B-Instruct,Albert Hughes,Albert Hughes,-1.575335144996643,-2.8142902851104736,3,0.1047,mps
+popqa-2487104,HuggingFaceTB/SmolLM2-1.7B-Instruct,K is a novel by Kazuo Ishiguro.,K is a novel by Kazuo Ishiguro.,-0.8241983652114868,-2.8795084953308105,11,0.1047,mps
+popqa-5358173,HuggingFaceTB/SmolLM2-1.7B-Instruct,Otto Frankel's occupation is a financial analyst.,Otto Frankel's occupation is a financial analyst.,-0.4366779625415802,-2.7656543254852295,12,0.1047,mps
+popqa-3550407,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Kolno County, Poland.","Kolno County, Poland.",-0.2584277391433716,-0.7041621208190918,7,0.1047,mps
+popqa-4249065,HuggingFaceTB/SmolLM2-1.7B-Instruct,Eugene Guggenheim,Eugene Guggenheim,-0.697429358959198,-2.6137912273406982,6,0.1047,mps
+popqa-2780416,HuggingFaceTB/SmolLM2-1.7B-Instruct,The composer of Delta is unknown.,The composer of Delta is unknown.,-0.798109233379364,-2.488306999206543,7,0.1047,mps
+popqa-1808330,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5888627767562866,-2.6819987297058105,5,0.1047,mps
+popqa-4443973,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brian Helgeland,Brian Helgeland,-1.1054798364639282,-3.1798789501190186,5,0.1047,mps
+popqa-6098405,HuggingFaceTB/SmolLM2-1.7B-Instruct,Andrea Di Stefano,Andrea Di Stefano,-0.9629073143005371,-2.4327962398529053,5,0.1047,mps
+popqa-5282041,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Oliver,John Oliver,-1.1587432622909546,-1.8562169075012207,2,0.1047,mps
+popqa-4781423,HuggingFaceTB/SmolLM2-1.7B-Instruct,Meissen,Meissen,-0.44793304800987244,-1.3278956413269043,3,0.1047,mps
+popqa-3718761,HuggingFaceTB/SmolLM2-1.7B-Instruct,Saptapadi was produced by S. V. Rajan.,Saptapadi was produced by S. V. Rajan.,-0.7326258420944214,-3.261561155319214,14,0.1047,mps
+popqa-1093167,HuggingFaceTB/SmolLM2-1.7B-Instruct,Judaism,Judaism,-0.4707595109939575,-1.3539575338363647,3,0.1047,mps
+popqa-2181704,HuggingFaceTB/SmolLM2-1.7B-Instruct,Atsushi Kaneko's occupation is a professional wrestler.,Atsushi Kaneko's occupation is a professional wrestler.,-0.2346535474061966,-1.085188388824463,13,0.1047,mps
+popqa-1566943,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Yuriy Vernydub was born in Kiev, Ukraine.","Yuriy Vernydub was born in Kiev, Ukraine.",-0.21918568015098572,-1.836951494216919,14,0.1047,mps
+popqa-601728,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rajkumar Hirani,Rajkumar Hirani,-1.187857985496521,-3.1076242923736572,6,0.1047,mps
+popqa-1182127,HuggingFaceTB/SmolLM2-1.7B-Instruct,I'll Be There is a song by Marvin Gaye.,I'll Be There is a song by Marvin Gaye.,-0.5862470865249634,-3.0278728008270264,13,0.1047,mps
+popqa-5341182,HuggingFaceTB/SmolLM2-1.7B-Instruct,S. Rajkumar,S. Rajkumar,-1.430755376815796,-2.529937982559204,5,0.1047,mps
+popqa-1208048,HuggingFaceTB/SmolLM2-1.7B-Instruct,Eran Biton plays basketball.,Eran Biton plays basketball.,-0.3032439053058624,-1.7318216562271118,7,0.1047,mps
+popqa-2173537,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alessandra Mussolini's mother is Veronica Mussolini.,Alessandra Mussolini's mother is Veronica Mussolini.,-0.6761836409568787,-2.8791379928588867,12,0.1047,mps
+popqa-3423860,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kim Jee-woon,Kim Jee-woon,-0.524448573589325,-2.49067759513855,6,0.1047,mps
+popqa-6126841,HuggingFaceTB/SmolLM2-1.7B-Instruct,WLRA is in the United States.,WLRA is in the United States.,-0.39898404479026794,-1.4005000591278076,9,0.1047,mps
+popqa-2837000,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Hot Water is Mark Burg.,The producer of Hot Water is Mark Burg.,-1.2164872884750366,-3.630021810531616,9,0.1047,mps
+popqa-3878768,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5858646631240845,-2.657273530960083,5,0.1047,mps
+popqa-85538,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard Adams,Richard Adams,-1.6651618480682373,-2.6448802947998047,2,0.1047,mps
+popqa-1038213,HuggingFaceTB/SmolLM2-1.7B-Instruct,Javier Adame,Javier Adame,-1.3733482360839844,-2.798912763595581,4,0.1047,mps
+popqa-493880,HuggingFaceTB/SmolLM2-1.7B-Instruct,Guillermo del Toro,Guillermo del Toro,-0.5754265785217285,-2.25651216506958,6,0.1047,mps
+popqa-3238609,HuggingFaceTB/SmolLM2-1.7B-Instruct,Drama,Drama,-1.358078956604004,-2.2301197052001953,2,0.1047,mps
+popqa-4371247,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Good Night was written by Eric Idle.,The Good Night was written by Eric Idle.,-0.7905533909797668,-3.3630685806274414,10,0.1047,mps
+popqa-5312652,HuggingFaceTB/SmolLM2-1.7B-Instruct,Indie game,Indie game,-0.49201473593711853,-0.8826183676719666,3,0.1047,mps
+popqa-6192469,HuggingFaceTB/SmolLM2-1.7B-Instruct,"William Michael Rooke is a genre-bending artist, primarily known for his work in electronic music.","William Michael Rooke is a genre-bending artist, primarily known for his work in electronic music.",-0.6083590388298035,-1.8900537490844727,22,0.1047,mps
+popqa-3689415,HuggingFaceTB/SmolLM2-1.7B-Instruct,Charles Harrison's occupation is a film director.,Charles Harrison's occupation is a film director.,-0.4450824558734894,-2.3248374462127686,9,0.1047,mps
+popqa-2669469,HuggingFaceTB/SmolLM2-1.7B-Instruct,Anurag Kashyap,Anurag Kashyap,-0.3235659897327423,-1.0858898162841797,6,0.1047,mps
+popqa-6366281,HuggingFaceTB/SmolLM2-1.7B-Instruct,Khatchouk,Khatchouk,-1.0520752668380737,-1.9990794658660889,5,0.1047,mps
+popqa-993118,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for No Tears for the Dead is John Huston.,The screenwriter for No Tears for the Dead is John Huston.,-0.6439546942710876,-3.5427136421203613,16,0.1047,mps
+popqa-5584852,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rides is a documentary film.,Rides is a documentary film.,-0.639859139919281,-1.9551275968551636,7,0.1047,mps
+popqa-2680672,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Time and Tide was David Lean.,The director of Time and Tide was David Lean.,-0.595393717288971,-2.9789140224456787,11,0.1047,mps
+popqa-606374,HuggingFaceTB/SmolLM2-1.7B-Instruct,Crush is a romantic comedy film.,Crush is a romantic comedy film.,-0.4225732684135437,-1.9785871505737305,8,0.1047,mps
+popqa-1816280,HuggingFaceTB/SmolLM2-1.7B-Instruct,Norman Lear,Norman Lear,-0.8199541568756104,-2.3332817554473877,3,0.1047,mps
+popqa-1652607,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alexandre Aja,Alexandre Aja,-0.8720258474349976,-2.765435218811035,5,0.1047,mps
+popqa-6302842,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brian Koppelman,Brian Koppelman,-0.8837034702301025,-3.0325753688812256,6,0.1047,mps
+popqa-4900350,HuggingFaceTB/SmolLM2-1.7B-Instruct,The author of LETTERS is John Steinbeck.,The author of LETTERS is John Steinbeck.,-0.4834384620189667,-2.7555088996887207,12,0.1047,mps
+popqa-268976,HuggingFaceTB/SmolLM2-1.7B-Instruct,Remco Campert's father is Remco van der Meer.,Remco Campert's father is Remco van der Meer.,-0.7037369608879089,-2.6233277320861816,14,0.1047,mps
+popqa-1781815,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3073572516441345,-1.296383261680603,5,0.1047,mps
+popqa-1683089,HuggingFaceTB/SmolLM2-1.7B-Instruct,The author of LinkedIn is Reid Hoffman.,The author of LinkedIn is Reid Hoffman.,-0.37061628699302673,-2.018080234527588,8,0.1047,mps
+popqa-2867800,HuggingFaceTB/SmolLM2-1.7B-Instruct,Light is a musical genre.,Light is a musical genre.,-0.7777640223503113,-2.0672607421875,6,0.1047,mps
+popqa-1237971,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5549828410148621,-2.5196683406829834,5,0.1047,mps
+popqa-4265255,HuggingFaceTB/SmolLM2-1.7B-Instruct,Henk Bleker's occupation is a Dutch football coach.,Henk Bleker's occupation is a Dutch football coach.,-0.5343921184539795,-2.3512375354766846,12,0.1047,mps
+popqa-4331173,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.6086661219596863,-2.670287609100342,5,0.1047,mps
+popqa-561379,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kurt Vonnegut,Kurt Vonnegut,-0.8196314573287964,-2.215529680252075,5,0.1047,mps
+popqa-1141199,HuggingFaceTB/SmolLM2-1.7B-Instruct,Franz Schubert,Franz Schubert,-0.2945307791233063,-1.2059245109558105,5,0.1047,mps
+popqa-2198171,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for Believe in Me is David M. Stern.,The screenwriter for Believe in Me is David M. Stern.,-0.7876904606819153,-3.5180633068084717,13,0.1047,mps
+popqa-6025553,HuggingFaceTB/SmolLM2-1.7B-Instruct,Robert A. Heinlein,Robert A. Heinlein,-1.1314561367034912,-3.113706111907959,5,0.1047,mps
+popqa-650179,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gaziza Zhubanova's occupation is a politician.,Gaziza Zhubanova's occupation is a politician.,-0.3151060938835144,-2.825671911239624,13,0.1047,mps
+popqa-468395,HuggingFaceTB/SmolLM2-1.7B-Instruct,Louis XIII,Louis XIII,-0.6580486297607422,-1.175157070159912,2,0.1047,mps
+popqa-589254,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for The Blade is David S. Goyer.,The screenwriter for The Blade is David S. Goyer.,-0.35039952397346497,-1.866967797279358,15,0.1047,mps
+popqa-1327142,HuggingFaceTB/SmolLM2-1.7B-Instruct,Football,Football,-0.816938579082489,-1.6338688135147095,2,0.1047,mps
+popqa-4290975,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for Growing Up was Robert Altman.,The screenwriter for Growing Up was Robert Altman.,-0.8711192607879639,-3.351356029510498,11,0.1047,mps
+popqa-689074,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mark Burnett,Mark Burnett,-0.49998965859413147,-1.4795035123825073,3,0.1047,mps
+popqa-1405876,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ch'uch'u Apachita is located in the country of Mongolia.,Ch'uch'u Apachita is located in the country of Mongolia.,-0.38222259283065796,-1.8088605403900146,16,0.1047,mps
+popqa-6159701,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dick Powell,Dick Powell,-1.6752046346664429,-2.9114339351654053,3,0.1047,mps
+popqa-2590251,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Black and White was Michael Cimino.,The producer of Black and White was Michael Cimino.,-0.7906444072723389,-2.949613332748413,12,0.1047,mps
+popqa-5990053,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.7130434513092041,-3.3002331256866455,5,0.1047,mps
+popqa-6308524,HuggingFaceTB/SmolLM2-1.7B-Instruct,Joel Schumacher,Joel Schumacher,-0.677384078502655,-3.0430383682250977,5,0.1047,mps
+popqa-325841,HuggingFaceTB/SmolLM2-1.7B-Instruct,"John of Garland was born in Toledo, Spain.","John of Garland was born in Toledo, Spain.",-0.34264180064201355,-2.7132136821746826,11,0.1047,mps
+popqa-1367376,HuggingFaceTB/SmolLM2-1.7B-Instruct,Zipper is a musical genre.,Zipper is a musical genre.,-0.6790990829467773,-2.331364870071411,7,0.1047,mps
+popqa-3987120,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Edgar Manas was born in Moscow, Russia.","Edgar Manas was born in Moscow, Russia.",-0.3433409035205841,-2.9053971767425537,11,0.1047,mps
+popqa-5315051,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Now What? is a 1999 American comedy-drama film directed by David Dobkin. The film stars Ben Stiller, Owen Wilson,","Now What? is a 1999 American comedy-drama film directed by David Dobkin. The film stars Ben Stiller, Owen Wilson,",-0.8688654899597168,-3.1635217666625977,32,0.1047,mps
+popqa-312966,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michelangelo Antonioni,Michelangelo Antonioni,-0.17850551009178162,-0.6353976726531982,5,0.1047,mps
+popqa-2385440,HuggingFaceTB/SmolLM2-1.7B-Instruct,Goldust's father is Dude Love.,Goldust's father is Dude Love.,-0.60459965467453,-3.0049688816070557,9,0.1047,mps
+popqa-5965529,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Wood is a drama film.,The Wood is a drama film.,-0.42652958631515503,-1.7526270151138306,7,0.1047,mps
+popqa-1820354,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for Stories of Lost Souls is John Sayles.,The screenwriter for Stories of Lost Souls is John Sayles.,-0.5867052674293518,-3.429008960723877,14,0.1047,mps
+popqa-4315768,HuggingFaceTB/SmolLM2-1.7B-Instruct,Habit is in the United States.,Habit is in the United States.,-0.7421789765357971,-1.753050446510315,8,0.1047,mps
+popqa-3195572,HuggingFaceTB/SmolLM2-1.7B-Instruct,Randy Brown,Randy Brown,-2.1109964847564697,-2.9036080837249756,3,0.1047,mps
+popqa-5459792,HuggingFaceTB/SmolLM2-1.7B-Instruct,J.D. Salinger,J.D. Salinger,-0.7461164593696594,-2.6879286766052246,7,0.1047,mps
+popqa-1576553,HuggingFaceTB/SmolLM2-1.7B-Instruct,Aim is a singer.,Aim is a singer.,-0.6386614441871643,-2.5708844661712646,6,0.1047,mps
+popqa-5489994,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mark Twain practiced Christianity.,Mark Twain practiced Christianity.,-0.5676180124282837,-1.2246650457382202,5,0.1047,mps
+popqa-4591787,HuggingFaceTB/SmolLM2-1.7B-Instruct,Bundaberg,Bundaberg,-0.7242265939712524,-1.4862370491027832,4,0.1047,mps
+popqa-4280000,HuggingFaceTB/SmolLM2-1.7B-Instruct,Peter Paul Rubens is a genre of Baroque art.,Peter Paul Rubens is a genre of Baroque art.,-0.3694617450237274,-1.0124053955078125,11,0.1047,mps
+popqa-2155451,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Michael Jackson's occupation is a singer, songwriter, and dancer.","Michael Jackson's occupation is a singer, songwriter, and dancer.",-0.18748600780963898,-0.6945067644119263,14,0.1047,mps
+popqa-3047606,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Passport is David Fincher.,The director of Passport is David Fincher.,-0.8113882541656494,-3.306976795196533,11,0.1047,mps
+popqa-2490193,HuggingFaceTB/SmolLM2-1.7B-Instruct,Drama,Drama,-1.0066999197006226,-1.7995541095733643,2,0.1047,mps
+popqa-2085702,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard Rodgers,Richard Rodgers,-0.6878700256347656,-1.572288155555725,3,0.1047,mps
+popqa-1945024,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rajkumar Hirani,Rajkumar Hirani,-1.0412440299987793,-2.1877541542053223,6,0.1047,mps
+popqa-5584661,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ride is a song by the band Coldplay.,Ride is a song by the band Coldplay.,-0.8379993438720703,-2.4476301670074463,11,0.1047,mps
+popqa-4482534,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Antoine Richard was born in Paris, France.","Antoine Richard was born in Paris, France.",-0.2063058316707611,-1.362666130065918,10,0.1047,mps
+popqa-1227698,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kiss was produced by Don Henley and Glenn Frey.,Kiss was produced by Don Henley and Glenn Frey.,-0.6253365874290466,-2.499941110610962,13,0.1047,mps
+popqa-6305221,HuggingFaceTB/SmolLM2-1.7B-Instruct,Stanislaw Lem,Stanislaw Lem,-0.4861624240875244,-1.7529317140579224,4,0.1047,mps
+popqa-6493916,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ava is located in the United States.,Ava is located in the United States.,-0.36487191915512085,-1.124202847480774,9,0.1047,mps
+popqa-778964,HuggingFaceTB/SmolLM2-1.7B-Instruct,Morocco,Morocco,-0.29253053665161133,-0.8123091459274292,3,0.1047,mps
+popqa-2381396,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Melbourne is the capital of Victoria, a state in Australia.","Melbourne is the capital of Victoria, a state in Australia.",-0.29466676712036133,-0.8843887448310852,13,0.1047,mps
+popqa-5812793,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.6298277378082275,-2.831760883331299,5,0.1047,mps
+popqa-4760447,HuggingFaceTB/SmolLM2-1.7B-Instruct,Judith Rakers's occupation is a film director.,Judith Rakers's occupation is a film director.,-0.5506136417388916,-2.698544979095459,11,0.1047,mps
+popqa-3888188,HuggingFaceTB/SmolLM2-1.7B-Instruct,Bernard Berenson,Bernard Berenson,-0.762630045413971,-1.5638623237609863,5,0.1047,mps
+popqa-1657474,HuggingFaceTB/SmolLM2-1.7B-Instruct,Wayne Gretzky's father is Vernon Gretzky.,Wayne Gretzky's father is Vernon Gretzky.,-0.2014906257390976,-1.3110477924346924,13,0.1047,mps
+popqa-1138488,HuggingFaceTB/SmolLM2-1.7B-Instruct,Claude Debussy,Claude Debussy,-0.32744911313056946,-1.9249833822250366,6,0.1047,mps
+popqa-6101642,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.4954458773136139,-2.178168535232544,5,0.1047,mps
+popqa-5156801,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Humbert of Silva Candida is a medieval saint, and his religion is Christianity.","Humbert of Silva Candida is a medieval saint, and his religion is Christianity.",-0.4312291741371155,-1.4681286811828613,17,0.1047,mps
+popqa-6290198,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5001124739646912,-2.2453813552856445,5,0.1047,mps
+popqa-2108675,HuggingFaceTB/SmolLM2-1.7B-Instruct,Modern Talking is a genre of music.,Modern Talking is a genre of music.,-0.5154647827148438,-1.094915509223938,8,0.1047,mps
+popqa-2088053,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mr. Olympia is a bodybuilder.,Mr. Olympia is a bodybuilder.,-0.43089544773101807,-1.1539610624313354,9,0.1047,mps
+popqa-243029,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Tomb was produced by David Gillespie.,The Tomb was produced by David Gillespie.,-0.8884023427963257,-3.6360955238342285,10,0.1047,mps
+popqa-2250993,HuggingFaceTB/SmolLM2-1.7B-Instruct,Yannis Ritsos's occupation is a Greek poet.,Yannis Ritsos's occupation is a Greek poet.,-0.21861940622329712,-0.893802285194397,13,0.1047,mps
+popqa-74884,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dance music,Dance music,-1.326762080192566,-1.7793264389038086,3,0.1047,mps
+popqa-2480274,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jason Reitman,Jason Reitman,-1.3855379819869995,-2.7801666259765625,5,0.1047,mps
+popqa-5725044,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.14756855368614197,-0.5106096863746643,5,0.1047,mps
+popqa-5420456,HuggingFaceTB/SmolLM2-1.7B-Instruct,S. Ramadasan,S. Ramadasan,-1.286227822303772,-2.3508970737457275,5,0.1047,mps
+popqa-2551213,HuggingFaceTB/SmolLM2-1.7B-Instruct,William Blake,William Blake,-1.327639102935791,-1.9796470403671265,2,0.1047,mps
+popqa-285881,HuggingFaceTB/SmolLM2-1.7B-Instruct,Suetonius,Suetonius,-0.3992823660373688,-1.197765827178955,3,0.1047,mps
+popqa-1446642,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rodrigo Cortés's occupation is a film director.,Rodrigo Cortés's occupation is a film director.,-0.33324339985847473,-1.8543239831924438,12,0.1047,mps
+popqa-1504893,HuggingFaceTB/SmolLM2-1.7B-Instruct,The composer of The O.C. is Alan Silvestri.,The composer of The O.C. is Alan Silvestri.,-0.38569408655166626,-2.457341432571411,14,0.1047,mps
+popqa-666358,HuggingFaceTB/SmolLM2-1.7B-Instruct,Quentin Tarantino,Quentin Tarantino,-0.34417274594306946,-1.6067622900009155,5,0.1047,mps
+popqa-4739577,HuggingFaceTB/SmolLM2-1.7B-Instruct,Luchino Visconti,Luchino Visconti,-0.6637575030326843,-2.497976779937744,6,0.1047,mps
+popqa-2665068,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alan Parker,Alan Parker,-1.425533652305603,-2.986490249633789,3,0.1047,mps
+popqa-1941,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Hallsberg is the capital of Östergötland County, Sweden.","Hallsberg is the capital of Östergötland County, Sweden.",-0.14315925538539886,-0.7232022285461426,17,0.1047,mps
+popqa-1909249,HuggingFaceTB/SmolLM2-1.7B-Instruct,Literary Fiction,Literary Fiction,-0.7316396832466125,-1.3183284997940063,3,0.1047,mps
+popqa-540848,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tattoo was directed by David Fincher.,Tattoo was directed by David Fincher.,-0.7510207891464233,-3.2687175273895264,10,0.1047,mps
+popqa-1085889,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Den was directed by David Fincher.,The Den was directed by David Fincher.,-0.7805951833724976,-3.1982052326202393,10,0.1047,mps
+popqa-3654180,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brian Helgeland,Brian Helgeland,-0.8083000183105469,-2.6146256923675537,5,0.1047,mps
+popqa-4767525,HuggingFaceTB/SmolLM2-1.7B-Instruct,Stephen King,Stephen King,-0.0457756482064724,-0.08998646587133408,2,0.1047,mps
+popqa-632385,HuggingFaceTB/SmolLM2-1.7B-Instruct,John G. Blyberg,John G. Blyberg,-1.3086193799972534,-2.2391517162323,6,0.1047,mps
+popqa-329810,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for A Double Life is Joseph Stein.,The screenwriter for A Double Life is Joseph Stein.,-0.7822538614273071,-3.312518835067749,11,0.1047,mps
+popqa-5945781,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Only Way was written by John Patrick Shanley.,The Only Way was written by John Patrick Shanley.,-0.8939525485038757,-3.1657907962799072,11,0.1047,mps
+popqa-1001163,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dave Barry,Dave Barry,-0.5014050006866455,-0.9250608086585999,3,0.1047,mps
+popqa-3479252,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Between God is Alejandro González Iñárritu.,The director of Between God is Alejandro González Iñárritu.,-0.5222873687744141,-3.5001776218414307,18,0.1047,mps
+popqa-1562438,HuggingFaceTB/SmolLM2-1.7B-Instruct,Marshall is in the United States.,Marshall is in the United States.,-0.2142064869403839,-0.8498358726501465,8,0.1047,mps
+popqa-1887723,HuggingFaceTB/SmolLM2-1.7B-Instruct,Adelaide Castronovo,Adelaide Castronovo,-0.706446647644043,-1.6026703119277954,6,0.1047,mps
+popqa-4741585,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Williams Tobey's occupation is a professional baseball player.,John Williams Tobey's occupation is a professional baseball player.,-0.46986761689186096,-2.1315762996673584,12,0.1047,mps
+popqa-6388189,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mark Jonas plays baseball.,Mark Jonas plays baseball.,-0.3053298890590668,-1.6015310287475586,6,0.1047,mps
+popqa-4915538,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Karl-Hans Riehm was born in Berlin, Germany.","Karl-Hans Riehm was born in Berlin, Germany.",-0.16966956853866577,-2.05216121673584,15,0.1047,mps
+popqa-5026333,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.6320079565048218,-2.8403480052948,5,0.1047,mps
+popqa-588420,HuggingFaceTB/SmolLM2-1.7B-Instruct,Steve Harrigan,Steve Harrigan,-0.537261426448822,-1.3302000761032104,4,0.1047,mps
+popqa-671587,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ken Burns,Ken Burns,-1.4417768716812134,-1.5937182903289795,2,0.1047,mps
+popqa-6533971,HuggingFaceTB/SmolLM2-1.7B-Instruct,David Fincher,David Fincher,-0.9186472296714783,-2.7473111152648926,4,0.1047,mps
+popqa-1068785,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Culture of Collaboration is written by Michael Lopp.,The Culture of Collaboration is written by Michael Lopp.,-0.8068724274635315,-2.607740879058838,11,0.1047,mps
+popqa-569345,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Met is in London, United Kingdom.","The Met is in London, United Kingdom.",-0.307693213224411,-0.6872206330299377,9,0.1047,mps
+popqa-4628474,HuggingFaceTB/SmolLM2-1.7B-Instruct,Eric Bogosel,Eric Bogosel,-1.1014803647994995,-2.320484161376953,5,0.1047,mps
+popqa-6415231,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Revenge is David Fincher.,The producer of Revenge is David Fincher.,-0.7244703769683838,-2.9501469135284424,12,0.1047,mps
+popqa-2197943,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Belarmino Mario Chipongue was born in San Lorenzo, Argentina.","Belarmino Mario Chipongue was born in San Lorenzo, Argentina.",-0.48154762387275696,-2.7771072387695312,15,0.1047,mps
+popqa-2982700,HuggingFaceTB/SmolLM2-1.7B-Instruct,The author of Jack is John Steinbeck.,The author of Jack is John Steinbeck.,-0.6948449611663818,-2.7196602821350098,9,0.1047,mps
+popqa-55383,HuggingFaceTB/SmolLM2-1.7B-Instruct,Seventh-day Adventist Church is a Christian denomination.,Seventh-day Adventist Church is a Christian denomination.,-0.22611135244369507,-0.6789076328277588,12,0.1047,mps
+popqa-284236,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Circle was written by Dave Eggers.,The Circle was written by Dave Eggers.,-0.547396719455719,-1.941523551940918,9,0.1047,mps
+popqa-5046496,HuggingFaceTB/SmolLM2-1.7B-Instruct,M is attributed to the author unknown.,M is attributed to the author unknown.,-1.0196986198425293,-1.677519679069519,8,0.1047,mps
+popqa-879565,HuggingFaceTB/SmolLM2-1.7B-Instruct,The father of Legion is Legion's mother.,The father of Legion is Legion's mother.,-0.5768269896507263,-1.704574704170227,9,0.1047,mps
+popqa-2806266,HuggingFaceTB/SmolLM2-1.7B-Instruct,Cory Doctorow,Cory Doctorow,-0.7471221089363098,-1.864241361618042,4,0.1047,mps
+popqa-1722071,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rhea Silvia was a queen.,Rhea Silvia was a queen.,-0.4403430223464966,-1.34576416015625,8,0.1047,mps
+popqa-5278055,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alan Liu,Alan Liu,-1.0618793964385986,-2.8557987213134766,3,0.1047,mps
+popqa-1983309,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sam Wood,Sam Wood,-1.1499983072280884,-2.179593324661255,2,0.1047,mps
+popqa-3714873,HuggingFaceTB/SmolLM2-1.7B-Instruct,Lucy DeVito's mother is Mary DeVito.,Lucy DeVito's mother is Mary DeVito.,-0.4419345259666443,-3.377882719039917,13,0.1047,mps
+popqa-5884629,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Leeper,John Leeper,-1.840943455696106,-2.279005289077759,3,0.1047,mps
+popqa-1746948,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Island was produced by Jerry Bruckheimer Films.,The Island was produced by Jerry Bruckheimer Films.,-0.4618336856365204,-1.8467657566070557,11,0.1047,mps
+popqa-4990707,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Brian Kerwin was born in Seattle, Washington.","Brian Kerwin was born in Seattle, Washington.",-0.32027217745780945,-2.9808757305145264,11,0.1047,mps
+popqa-1051164,HuggingFaceTB/SmolLM2-1.7B-Instruct,James Cameron,James Cameron,-2.0130879878997803,-2.9954183101654053,2,0.1047,mps
+popqa-6082176,HuggingFaceTB/SmolLM2-1.7B-Instruct,Upper Midwest forest-savanna transition is in the United States.,Upper Midwest forest-savanna transition is in the United States.,-0.1922265589237213,-1.1486097574234009,13,0.1047,mps
+popqa-3825824,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Dale Polley was born in Toronto, Ontario, Canada.","Dale Polley was born in Toronto, Ontario, Canada.",-0.3792335093021393,-3.5940651893615723,13,0.1047,mps
+popqa-4918133,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gone is a song by American singer-songwriter Taylor Swift.,Gone is a song by American singer-songwriter Taylor Swift.,-0.6902285218238831,-2.2019777297973633,14,0.1047,mps
+popqa-5139062,HuggingFaceTB/SmolLM2-1.7B-Instruct,Melissa Benn's mother is actress and director Jane Benn.,Melissa Benn's mother is actress and director Jane Benn.,-1.197839379310608,-3.3290185928344727,12,0.1047,mps
+popqa-6531245,HuggingFaceTB/SmolLM2-1.7B-Instruct,Hideki Kojima,Hideki Kojima,-0.5139514803886414,-1.061994194984436,6,0.1047,mps
+popqa-559571,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard Donner,Richard Donner,-1.7392767667770386,-3.2115659713745117,3,0.1047,mps
+popqa-5895957,HuggingFaceTB/SmolLM2-1.7B-Instruct,Leeuwarden,Leeuwarden,-0.05136381462216377,-0.2050314098596573,4,0.1047,mps
+popqa-6213518,HuggingFaceTB/SmolLM2-1.7B-Instruct,Neil Gaiman,Neil Gaiman,-0.7056469321250916,-2.7817230224609375,4,0.1047,mps
+popqa-203286,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Kensho Ono was born in Tokyo, Japan.","Kensho Ono was born in Tokyo, Japan.",-0.16711659729480743,-1.1055552959442139,12,0.1047,mps
+popqa-781598,HuggingFaceTB/SmolLM2-1.7B-Instruct,Pan was produced by Michael Caine.,Pan was produced by Michael Caine.,-1.1978052854537964,-3.7262306213378906,8,0.1047,mps
+popqa-6340057,HuggingFaceTB/SmolLM2-1.7B-Instruct,Daniel Manzato plays soccer.,Daniel Manzato plays soccer.,-0.38182541728019714,-1.9585305452346802,7,0.1047,mps
+popqa-3467867,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ann Patchett,Ann Patchett,-0.5308144092559814,-1.7741327285766602,4,0.1047,mps
+popqa-4861552,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kin is a novel by James Joyce.,Kin is a novel by James Joyce.,-1.220519781112671,-3.872464895248413,9,0.1047,mps
+popqa-4516392,HuggingFaceTB/SmolLM2-1.7B-Instruct,Lexington,Lexington,-0.3526991009712219,-0.7015893459320068,2,0.1047,mps
+popqa-4904216,HuggingFaceTB/SmolLM2-1.7B-Instruct,Claude Debussy,Claude Debussy,-0.2805711328983307,-1.6404908895492554,6,0.1047,mps
+popqa-610091,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tony Conrad,Tony Conrad,-1.7573083639144897,-2.4596307277679443,3,0.1047,mps
+popqa-4409015,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5094614624977112,-2.3009305000305176,5,0.1047,mps
+popqa-1974999,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tanya is a novel by Russian author Anna Karenina.,Tanya is a novel by Russian author Anna Karenina.,-0.4585817754268646,-1.6456700563430786,12,0.1047,mps
+popqa-2584513,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Walking Dead is written by Robert Kirkman.,The Walking Dead is written by Robert Kirkman.,-0.19502127170562744,-0.646432101726532,10,0.1047,mps
+popqa-2734110,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jodi Picoult,Jodi Picoult,-0.7308001518249512,-2.3123416900634766,4,0.1047,mps
+popqa-5021556,HuggingFaceTB/SmolLM2-1.7B-Instruct,Louis H. Pollak was born in New York City.,Louis H. Pollak was born in New York City.,-0.15891040861606598,-1.136465072631836,12,0.1047,mps
+popqa-3287643,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alfredo Narciso's occupation is a professional wrestler.,Alfredo Narciso's occupation is a professional wrestler.,-0.3397565484046936,-1.8201977014541626,13,0.1047,mps
+popqa-5072270,HuggingFaceTB/SmolLM2-1.7B-Instruct,Many Moons is a musical genre.,Many Moons is a musical genre.,-0.38026055693626404,-1.4322386980056763,8,0.1047,mps
+popqa-1729013,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brannon Braga,Brannon Braga,-0.2092847377061844,-1.0039395093917847,5,0.1047,mps
+popqa-6029812,HuggingFaceTB/SmolLM2-1.7B-Instruct,Toni Morrison,Toni Morrison,-1.065497875213623,-2.2396445274353027,3,0.1047,mps
+popqa-4107960,HuggingFaceTB/SmolLM2-1.7B-Instruct,James Cameron,James Cameron,-1.1871109008789062,-2.180053234100342,2,0.1047,mps
+popqa-1554687,HuggingFaceTB/SmolLM2-1.7B-Instruct,Zheng Chenggong's mother is unknown.,Zheng Chenggong's mother is unknown.,-0.8232647180557251,-2.5780692100524902,10,0.1047,mps
+popqa-2836661,HuggingFaceTB/SmolLM2-1.7B-Instruct,G.K. Chesterton,G.K. Chesterton,-0.6533111929893494,-2.880282402038574,6,0.1047,mps
+popqa-5346275,HuggingFaceTB/SmolLM2-1.7B-Instruct,J.G. Ballard,J.G. Ballard,-0.6751337647438049,-2.6514084339141846,6,0.1047,mps
+popqa-1611420,HuggingFaceTB/SmolLM2-1.7B-Instruct,Los Angeles Galaxy plays soccer.,Los Angeles Galaxy plays soccer.,-0.12762728333473206,-0.5585563778877258,6,0.1047,mps
+popqa-5918227,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Comic was directed by Peter Baynham.,The Comic was directed by Peter Baynham.,-0.7948784232139587,-2.7165322303771973,10,0.1047,mps
+popqa-774480,HuggingFaceTB/SmolLM2-1.7B-Instruct,Laishevo is the capital of the Republic of North Macedonia.,Laishevo is the capital of the Republic of North Macedonia.,-0.2732509672641754,-1.7396787405014038,14,0.1047,mps
+popqa-1159857,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Mall is John de Mol.,The director of Mall is John de Mol.,-1.1534734964370728,-3.4105281829833984,9,0.1047,mps
+popqa-4269063,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tim Heintz,Tim Heintz,-0.7494689226150513,-1.3859232664108276,4,0.1047,mps
+popqa-2935603,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Wild Life was produced by Warner Bros.,The Wild Life was produced by Warner Bros.,-0.5060412883758545,-2.995958089828491,10,0.1047,mps
+popqa-414447,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.27675360441207886,-1.1290656328201294,5,0.1047,mps
+popqa-917458,HuggingFaceTB/SmolLM2-1.7B-Instruct,Bill Kintner's occupation is a professional wrestler.,Bill Kintner's occupation is a professional wrestler.,-0.45103874802589417,-2.0747745037078857,12,0.1047,mps
+popqa-1826568,HuggingFaceTB/SmolLM2-1.7B-Instruct,Podgorica,Podgorica,-0.19776615500450134,-0.9403653144836426,5,0.1047,mps
+popqa-4689711,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Joe English was born in Birmingham, England.","Joe English was born in Birmingham, England.",-0.4007228910923004,-2.842931032180786,10,0.1047,mps
+popqa-92163,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Singer was written by Robert Aldrich.,The Singer was written by Robert Aldrich.,-1.1633925437927246,-3.4102632999420166,9,0.1047,mps
+popqa-3958710,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dirty was produced by Scott Frank.,Dirty was produced by Scott Frank.,-1.0746389627456665,-3.80218243598938,8,0.1047,mps
+popqa-1465433,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Overnight was produced by Adam Parrish.,The Overnight was produced by Adam Parrish.,-0.836174488067627,-4.000783920288086,12,0.1047,mps
+popqa-5901293,HuggingFaceTB/SmolLM2-1.7B-Instruct,Finland,Finland,-0.08719183504581451,-0.17438021302223206,2,0.1047,mps
+popqa-534816,HuggingFaceTB/SmolLM2-1.7B-Instruct,Baltimore,Baltimore,-0.12271234393119812,-0.3680429756641388,3,0.1047,mps
+popqa-734608,HuggingFaceTB/SmolLM2-1.7B-Instruct,Paul Beronica,Paul Beronica,-1.0383869409561157,-1.6854380369186401,4,0.1047,mps
+popqa-1022353,HuggingFaceTB/SmolLM2-1.7B-Instruct,Montpelier,Montpelier,-0.15925846993923187,-0.475392609834671,3,0.1047,mps
+popqa-3157421,HuggingFaceTB/SmolLM2-1.7B-Instruct,En Avant de Guingamp is a red wine.,En Avant de Guingamp is a red wine.,-0.398420125246048,-1.914689540863037,12,0.1047,mps
+popqa-6316142,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tokyo,Tokyo,-0.06423795223236084,-0.12843847274780273,2,0.1047,mps
+popqa-178508,HuggingFaceTB/SmolLM2-1.7B-Instruct,Maurice Ravel,Maurice Ravel,-0.5920743346214294,-2.5425374507904053,5,0.1047,mps
+popqa-5913237,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Body is a song by the American rock band The Body.,The Body is a song by the American rock band The Body.,-0.9334316849708557,-1.8192814588546753,13,0.1047,mps
+popqa-206780,HuggingFaceTB/SmolLM2-1.7B-Instruct,Liz Garbus,Liz Garbus,-1.3185088634490967,-2.628357172012329,4,0.1047,mps
+popqa-5196161,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Mod was George Martin.,The producer of Mod was George Martin.,-0.8776816725730896,-2.933300733566284,8,0.1047,mps
+popqa-1393634,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brian Helgeland,Brian Helgeland,-0.9962683916091919,-2.9159719944000244,5,0.1047,mps
+popqa-2341714,HuggingFaceTB/SmolLM2-1.7B-Instruct,Chrocutta,Chrocutta,-1.5337069034576416,-1.8612695932388306,4,0.1047,mps
+popqa-204496,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mutants is a science fiction film.,Mutants is a science fiction film.,-0.5229694843292236,-1.653935432434082,9,0.1047,mps
+popqa-5915554,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Cardinal was directed by Anthony Asquith.,The Cardinal was directed by Anthony Asquith.,-0.6901918053627014,-2.944370746612549,10,0.1047,mps
+popqa-292838,HuggingFaceTB/SmolLM2-1.7B-Instruct,The producer of Seeking Justice is David A. Rubin.,The producer of Seeking Justice is David A. Rubin.,-1.1038533449172974,-3.0859296321868896,12,0.1047,mps
+popqa-3096510,HuggingFaceTB/SmolLM2-1.7B-Instruct,Silly is a subgenre of comedy.,Silly is a subgenre of comedy.,-0.4386802017688751,-1.1581873893737793,8,0.1047,mps
+popqa-1046069,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5990400910377502,-2.6843841075897217,5,0.1047,mps
+popqa-2426501,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Caine,Michael Caine,-1.4278473854064941,-2.4634644985198975,3,0.1047,mps
+popqa-801894,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Juan Luis Guerra was born in San Cristóbal, Venezuela.","Juan Luis Guerra was born in San Cristóbal, Venezuela.",-0.29121133685112,-1.5224695205688477,16,0.1047,mps
+popqa-5223929,HuggingFaceTB/SmolLM2-1.7B-Instruct,J.J. Abrams,J.J. Abrams,-0.49934837222099304,-2.3458828926086426,6,0.1047,mps
+popqa-1684735,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Gerd Arntz was born in Berlin, Germany.","Gerd Arntz was born in Berlin, Germany.",-0.20667664706707,-2.0546910762786865,12,0.1047,mps
+popqa-1451981,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rich Brightman's occupation is a professional wrestler.,Rich Brightman's occupation is a professional wrestler.,-0.4249529540538788,-1.8987281322479248,11,0.1047,mps
+popqa-4205838,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alun Jones,Alun Jones,-1.3349218368530273,-2.8432726860046387,3,0.1047,mps
+popqa-2175983,HuggingFaceTB/SmolLM2-1.7B-Instruct,Arafan Camara's occupation is a football player.,Arafan Camara's occupation is a football player.,-0.32331904768943787,-2.027946710586548,12,0.1047,mps
+popqa-5600889,HuggingFaceTB/SmolLM2-1.7B-Instruct,Robert Gwilym is a British actor.,Robert Gwilym is a British actor.,-0.6042275428771973,-2.333808422088623,9,0.1047,mps
+popqa-1423912,HuggingFaceTB/SmolLM2-1.7B-Instruct,Boxing,Boxing,-0.5107031464576721,-1.0186195373535156,2,0.1047,mps
+popqa-71822,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Bells and Whistles was directed by David Fincher.,The Bells and Whistles was directed by David Fincher.,-0.6194193959236145,-3.496551752090454,14,0.1047,mps
+popqa-1487383,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Costa is a former professional footballer.,Michael Costa is a former professional footballer.,-0.5860826969146729,-1.4091863632202148,9,0.1047,mps
+popqa-5058126,HuggingFaceTB/SmolLM2-1.7B-Instruct,Asam,Asam,-1.19064462184906,-1.6687915325164795,2,0.1047,mps
+popqa-6002000,HuggingFaceTB/SmolLM2-1.7B-Instruct,Comedy,Comedy,-0.9185116291046143,-1.8282898664474487,2,0.1047,mps
+popqa-2876983,HuggingFaceTB/SmolLM2-1.7B-Instruct,Maurizio Belpietro's occupation is a film director.,Maurizio Belpietro's occupation is a film director.,-0.1958705335855484,-1.22050940990448,15,0.1047,mps
+popqa-4983702,HuggingFaceTB/SmolLM2-1.7B-Instruct,Bern,Bern,-0.6857156157493591,-0.6857156157493591,1,0.1047,mps
+popqa-2912283,HuggingFaceTB/SmolLM2-1.7B-Instruct,Stanley Tucci,Stanley Tucci,-0.5668034553527832,-2.121084451675415,4,0.1047,mps
+popqa-1000655,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Fagin,Michael Fagin,-1.205521583557129,-2.234290599822998,4,0.1047,mps
+popqa-5845627,HuggingFaceTB/SmolLM2-1.7B-Instruct,The author of Success is Napoleon Hill.,The author of Success is Napoleon Hill.,-0.6538232564926147,-2.391606092453003,8,0.1047,mps
+popqa-5901620,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Test the Store is David Gianatasio.,The director of Test the Store is David Gianatasio.,-0.9519294500350952,-3.6280975341796875,13,0.1047,mps
+popqa-5015775,HuggingFaceTB/SmolLM2-1.7B-Instruct,New Delhi,New Delhi,-0.2229110598564148,-0.44440656900405884,2,0.1047,mps
+popqa-5674250,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Salvage is John Frankenheimer.,The director of Salvage is John Frankenheimer.,-0.7406272888183594,-3.138284206390381,11,0.1047,mps
+popqa-1980835,HuggingFaceTB/SmolLM2-1.7B-Instruct,George Miller,George Miller,-1.1213929653167725,-1.213110327720642,2,0.1047,mps
+popqa-6323540,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard Donner,Richard Donner,-0.9469780325889587,-2.2498960494995117,3,0.1047,mps
+popqa-2840865,HuggingFaceTB/SmolLM2-1.7B-Instruct,Israel Andrade plays baseball.,Israel Andrade plays baseball.,-0.17520862817764282,-0.7253214716911316,6,0.1047,mps
+popqa-5762836,HuggingFaceTB/SmolLM2-1.7B-Instruct,Historical Fiction,Historical Fiction,-0.769325852394104,-1.0889381170272827,2,0.1047,mps
+popqa-4455734,HuggingFaceTB/SmolLM2-1.7B-Instruct,Penelope Lively,Penelope Lively,-0.3210870325565338,-1.0775799751281738,4,0.1047,mps
+popqa-782698,HuggingFaceTB/SmolLM2-1.7B-Instruct,Horror,Horror,-0.15719395875930786,-0.3143808841705322,2,0.1047,mps
+popqa-1556434,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gor is a science fiction novel.,Gor is a science fiction novel.,-0.5280025005340576,-1.3737688064575195,8,0.1047,mps
+popqa-481133,HuggingFaceTB/SmolLM2-1.7B-Instruct,Micro is a documentary film.,Micro is a documentary film.,-0.8234497904777527,-2.3390069007873535,6,0.1047,mps
+popqa-5906208,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tess Harper,Tess Harper,-1.5433741807937622,-1.6852587461471558,3,0.1047,mps
+popqa-4374533,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Henry C Bailey JR was born in San Francisco, California.","Henry C Bailey JR was born in San Francisco, California.",-0.4735170304775238,-3.174628496170044,12,0.1047,mps
+popqa-3817483,HuggingFaceTB/SmolLM2-1.7B-Instruct,Poland,Poland,-0.1825186014175415,-0.36495769023895264,2,0.1047,mps
+popqa-1567993,HuggingFaceTB/SmolLM2-1.7B-Instruct,Medicine,Medicine,-0.540777862071991,-0.540777862071991,1,0.1047,mps
+popqa-6269853,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jean-Baptiste de Lamarck's occupation is a naturalist.,Jean-Baptiste de Lamarck's occupation is a naturalist.,-0.13059549033641815,-0.552959680557251,14,0.1047,mps
+popqa-3768945,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.4630926251411438,-1.96657395362854,5,0.1047,mps
+popqa-5796224,HuggingFaceTB/SmolLM2-1.7B-Instruct,The religion of Southwestern Christian University is Christianity.,The religion of Southwestern Christian University is Christianity.,-0.2184101641178131,-0.9802535772323608,9,0.1047,mps
+popqa-3626526,HuggingFaceTB/SmolLM2-1.7B-Instruct,Danny Boyle,Danny Boyle,-0.33115896582603455,-0.7366094589233398,3,0.1047,mps
+popqa-2646541,HuggingFaceTB/SmolLM2-1.7B-Instruct,Anthony McCarey,Anthony McCarey,-1.1978867053985596,-2.416771173477173,5,0.1047,mps
+popqa-3354763,HuggingFaceTB/SmolLM2-1.7B-Instruct,Muslim,Muslim,-0.5474956035614014,-0.5474956035614014,1,0.1047,mps
+popqa-3360673,HuggingFaceTB/SmolLM2-1.7B-Instruct,Anymore is a pop music genre.,Anymore is a pop music genre.,-0.6603101491928101,-2.3730480670928955,9,0.1047,mps
+popqa-2761782,HuggingFaceTB/SmolLM2-1.7B-Instruct,Chance the Cat was directed by Tom and Jerry Karpowitz.,Chance the Cat was directed by Tom and Jerry Karpowitz.,-1.0201687812805176,-2.7308831214904785,14,0.1047,mps
+popqa-358526,HuggingFaceTB/SmolLM2-1.7B-Instruct,Gustav Holst,Gustav Holst,-0.5631191730499268,-1.8351200819015503,5,0.1047,mps
+popqa-1861569,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jean-Claude Fournier,Jean-Claude Fournier,-0.9397586584091187,-3.180750846862793,8,0.1047,mps
+popqa-5988231,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kristin Hannah,Kristin Hannah,-1.2840458154678345,-2.927645206451416,4,0.1047,mps
+popqa-307811,HuggingFaceTB/SmolLM2-1.7B-Instruct,Chur,Chur,-0.6355590224266052,-1.2695634365081787,2,0.1047,mps
+popqa-3813005,HuggingFaceTB/SmolLM2-1.7B-Instruct,The director of Cycle was David Fincher.,The director of Cycle was David Fincher.,-1.006440281867981,-3.7141165733337402,10,0.1047,mps
+popqa-2104040,HuggingFaceTB/SmolLM2-1.7B-Instruct,Shonda Rhimes,Shonda Rhimes,-0.48790258169174194,-1.8757262229919434,4,0.1047,mps
+popqa-5878640,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.509539008140564,-2.2344069480895996,5,0.1047,mps
+popqa-37343,HuggingFaceTB/SmolLM2-1.7B-Instruct,The screenwriter for Live Show is David Mamet.,The screenwriter for Live Show is David Mamet.,-0.7608116269111633,-2.9541239738464355,11,0.1047,mps
+popqa-5000573,HuggingFaceTB/SmolLM2-1.7B-Instruct,Brian Grazer,Brian Grazer,-0.9996028542518616,-2.7729744911193848,4,0.1047,mps
+popqa-5826158,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Thomas Fane, 8th Earl of Westmorland's father is William Fane, 7th Earl of Westmorland.","Thomas Fane, 8th Earl of Westmorland's father is William Fane, 7th Earl of Westmorland.",-0.2159295231103897,-2.012813091278076,28,0.1047,mps
+popqa-437612,HuggingFaceTB/SmolLM2-1.7B-Instruct,Seville,Seville,-0.9016358256340027,-1.1284629106521606,2,0.1047,mps
+popqa-755988,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alarm was written by John Patrick Shanley.,Alarm was written by John Patrick Shanley.,-0.8767509460449219,-3.2588703632354736,10,0.1047,mps
+nq-3480,HuggingFaceTB/SmolLM2-1.7B-Instruct,"In the TV series, Elena Gilbert turns into a vampire on August 17, 2009.","In the TV series, Elena Gilbert turns into a vampire on August 17, 2009.",-0.22326362133026123,-1.8262511491775513,24,0.1047,mps
+nq-759,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""How Long Has This Been Going On"" was originally performed by The Temptations.","The song ""How Long Has This Been Going On"" was originally performed by The Temptations.",-0.49018046259880066,-2.262524127960205,21,0.1047,mps
+nq-32,HuggingFaceTB/SmolLM2-1.7B-Instruct,Martin Gore,Martin Gore,-0.3340151011943817,-0.44819003343582153,2,0.1047,mps
+nq-1536,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""Stop the World and Let Me Off"" was written by American singer-songwriter, producer, and actor, Paul McCartney.","The song ""Stop the World and Let Me Off"" was written by American singer-songwriter, producer, and actor, Paul McCartney.",-0.658229410648346,-2.9559061527252197,30,0.1047,mps
+nq-411,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The setting of the book Hoot is the rural town of Black Creek, Florida.","The setting of the book Hoot is the rural town of Black Creek, Florida.",-0.5276083946228027,-3.079401731491089,17,0.1047,mps
+nq-594,HuggingFaceTB/SmolLM2-1.7B-Instruct,Danny DeVito,Danny DeVito,-0.9425565004348755,-2.9664130210876465,5,0.1047,mps
+nq-1117,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Founding Fathers include George Washington, Thomas Jefferson, John Adams, Benjamin Franklin, James Madison, and Alexander Hamilton.","The Founding Fathers include George Washington, Thomas Jefferson, John Adams, Benjamin Franklin, James Madison, and Alexander Hamilton.",-0.20939607918262482,-1.007887601852417,23,0.1047,mps
+nq-2997,HuggingFaceTB/SmolLM2-1.7B-Instruct,Darryl Hall,Darryl Hall,-0.5947045087814331,-2.084259033203125,4,0.1047,mps
+nq-1611,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 100 senators in the US Senate.,There are 100 senators in the US Senate.,-0.07080734521150589,-0.3444993793964386,12,0.1047,mps
+nq-1565,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The average salary for a US Congressman is around $174,000 per year.","The average salary for a US Congressman is around $174,000 per year.",-0.16600173711776733,-0.720633327960968,21,0.1047,mps
+nq-1053,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.35295310616493225,-1.194030523300171,5,0.1047,mps
+nq-679,HuggingFaceTB/SmolLM2-1.7B-Instruct,David Letterman,David Letterman,-0.5715017914772034,-0.9875209927558899,3,0.1047,mps
+nq-1084,HuggingFaceTB/SmolLM2-1.7B-Instruct,They started vaccinating for whooping cough in the 1940s.,They started vaccinating for whooping cough in the 1940s.,-0.16114577651023865,-0.8425544500350952,16,0.1047,mps
+nq-1108,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Iron reacts with oxygen to form iron oxide, and with water, it forms iron hydroxide.","Iron reacts with oxygen to form iron oxide, and with water, it forms iron hydroxide.",-0.2617456316947937,-1.0317481756210327,18,0.1047,mps
+nq-402,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ernesto Zedillo,Ernesto Zedillo,-0.32108843326568604,-1.5599576234817505,5,0.1047,mps
+nq-1080,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Alicia Keys sings ""Gone Gone Gone"".","Alicia Keys sings ""Gone Gone Gone"".",-0.47218531370162964,-2.8198020458221436,13,0.1047,mps
+nq-790,HuggingFaceTB/SmolLM2-1.7B-Instruct,Claude Monet,Claude Monet,-0.5913931727409363,-2.3501715660095215,4,0.1047,mps
+nq-752,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michelangelo created the Pieta and painted the ceiling of the Sistine Chapel.,Michelangelo created the Pieta and painted the ceiling of the Sistine Chapel.,-0.10865287482738495,-1.1309798955917358,16,0.1047,mps
+nq-1001,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jordan Clarkson,Jordan Clarkson,-0.8664783239364624,-2.174905776977539,5,0.1047,mps
+nq-3329,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.2923836410045624,-1.0206725597381592,5,0.1047,mps
+nq-2218,HuggingFaceTB/SmolLM2-1.7B-Instruct,emperor,emperor,-0.6730363368988037,-1.3450665473937988,2,0.1047,mps
+nq-1164,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jay Cutler,Jay Cutler,-0.603105366230011,-1.8206816911697388,4,0.1047,mps
+nq-2981,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The 2021 season of Dancing on Ice is filmed in London, England.","The 2021 season of Dancing on Ice is filmed in London, England.",-0.4530244767665863,-1.3775969743728638,19,0.1047,mps
+nq-527,HuggingFaceTB/SmolLM2-1.7B-Instruct,William the Conqueror built the Tower of London in 1066.,William the Conqueror built the Tower of London in 1066.,-0.06325693428516388,-0.6882839202880859,17,0.1047,mps
+nq-976,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Eagles' song ""Love Will Keep Us Alive"" is sung by Glenn Frey.","The Eagles' song ""Love Will Keep Us Alive"" is sung by Glenn Frey.",-0.3154495060443878,-2.1964080333709717,20,0.1047,mps
+nq-2487,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Super Bowl is being played at the Mercedes-Benz Superdome in New Orleans, Louisiana.","The Super Bowl is being played at the Mercedes-Benz Superdome in New Orleans, Louisiana.",-0.1777176707983017,-0.9966559410095215,22,0.1047,mps
+nq-26,HuggingFaceTB/SmolLM2-1.7B-Instruct,Matthew Parker is played by James Norton.,Matthew Parker is played by James Norton.,-1.4173704385757446,-3.3817050457000732,8,0.1047,mps
+nq-1395,HuggingFaceTB/SmolLM2-1.7B-Instruct,"James, the brother of Jesus, spoke at the Council of Jerusalem.","James, the brother of Jesus, spoke at the Council of Jerusalem.",-0.13801421225070953,-0.6963422894477844,14,0.1047,mps
+nq-3556,HuggingFaceTB/SmolLM2-1.7B-Instruct,Businesses and consumers make decisions about what to produce in a market economy.,Businesses and consumers make decisions about what to produce in a market economy.,-0.16531020402908325,-0.7758594155311584,15,0.1047,mps
+nq-3438,HuggingFaceTB/SmolLM2-1.7B-Instruct,Christopher Columbus,Christopher Columbus,-0.6090954542160034,-1.8263386487960815,3,0.1047,mps
+nq-3082,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.5158143639564514,-2.121793270111084,5,0.1047,mps
+nq-2968,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3121224641799927,-1.4316155910491943,5,0.1047,mps
+nq-1052,HuggingFaceTB/SmolLM2-1.7B-Instruct,The main objective of criminal law is to protect society from harm and punish those who commit crimes.,The main objective of criminal law is to protect society from harm and punish those who commit crimes.,-0.3185717463493347,-1.2169133424758911,19,0.1047,mps
+nq-1206,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Dutch took over the Dutch colony in North America.,The Dutch took over the Dutch colony in North America.,-0.3882386088371277,-1.765146017074585,11,0.1047,mps
+nq-1947,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Doric, Ionic, and Corinthian.","Doric, Ionic, and Corinthian.",-0.20212984085083008,-1.3370649814605713,10,0.1047,mps
+nq-2697,HuggingFaceTB/SmolLM2-1.7B-Instruct,Haploid cells are found in the reproductive organs of humans.,Haploid cells are found in the reproductive organs of humans.,-0.30314287543296814,-0.8606799840927124,12,0.1047,mps
+nq-2854,HuggingFaceTB/SmolLM2-1.7B-Instruct,Greenland is part of North America.,Greenland is part of North America.,-0.09320710599422455,-0.46517452597618103,8,0.1047,mps
+nq-764,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The cones are located in the retina, specifically in the macular region.","The cones are located in the retina, specifically in the macular region.",-0.2413259744644165,-1.1048957109451294,14,0.1047,mps
+nq-1909,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The season finale of ""Designated Survivor"" is scheduled for May 20, 2022.","The season finale of ""Designated Survivor"" is scheduled for May 20, 2022.",-0.34491854906082153,-2.151273488998413,25,0.1047,mps
+nq-2942,HuggingFaceTB/SmolLM2-1.7B-Instruct,Isaac Watts,Isaac Watts,-0.4034216105937958,-1.205437421798706,3,0.1047,mps
+nq-325,HuggingFaceTB/SmolLM2-1.7B-Instruct,Edmund Winters,Edmund Winters,-0.40934646129608154,-1.2540593147277832,4,0.1047,mps
+nq-251,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The breakup of the Democratic-Republican Party was due to internal conflicts and disagreements over leadership, policies, and the direction of the party.","The breakup of the Democratic-Republican Party was due to internal conflicts and disagreements over leadership, policies, and the direction of the party.",-0.49240842461586,-1.6116029024124146,29,0.1047,mps
+nq-1582,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Queen of Hearts is the main antagonist in Lewis Carroll's ""Alice in Wonderland"".","The Queen of Hearts is the main antagonist in Lewis Carroll's ""Alice in Wonderland"".",-0.27510523796081543,-1.0180981159210205,19,0.1047,mps
+nq-3109,HuggingFaceTB/SmolLM2-1.7B-Instruct,The West Wing of the White House was damaged during a Christmas party in 1929.,The West Wing of the White House was damaged during a Christmas party in 1929.,-0.2468927651643753,-1.2477047443389893,20,0.1047,mps
+nq-1114,HuggingFaceTB/SmolLM2-1.7B-Instruct,TOEFL,TOEFL,-0.30889925360679626,-0.5916191935539246,2,0.1047,mps
+nq-857,HuggingFaceTB/SmolLM2-1.7B-Instruct,"A McChicken sandwich from McDonald's has a grilled chicken patty, lettuce, tomato, onion, and a special sauce on a sesame seed bun.","A McChicken sandwich from McDonald's has a grilled chicken patty, lettuce, tomato, onion, and a special sauce on a sesame seed bun.",-0.36893588304519653,-1.5959364175796509,31,0.1047,mps
+nq-3401,HuggingFaceTB/SmolLM2-1.7B-Instruct,Lakh,Lakh,-0.3931920528411865,-0.6689300537109375,2,0.1047,mps
+nq-1618,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sichuan and Yunnan regions in China grow most of China's rice.,Sichuan and Yunnan regions in China grow most of China's rice.,-0.44755399227142334,-1.3939520120620728,16,0.1047,mps
+nq-3526,HuggingFaceTB/SmolLM2-1.7B-Instruct,public companies are part of the financial sector.,public companies are part of the financial sector.,-0.15461133420467377,-0.6742944121360779,9,0.1047,mps
+nq-314,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Fairy Tail final season is expected to be released in 2022.,The Fairy Tail final season is expected to be released in 2022.,-0.3782404363155365,-1.091450810432434,17,0.1047,mps
+nq-2548,HuggingFaceTB/SmolLM2-1.7B-Instruct,The original purpose of the Kremlin was as a fortress and administrative center.,The original purpose of the Kremlin was as a fortress and administrative center.,-0.2543081045150757,-1.1297394037246704,15,0.1047,mps
+nq-432,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Young and the Restless first aired on September 28, 1973.","The Young and the Restless first aired on September 28, 1973.",-0.2485862672328949,-2.1551010608673096,21,0.1047,mps
+nq-965,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Holland became involved in World War 2 on September 3, 1939.","Holland became involved in World War 2 on September 3, 1939.",-0.1568104326725006,-0.8660484552383423,20,0.1047,mps
+nq-2552,HuggingFaceTB/SmolLM2-1.7B-Instruct,"the ""Sulṭāniyyah""","the ""Sulṭāniyyah""",-0.8150460124015808,-2.25661563873291,9,0.1047,mps
+nq-2110,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.1127064973115921,-0.36634594202041626,5,0.1047,mps
+nq-1116,HuggingFaceTB/SmolLM2-1.7B-Instruct,Season 8 of Game of Thrones is expected to be released in 2022.,Season 8 of Game of Thrones is expected to be released in 2022.,-0.29306432604789734,-1.548025131225586,20,0.1047,mps
+nq-811,HuggingFaceTB/SmolLM2-1.7B-Instruct,The NFL adopted a salary cap in 1994.,The NFL adopted a salary cap in 1994.,-0.10939182341098785,-0.4567423462867737,13,0.1047,mps
+nq-211,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kerosene oil rises up in the wick due to its lower density compared to air.,Kerosene oil rises up in the wick due to its lower density compared to air.,-0.27962231636047363,-1.0272384881973267,17,0.1047,mps
+nq-2484,HuggingFaceTB/SmolLM2-1.7B-Instruct,The U.S.C. vs. UCLA game is being played at the Los Angeles Memorial Coliseum.,The U.S.C. vs. UCLA game is being played at the Los Angeles Memorial Coliseum.,-0.24638280272483826,-1.2532953023910522,23,0.1047,mps
+nq-3020,HuggingFaceTB/SmolLM2-1.7B-Instruct,The first high-level language operating system was created by John W. Tukey at the University of Maryland in 1957.,The first high-level language operating system was created by John W. Tukey at the University of Maryland in 1957.,-0.4261106550693512,-1.5838861465454102,28,0.1047,mps
+nq-2933,HuggingFaceTB/SmolLM2-1.7B-Instruct,1. Shahada (Faith declaration),"1. Shahada (Faith declaration)
+2. Salat (Prayer)
+3. Zakat (Charity)
+4. Sawm",-0.13966071605682373,-0.9521193504333496,32,0.1047,mps
+nq-1995,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tiger Woods has 142 wins on the PGA Tour.,Tiger Woods has 142 wins on the PGA Tour.,-0.30505624413490295,-1.9528639316558838,15,0.1047,mps
+nq-3539,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The last name Waters is of English origin, meaning ""son of Walter.""","The last name Waters is of English origin, meaning ""son of Walter.""",-0.4910832643508911,-1.1908859014511108,15,0.1047,mps
+nq-2651,HuggingFaceTB/SmolLM2-1.7B-Instruct,Aaron Johnson wins the final fight in Real Steel.,Aaron Johnson wins the final fight in Real Steel.,-0.6036036014556885,-2.274312973022461,11,0.1047,mps
+nq-33,HuggingFaceTB/SmolLM2-1.7B-Instruct,The butchers in the Slaughterhouse cases lived in New York City.,The butchers in the Slaughterhouse cases lived in New York City.,-0.283523291349411,-0.8629794120788574,15,0.1047,mps
+nq-1807,HuggingFaceTB/SmolLM2-1.7B-Instruct,1975,1975,-0.25932934880256653,-0.6121498942375183,4,0.1047,mps
+nq-1615,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The team finds out Prentiss is alive in the episode ""The Team"" (Season 1, Episode 13) of the TV series ""N","The team finds out Prentiss is alive in the episode ""The Team"" (Season 1, Episode 13) of the TV series ""N",-0.7198981046676636,-3.493741273880005,32,0.1047,mps
+nq-1862,HuggingFaceTB/SmolLM2-1.7B-Instruct,Johnny Cash,Johnny Cash,-0.3881894648075104,-1.151777982711792,3,0.1047,mps
+nq-3426,HuggingFaceTB/SmolLM2-1.7B-Instruct,factories that assemble parts made in other countries,factories that assemble parts made in other countries,-0.223660409450531,-1.0843558311462402,9,0.1047,mps
+nq-1957,HuggingFaceTB/SmolLM2-1.7B-Instruct,Lord Wellesley,Lord Wellesley,-0.5107425451278687,-0.9529258608818054,3,0.1047,mps
+nq-889,HuggingFaceTB/SmolLM2-1.7B-Instruct,Maharashtra,Maharashtra,-0.5798774361610413,-1.739547610282898,3,0.1047,mps
+nq-270,HuggingFaceTB/SmolLM2-1.7B-Instruct,The last year the Eagles went to the Super Bowl was 2018.,The last year the Eagles went to the Super Bowl was 2018.,-0.1236790269613266,-0.5763204097747803,18,0.1047,mps
+nq-2895,HuggingFaceTB/SmolLM2-1.7B-Instruct,Julius Caesar,Julius Caesar,-0.42013129591941833,-1.2594834566116333,3,0.1047,mps
+nq-881,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Flash returns in Season 4, Episode 17.","Flash returns in Season 4, Episode 17.",-0.22264224290847778,-0.5762410163879395,12,0.1047,mps
+nq-1309,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The next season of Wynonna Earp is set to premiere on October 1, 2021.","The next season of Wynonna Earp is set to premiere on October 1, 2021.",-0.3187912702560425,-1.9307091236114502,25,0.1047,mps
+nq-2185,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sofia Vergara,Sofia Vergara,-0.693195104598999,-1.804948091506958,6,0.1047,mps
+nq-120,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Day of the Dead ends on November 2nd.,The Day of the Dead ends on November 2nd.,-0.19507257640361786,-0.8424267768859863,12,0.1047,mps
+nq-1110,HuggingFaceTB/SmolLM2-1.7B-Instruct,Twenty-seven,Twenty-seven,-0.27715638279914856,-0.7679660320281982,3,0.1047,mps
+nq-999,HuggingFaceTB/SmolLM2-1.7B-Instruct,senators.,senators.,-0.22462306916713715,-0.41272836923599243,3,0.1047,mps
+nq-2507,HuggingFaceTB/SmolLM2-1.7B-Instruct,Some Like It Hot takes place in New York City.,Some Like It Hot takes place in New York City.,-0.2966747283935547,-1.0949137210845947,11,0.1047,mps
+nq-2862,HuggingFaceTB/SmolLM2-1.7B-Instruct,Novak Djokovic,Novak Djokovic,-0.47277650237083435,-2.151646137237549,5,0.1047,mps
+nq-2238,HuggingFaceTB/SmolLM2-1.7B-Instruct,Thebes and Sparta helped them recapture Mycenae.,Thebes and Sparta helped them recapture Mycenae.,-0.3383382260799408,-1.2782566547393799,12,0.1047,mps
+nq-1345,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Showers played the role of Damon Salvatore on The Vampire Diaries.,Michael Showers played the role of Damon Salvatore on The Vampire Diaries.,-0.2856173515319824,-1.8468856811523438,20,0.1047,mps
+nq-1174,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Strictly Come Dancing results show is recorded on Mondays at 9pm on BBC One.,The Strictly Come Dancing results show is recorded on Mondays at 9pm on BBC One.,-0.3742734491825104,-1.7304328680038452,21,0.1047,mps
+nq-1765,HuggingFaceTB/SmolLM2-1.7B-Instruct,The longest river in the United States is the Mississippi River.,The longest river in the United States is the Mississippi River.,-0.11246993392705917,-0.7061321139335632,12,0.1047,mps
+nq-2465,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.2730844020843506,-1.168603539466858,5,0.1047,mps
+nq-149,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Jungle Book story comes from Rudyard Kipling's collection of short stories and poems, ""The Jungle Book"" (1894).","The Jungle Book story comes from Rudyard Kipling's collection of short stories and poems, ""The Jungle Book"" (1894).",-0.22820954024791718,-1.2584630250930786,31,0.1047,mps
+nq-70,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The White Witch lives in the frozen wasteland of Narnia, known as the Witch's Country.","The White Witch lives in the frozen wasteland of Narnia, known as the Witch's Country.",-0.34637120366096497,-1.3876228332519531,22,0.1047,mps
+nq-457,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""Got This Feeling in My Body"" was written by The Script.","The song ""Got This Feeling in My Body"" was written by The Script.",-0.6765274405479431,-3.6892313957214355,16,0.1047,mps
+nq-1833,HuggingFaceTB/SmolLM2-1.7B-Instruct,Goku first went Super Saiyan 4 in Dragon Ball Super episode 100.,Goku first went Super Saiyan 4 in Dragon Ball Super episode 100.,-0.3718467652797699,-1.6501960754394531,20,0.1047,mps
+nq-196,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.2410392016172409,-0.9040125012397766,5,0.1047,mps
+nq-2318,HuggingFaceTB/SmolLM2-1.7B-Instruct,The main industry in the Canadian Shield is mining.,The main industry in the Canadian Shield is mining.,-0.1874929964542389,-0.8823714852333069,10,0.1047,mps
+nq-1029,HuggingFaceTB/SmolLM2-1.7B-Instruct,The powers not given to the federal government by the Constitution go to the states or the people.,The powers not given to the federal government by the Constitution go to the states or the people.,-0.1591901332139969,-1.367593765258789,19,0.1047,mps
+nq-93,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Amnesia: The Dark Descent was released on October 26, 2011.","Amnesia: The Dark Descent was released on October 26, 2011.",-0.3161800801753998,-1.9266592264175415,21,0.1047,mps
+nq-2325,HuggingFaceTB/SmolLM2-1.7B-Instruct,Fungi play a crucial role in decomposing organic matter and recycling nutrients in a food web.,Fungi play a crucial role in decomposing organic matter and recycling nutrients in a food web.,-0.3016643822193146,-1.5684247016906738,20,0.1047,mps
+nq-1584,HuggingFaceTB/SmolLM2-1.7B-Instruct,The majority of phosphorous is stored in the soil.,The majority of phosphorous is stored in the soil.,-0.28717929124832153,-0.9066073894500732,10,0.1047,mps
+nq-573,HuggingFaceTB/SmolLM2-1.7B-Instruct,Article II,Article II,-0.3604816198348999,-0.7141767144203186,2,0.1047,mps
+nq-567,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The folded mountains of Pennsylvania are primarily formed by the Appalachian Orogeny, while the high Himalayas are formed by the collision of the Indian and Eurasian tectonic plates.","The folded mountains of Pennsylvania are primarily formed by the Appalachian Orogeny, while the high Himalayas are formed by the collision of the Indian and Eurasian tectonic plates.",-0.3363252878189087,-1.3519543409347534,32,0.1047,mps
+nq-2522,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The salary of the U.S. Secretary of State varies depending on the position and the time of year. As of 2021, the average","The salary of the U.S. Secretary of State varies depending on the position and the time of year. As of 2021, the average",-0.45491576194763184,-1.7088054418563843,32,0.1047,mps
+nq-3187,HuggingFaceTB/SmolLM2-1.7B-Instruct,Adele,Adele,-0.7602776885032654,-1.8970853090286255,3,0.1047,mps
+nq-1041,HuggingFaceTB/SmolLM2-1.7B-Instruct,coefficient of friction,coefficient of friction,-0.6903204917907715,-2.3022377490997314,4,0.1047,mps
+nq-2639,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Come Fly with Me came out on December 14, 1975.","Come Fly with Me came out on December 14, 1975.",-0.5604411959648132,-2.266592025756836,18,0.1047,mps
+nq-1641,HuggingFaceTB/SmolLM2-1.7B-Instruct,Canada switches to daylight saving time on the second Sunday in March and back to standard time on the first Sunday in November.,Canada switches to daylight saving time on the second Sunday in March and back to standard time on the first Sunday in November.,-0.1347152143716812,-0.6109410524368286,24,0.1047,mps
+nq-3429,HuggingFaceTB/SmolLM2-1.7B-Instruct,The last time the Jaguars won a playoff game was in 2017.,The last time the Jaguars won a playoff game was in 2017.,-0.17645803093910217,-1.2290700674057007,20,0.1047,mps
+nq-387,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3374452590942383,-1.4141470193862915,5,0.1047,mps
+nq-2257,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rachael Leigh Cook,Rachael Leigh Cook,-0.4473745822906494,-2.1037790775299072,6,0.1047,mps
+nq-2478,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Age of New Media began in the late 1990s.,The Age of New Media began in the late 1990s.,-0.20459148287773132,-1.0520806312561035,16,0.1047,mps
+nq-2223,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 50 wing stops in the United States.,There are 50 wing stops in the United States.,-0.15772540867328644,-0.5469271540641785,12,0.1047,mps
+nq-1583,HuggingFaceTB/SmolLM2-1.7B-Instruct,noble gas.,noble gas.,-0.25997427105903625,-0.8468376398086548,4,0.1047,mps
+nq-1882,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.26197901368141174,-1.0365058183670044,5,0.1047,mps
+nq-321,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Anakin Skywalker, Padmé Amidala, Obi-Wan Kenobi, Count Dooku, Jango Fett, and Cl","Anakin Skywalker, Padmé Amidala, Obi-Wan Kenobi, Count Dooku, Jango Fett, and Cl",-0.2029476910829544,-1.7912400960922241,32,0.1047,mps
+nq-2630,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The main functions of the stem include supporting the plant, storing food and nutrients, and providing a pathway for water and minerals to reach the leaves.","The main functions of the stem include supporting the plant, storing food and nutrients, and providing a pathway for water and minerals to reach the leaves.",-0.3840710520744324,-1.3045787811279297,29,0.1047,mps
+nq-3072,HuggingFaceTB/SmolLM2-1.7B-Instruct,Red Bull came to the United States in 2002.,Red Bull came to the United States in 2002.,-0.2775684595108032,-1.8069467544555664,14,0.1047,mps
+nq-3084,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 5 seasons of Prison Break on Netflix.,There are 5 seasons of Prison Break on Netflix.,-0.3387231230735779,-1.7212218046188354,11,0.1047,mps
+nq-2114,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The voice of Salem the Cat is provided by actor and comedian, Greg Eagles.","The voice of Salem the Cat is provided by actor and comedian, Greg Eagles.",-0.7755692005157471,-2.8006656169891357,18,0.1047,mps
+nq-2872,HuggingFaceTB/SmolLM2-1.7B-Instruct,Lionel Messi,Lionel Messi,-0.46817344427108765,-1.6343164443969727,5,0.1047,mps
+nq-810,HuggingFaceTB/SmolLM2-1.7B-Instruct,Incisor gap,Incisor gap,-0.7157997488975525,-1.754857063293457,3,0.1047,mps
+nq-1987,HuggingFaceTB/SmolLM2-1.7B-Instruct,The design period known as Art Deco occurred from 1925 to 1939.,The design period known as Art Deco occurred from 1925 to 1939.,-0.15868057310581207,-1.2468008995056152,22,0.1047,mps
+nq-2934,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.13459302484989166,-0.31660327315330505,5,0.1047,mps
+nq-864,HuggingFaceTB/SmolLM2-1.7B-Instruct,Scottish Curling Team,Scottish Curling Team,-0.9942158460617065,-1.7290674448013306,5,0.1047,mps
+nq-949,HuggingFaceTB/SmolLM2-1.7B-Instruct,The guy who jumped from space is Felix Baumgartner.,The guy who jumped from space is Felix Baumgartner.,-0.28628525137901306,-1.9081239700317383,12,0.1047,mps
+nq-3455,HuggingFaceTB/SmolLM2-1.7B-Instruct,Beast is a fictional character from the Beauty and the Beast animated series.,Beast is a fictional character from the Beauty and the Beast animated series.,-0.48739093542099,-1.7532941102981567,16,0.1047,mps
+nq-298,HuggingFaceTB/SmolLM2-1.7B-Instruct,2010,2010,-0.40699851512908936,-0.6872376203536987,4,0.1047,mps
+nq-315,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Seat belts became mandatory in Ontario on January 1, 1988.","Seat belts became mandatory in Ontario on January 1, 1988.",-0.2827623188495636,-1.4094229936599731,18,0.1047,mps
+nq-1220,HuggingFaceTB/SmolLM2-1.7B-Instruct,The UK and US became allies during World War II.,The UK and US became allies during World War II.,-0.25872543454170227,-0.8732802271842957,11,0.1047,mps
+nq-1173,HuggingFaceTB/SmolLM2-1.7B-Instruct,Hugh Jackman,Hugh Jackman,-0.11543507874011993,-0.363164484500885,4,0.1047,mps
+nq-1017,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.40129002928733826,-1.8638856410980225,5,0.1047,mps
+nq-229,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Jackson,Michael Jackson,-0.7663549780845642,-1.2661685943603516,2,0.1047,mps
+nq-170,HuggingFaceTB/SmolLM2-1.7B-Instruct,The United States started using the death penalty in the late 17th century.,The United States started using the death penalty in the late 17th century.,-0.19766028225421906,-0.9202011227607727,17,0.1047,mps
+nq-2168,HuggingFaceTB/SmolLM2-1.7B-Instruct,Robert De Niro,Robert De Niro,-0.6589744091033936,-2.028416872024536,4,0.1047,mps
+nq-2772,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The new season of Lost in Space is set to premiere on Netflix on September 25, 2022.","The new season of Lost in Space is set to premiere on Netflix on September 25, 2022.",-0.3743358850479126,-1.9970251321792603,26,0.1047,mps
+nq-2986,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.24093350768089294,-0.9393318891525269,5,0.1047,mps
+nq-1532,HuggingFaceTB/SmolLM2-1.7B-Instruct,Golden,Golden,-0.38274312019348145,-0.38274312019348145,1,0.1047,mps
+nq-1074,HuggingFaceTB/SmolLM2-1.7B-Instruct,Mount McKinley,Mount McKinley,-0.5621139407157898,-0.9551579356193542,3,0.1047,mps
+nq-410,HuggingFaceTB/SmolLM2-1.7B-Instruct,Red Hot Chili Peppers,Red Hot Chili Peppers,-0.1573994755744934,-0.8634862303733826,6,0.1047,mps
+nq-2342,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Michael Skidmore wrote ""Were Going on a Bear Hunt.""","Michael Skidmore wrote ""Were Going on a Bear Hunt.""",-0.32075950503349304,-1.470363736152649,14,0.1047,mps
+nq-557,HuggingFaceTB/SmolLM2-1.7B-Instruct,Megan Fahlenbock,Megan Fahlenbock,-0.6140599846839905,-1.2650905847549438,7,0.1047,mps
+nq-134,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Royal Mint moved to Wales in 2012.,The Royal Mint moved to Wales in 2012.,-0.1367410570383072,-0.46547308564186096,13,0.1047,mps
+nq-3531,HuggingFaceTB/SmolLM2-1.7B-Instruct,God Save the Queen became the national anthem of the United Kingdom on 31st March 1977.,God Save the Queen became the national anthem of the United Kingdom on 31st March 1977.,-0.23400183022022247,-1.1184052228927612,24,0.1047,mps
+nq-964,HuggingFaceTB/SmolLM2-1.7B-Instruct,The big gold dome in Jerusalem is the Dome of the Rock.,The big gold dome in Jerusalem is the Dome of the Rock.,-0.15729206800460815,-1.0185909271240234,13,0.1047,mps
+nq-179,HuggingFaceTB/SmolLM2-1.7B-Instruct,"They are placed in the ""Tomb of the Damned"" during ""Founders Day"" to be burned.","They are placed in the ""Tomb of the Damned"" during ""Founders Day"" to be burned.",-0.7131093740463257,-2.474292039871216,23,0.1047,mps
+nq-2127,HuggingFaceTB/SmolLM2-1.7B-Instruct,Child benefit was first paid for the first child in the United Kingdom on 1 January 1946.,Child benefit was first paid for the first child in the United Kingdom on 1 January 1946.,-0.34833547472953796,-1.2443753480911255,23,0.1047,mps
+nq-2519,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Speaker of the House presides over the joint sessions of Parliament.,The Speaker of the House presides over the joint sessions of Parliament.,-0.21423573791980743,-0.610623836517334,14,0.1047,mps
+nq-1320,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Turkish, Finnish, and Hungarian belong to the Uralic language family.","Turkish, Finnish, and Hungarian belong to the Uralic language family.",-0.0534021258354187,-0.21135982871055603,16,0.1047,mps
+nq-3433,HuggingFaceTB/SmolLM2-1.7B-Instruct,Students for a Democratic Society (SDS) started in 1959.,Students for a Democratic Society (SDS) started in 1959.,-0.15331430733203888,-0.8760577440261841,17,0.1047,mps
+nq-51,HuggingFaceTB/SmolLM2-1.7B-Instruct,Aorta,Aorta,-0.2257532775402069,-0.43029487133026123,2,0.1047,mps
+nq-2155,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jordan Boyer,Jordan Boyer,-1.641784906387329,-3.440916061401367,4,0.1047,mps
+nq-279,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Crown Plaza Hotel in Chicago, Illinois is owned by the Crown Group.","The Crown Plaza Hotel in Chicago, Illinois is owned by the Crown Group.",-0.4309369921684265,-1.8759490251541138,15,0.1047,mps
+nq-1011,HuggingFaceTB/SmolLM2-1.7B-Instruct,Woody Harrelson,Woody Harrelson,-0.23123912513256073,-1.1434006690979004,5,0.1047,mps
+nq-1748,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Virgin Australia commenced flying in Australia on October 1, 2007.","Virgin Australia commenced flying in Australia on October 1, 2007.",-0.41132375597953796,-2.220872163772583,17,0.1047,mps
+nq-1850,HuggingFaceTB/SmolLM2-1.7B-Instruct,Trigger points are located in muscles.,Trigger points are located in muscles.,-0.25776156783103943,-0.8765184283256531,8,0.1047,mps
+nq-3046,HuggingFaceTB/SmolLM2-1.7B-Instruct,Albert Einstein,Albert Einstein,-0.8009180426597595,-2.1092607975006104,3,0.1047,mps
+nq-940,HuggingFaceTB/SmolLM2-1.7B-Instruct,Geography,Geography,-0.9099571108818054,-1.7985453605651855,2,0.1047,mps
+nq-3557,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Dominican Republic gained its independence from Haiti in 1844.,The Dominican Republic gained its independence from Haiti in 1844.,-0.08701120316982269,-0.6008778214454651,15,0.1047,mps
+nq-903,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Tokyo, Delhi, and Shanghai.","Tokyo, Delhi, and Shanghai.",-0.11716796457767487,-0.3696463406085968,8,0.1047,mps
+nq-1392,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The River Thames starts in Gloucestershire, England, and ends in the Thames Estuary, near London, England.","The River Thames starts in Gloucestershire, England, and ends in the Thames Estuary, near London, England.",-0.23927097022533417,-0.9844340682029724,24,0.1047,mps
+nq-183,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Tropic of Cancer passes through the states of Rajasthan and Madhya Pradesh in India.,The Tropic of Cancer passes through the states of Rajasthan and Madhya Pradesh in India.,-0.2554934620857239,-1.1777632236480713,18,0.1047,mps
+nq-486,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The final episode of Quantum Leap was titled ""The Final Frontier.""","The final episode of Quantum Leap was titled ""The Final Frontier.""",-0.5558227896690369,-2.5493013858795166,14,0.1047,mps
+nq-139,HuggingFaceTB/SmolLM2-1.7B-Instruct,Danny DeVito,Danny DeVito,-0.896753191947937,-3.0125322341918945,5,0.1047,mps
+nq-3168,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dorian Tyrell is played by actor Michael B. Jordan.,Dorian Tyrell is played by actor Michael B. Jordan.,-0.9105991721153259,-3.6535122394561768,13,0.1047,mps
+nq-2246,HuggingFaceTB/SmolLM2-1.7B-Instruct,Rajiv Bishnoi,Rajiv Bishnoi,-0.8969851136207581,-2.0285937786102295,7,0.1047,mps
+nq-2486,HuggingFaceTB/SmolLM2-1.7B-Instruct,2017,2017,-0.4506886303424835,-1.2666288614273071,4,0.1047,mps
+nq-184,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""Falling in Love with You"" was written by Elvis Presley and recorded by The Temptations.","The song ""Falling in Love with You"" was written by Elvis Presley and recorded by The Temptations.",-0.5696237683296204,-2.8334031105041504,25,0.1047,mps
+nq-3286,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kim Basinger,Kim Basinger,-0.7253190279006958,-2.2821693420410156,4,0.1047,mps
+nq-2907,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Battle of Bonhomme Richard took place in the North Sea, near the coast of Denmark and Germany.","The Battle of Bonhomme Richard took place in the North Sea, near the coast of Denmark and Germany.",-0.38375091552734375,-1.1285334825515747,22,0.1047,mps
+nq-2801,HuggingFaceTB/SmolLM2-1.7B-Instruct,The last time the Denver Nuggets made the playoffs was in 2019.,The last time the Denver Nuggets made the playoffs was in 2019.,-0.16895632445812225,-1.5698930025100708,20,0.1047,mps
+nq-893,HuggingFaceTB/SmolLM2-1.7B-Instruct,content,content,-0.9419373273849487,-0.9419373273849487,1,0.1047,mps
+nq-1338,HuggingFaceTB/SmolLM2-1.7B-Instruct,Tom Brady,Tom Brady,-0.5345633625984192,-0.9681241512298584,2,0.1047,mps
+nq-2575,HuggingFaceTB/SmolLM2-1.7B-Instruct,Drought and over-farming.,Drought and over-farming.,-0.380922794342041,-0.8278972506523132,8,0.1047,mps
+nq-802,HuggingFaceTB/SmolLM2-1.7B-Instruct,Kelly,Kelly,-0.24688546359539032,-0.4690254330635071,2,0.1047,mps
+nq-3541,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Dust Bowl ended in Oklahoma in the late 1930s.,The Dust Bowl ended in Oklahoma in the late 1930s.,-0.15873673558235168,-0.7417675256729126,16,0.1047,mps
+nq-3123,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.23896010220050812,-1.0534124374389648,5,0.1047,mps
+nq-2329,HuggingFaceTB/SmolLM2-1.7B-Instruct,Amitabh Bachchan,Amitabh Bachchan,-0.17398418486118317,-0.6983298063278198,5,0.1047,mps
+nq-351,HuggingFaceTB/SmolLM2-1.7B-Instruct,The discovery of cells being formed from other cells is attributed to Theodor Schwann and Matthias Jakob Schleiden.,The discovery of cells being formed from other cells is attributed to Theodor Schwann and Matthias Jakob Schleiden.,-0.4341132342815399,-2.2922921180725098,26,0.1047,mps
+nq-1760,HuggingFaceTB/SmolLM2-1.7B-Instruct,The last time Nebraska voted Democrat was in the 2018 midterm elections.,The last time Nebraska voted Democrat was in the 2018 midterm elections.,-0.23781238496303558,-0.8787955045700073,18,0.1047,mps
+nq-2461,HuggingFaceTB/SmolLM2-1.7B-Instruct,Circular movement around a central point is called a circle.,Circular movement around a central point is called a circle.,-0.26998522877693176,-1.2071603536605835,12,0.1047,mps
+nq-479,HuggingFaceTB/SmolLM2-1.7B-Instruct,James Marshall plays the dad in Pretty in Pink.,James Marshall plays the dad in Pretty in Pink.,-0.35710424184799194,-1.6252508163452148,10,0.1047,mps
+nq-3397,HuggingFaceTB/SmolLM2-1.7B-Instruct,East River,East River,-0.6999951004981995,-0.8964343070983887,2,0.1047,mps
+nq-2401,HuggingFaceTB/SmolLM2-1.7B-Instruct,Congratulations!,Congratulations!,-0.3059219717979431,-0.35262301564216614,2,0.1047,mps
+nq-2685,HuggingFaceTB/SmolLM2-1.7B-Instruct,100,100,-1.072167992591858,-1.2797597646713257,3,0.1047,mps
+nq-291,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Battle of Corinth took place in Corinth, Mississippi, in 1862.","The Battle of Corinth took place in Corinth, Mississippi, in 1862.",-0.263195276260376,-0.9575225114822388,18,0.1047,mps
+nq-897,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Speaker of the House is elected by the members of the House of Representatives.,The Speaker of the House is elected by the members of the House of Representatives.,-0.15966390073299408,-0.8582640886306763,16,0.1047,mps
+nq-2463,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dr. B. R. Ambedkar,Dr. B. R. Ambedkar,-0.09182131290435791,-0.37719157338142395,9,0.1047,mps
+nq-2922,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 13 episodes in season 3 of Good Witch.,There are 13 episodes in season 3 of Good Witch.,-0.22691228985786438,-1.0162550210952759,14,0.1047,mps
+nq-1510,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sanskrit,Sanskrit,-0.8833837509155273,-1.7658660411834717,2,0.1047,mps
+nq-1298,HuggingFaceTB/SmolLM2-1.7B-Instruct,Danny DeVito plays Big Momma in Big Mommas House.,Danny DeVito plays Big Momma in Big Mommas House.,-0.34628060460090637,-2.893209457397461,17,0.1047,mps
+nq-3032,HuggingFaceTB/SmolLM2-1.7B-Instruct,John W. Davis,John W. Davis,-0.5737442374229431,-0.9216492772102356,4,0.1047,mps
+nq-3037,HuggingFaceTB/SmolLM2-1.7B-Instruct,The teddy bear dog is a fictional breed.,The teddy bear dog is a fictional breed.,-0.39414945244789124,-0.945669949054718,9,0.1047,mps
+nq-1729,HuggingFaceTB/SmolLM2-1.7B-Instruct,the rio de la plata,the rio de la plata,-0.3439611494541168,-1.416792392730713,7,0.1047,mps
+nq-2153,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Hart played the Lone Ranger in the 1981 film.,John Hart played the Lone Ranger in the 1981 film.,-0.30507564544677734,-0.9043765664100647,16,0.1047,mps
+nq-2937,HuggingFaceTB/SmolLM2-1.7B-Instruct,The first time the internet was used was in 1969.,The first time the internet was used was in 1969.,-0.12336668372154236,-0.4894586205482483,15,0.1047,mps
+nq-2525,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.4405905306339264,-2.01650071144104,5,0.1047,mps
+nq-3232,HuggingFaceTB/SmolLM2-1.7B-Instruct,The present president of Assam Sahitya Sabha is Dr. Anita Sarma.,The present president of Assam Sahitya Sabha is Dr. Anita Sarma.,-0.6839371919631958,-3.0241329669952393,18,0.1047,mps
+nq-2570,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Phelps,Michael Phelps,-0.5356836915016174,-1.5693132877349854,3,0.1047,mps
+nq-670,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Harry S. Truman, John F. Kennedy, and Lyndon B. Johnson","Harry S. Truman, John F. Kennedy, and Lyndon B. Johnson",-0.13474515080451965,-0.7527316808700562,16,0.1047,mps
+nq-2348,HuggingFaceTB/SmolLM2-1.7B-Instruct,green algae is an example of asexual reproduction.,green algae is an example of asexual reproduction.,-0.35816332697868347,-1.6067540645599365,9,0.1047,mps
+nq-299,HuggingFaceTB/SmolLM2-1.7B-Instruct,The order of the Netflix Marvel shows is:,"The order of the Netflix Marvel shows is:
+
+1. Daredevil
+2. Jessica Jones
+3. Luke Cage
+4. Iron Fist",-0.17387697100639343,-1.2041957378387451,32,0.1047,mps
+nq-1235,HuggingFaceTB/SmolLM2-1.7B-Instruct,"How You Remind Me came out on March 25, 2002.","How You Remind Me came out on March 25, 2002.",-0.4700719118118286,-2.258153200149536,18,0.1047,mps
+nq-1491,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ukraine,Ukraine,-0.5281769037246704,-1.0543278455734253,2,0.1047,mps
+nq-2314,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Jamestown, Virginia","Jamestown, Virginia",-0.08113053441047668,-0.182200089097023,4,0.1047,mps
+nq-599,HuggingFaceTB/SmolLM2-1.7B-Instruct,"""We Shall Overcome""","""We Shall Overcome""",-0.2901970446109772,-0.8342024087905884,7,0.1047,mps
+nq-1423,HuggingFaceTB/SmolLM2-1.7B-Instruct,Chris Kirkpatrick,Chris Kirkpatrick,-1.2002041339874268,-2.1935081481933594,3,0.1047,mps
+nq-3235,HuggingFaceTB/SmolLM2-1.7B-Instruct,"3,003","3,003",-1.3973369598388672,-2.637387990951538,5,0.1047,mps
+nq-2584,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The sun hits the United States first at the southernmost tip, which is the southernmost tip of the state of California.","The sun hits the United States first at the southernmost tip, which is the southernmost tip of the state of California.",-0.557661235332489,-1.9782803058624268,25,0.1047,mps
+nq-1647,HuggingFaceTB/SmolLM2-1.7B-Instruct,A standard basketball court is approximately 94 square feet.,A standard basketball court is approximately 94 square feet.,-0.40632227063179016,-1.5397980213165283,12,0.1047,mps
+nq-2822,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Old Man and the Sea page count is not available.,The Old Man and the Sea page count is not available.,-0.5610848069190979,-1.404434084892273,12,0.1047,mps
+nq-1105,HuggingFaceTB/SmolLM2-1.7B-Instruct,Adrenaline.,Adrenaline.,-0.5526512265205383,-1.1641637086868286,4,0.1047,mps
+nq-3345,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Crown of Thorns Starfish (COTS) is native to the Indo-Pacific region, specifically in the warm waters of the Pacific and Indian Oceans.","The Crown of Thorns Starfish (COTS) is native to the Indo-Pacific region, specifically in the warm waters of the Pacific and Indian Oceans.",-0.3378095030784607,-1.58831787109375,32,0.1047,mps
+nq-52,HuggingFaceTB/SmolLM2-1.7B-Instruct,Laura Ingalls Wilder,Laura Ingalls Wilder,-0.5140507817268372,-2.5804624557495117,6,0.1047,mps
+nq-2194,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The first Sonic Drive-In was located in San Antonio, Texas.","The first Sonic Drive-In was located in San Antonio, Texas.",-0.3740939199924469,-3.4523026943206787,15,0.1047,mps
+nq-2746,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Mucosal associated lymphoid tissues (MALT) are present in various parts of the human body, including the respiratory, gastrointestinal, and genitourinary","Mucosal associated lymphoid tissues (MALT) are present in various parts of the human body, including the respiratory, gastrointestinal, and genitourinary",-0.21140620112419128,-1.4594058990478516,32,0.1047,mps
+nq-2715,HuggingFaceTB/SmolLM2-1.7B-Instruct,Antarctica,Antarctica,-0.45483100414276123,-1.3482263088226318,3,0.1047,mps
+nq-2644,HuggingFaceTB/SmolLM2-1.7B-Instruct,A system of fortifications along France's border.,A system of fortifications along France's border.,-0.48916107416152954,-1.491600513458252,9,0.1047,mps
+nq-2902,HuggingFaceTB/SmolLM2-1.7B-Instruct,Alaska Time Zone is 9 hours behind Coordinated Universal Time (UTC-9).,Alaska Time Zone is 9 hours behind Coordinated Universal Time (UTC-9).,-0.21634455025196075,-1.0362439155578613,18,0.1047,mps
+nq-1937,HuggingFaceTB/SmolLM2-1.7B-Instruct,New Kingdom,New Kingdom,-0.17062894999980927,-0.33880615234375,2,0.1047,mps
+nq-3182,HuggingFaceTB/SmolLM2-1.7B-Instruct,Michael Jackson,Michael Jackson,-0.6499893069267273,-1.2575457096099854,2,0.1047,mps
+nq-3602,HuggingFaceTB/SmolLM2-1.7B-Instruct,Port of San Francisco,Port of San Francisco,-0.5207723379135132,-1.5919772386550903,4,0.1047,mps
+nq-2825,HuggingFaceTB/SmolLM2-1.7B-Instruct,Looking for a Sunset Bird in Winter was written in 1995.,Looking for a Sunset Bird in Winter was written in 1995.,-0.3386397361755371,-2.1154890060424805,17,0.1047,mps
+nq-358,HuggingFaceTB/SmolLM2-1.7B-Instruct,"₱1,500 (approximately $25 USD)","₱1,500 (approximately $25 USD)",-0.5665597319602966,-1.6552103757858276,14,0.1047,mps
+nq-144,HuggingFaceTB/SmolLM2-1.7B-Instruct,Real Madrid,Real Madrid,-0.46018123626708984,-0.9199258089065552,2,0.1047,mps
+nq-322,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.29027530550956726,-1.1325554847717285,5,0.1047,mps
+nq-1483,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3032072186470032,-1.2277387380599976,5,0.1047,mps
+nq-3384,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Thomas and the Magic Railroad was filmed in various locations, including the United States and Canada.","The Thomas and the Magic Railroad was filmed in various locations, including the United States and Canada.",-0.5619980096817017,-1.9097490310668945,19,0.1047,mps
+nq-76,HuggingFaceTB/SmolLM2-1.7B-Instruct,"""She's Like the Wind"" lyrics are sung by the artist known as ""The Wind.""","""She's Like the Wind"" lyrics are sung by the artist known as ""The Wind.""",-1.0180482864379883,-2.848928451538086,19,0.1047,mps
+nq-3077,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Passion of the Christ was released on February 22, 2004.","The Passion of the Christ was released on February 22, 2004.",-0.0879741981625557,-0.46625036001205444,19,0.1047,mps
+nq-544,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.15143485367298126,-0.4988791346549988,5,0.1047,mps
+nq-879,HuggingFaceTB/SmolLM2-1.7B-Instruct,There will be 10 episodes.,There will be 10 episodes.,-0.4967351257801056,-1.03709077835083,8,0.1047,mps
+nq-17,HuggingFaceTB/SmolLM2-1.7B-Instruct,Anakin Skywalker,Anakin Skywalker,-0.1747400462627411,-0.8546674251556396,5,0.1047,mps
+nq-2230,HuggingFaceTB/SmolLM2-1.7B-Instruct,The bridge between New Brunswick and Prince Edward Island is approximately 12 kilometers long.,The bridge between New Brunswick and Prince Edward Island is approximately 12 kilometers long.,-0.3722592294216156,-1.7852673530578613,17,0.1047,mps
+nq-3330,HuggingFaceTB/SmolLM2-1.7B-Instruct,"""All That"" theme song is sung by the group The O'Jays.","""All That"" theme song is sung by the group The O'Jays.",-0.8513152599334717,-3.2922849655151367,17,0.1047,mps
+nq-1898,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The inscription on the Statue of Liberty is ""Give me your tired, your poor, / Your huddled masses yearning to breathe free, / The wretched refuse","The inscription on the Statue of Liberty is ""Give me your tired, your poor, / Your huddled masses yearning to breathe free, / The wretched refuse",-0.06461446732282639,-0.6785814166069031,32,0.1047,mps
+nq-2423,HuggingFaceTB/SmolLM2-1.7B-Instruct,Sarah Michelle Gellar,Sarah Michelle Gellar,-0.33484429121017456,-1.3337022066116333,4,0.1047,mps
+nq-925,HuggingFaceTB/SmolLM2-1.7B-Instruct,Half-Life 2: Episode Two takes place in the United States.,Half-Life 2: Episode Two takes place in the United States.,-0.3847688138484955,-1.9350342750549316,15,0.1047,mps
+nq-2954,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.2496451437473297,-0.8986891508102417,5,0.1047,mps
+nq-2273,HuggingFaceTB/SmolLM2-1.7B-Instruct,1. Luxury hotels,"1. Luxury hotels
+2. Budget hotels
+3. Business hotels",-0.2309923619031906,-1.2153435945510864,15,0.1047,mps
+nq-2820,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 13 episodes in season 4 of The Flash.,There are 13 episodes in season 4 of The Flash.,-0.2546795904636383,-1.2796953916549683,14,0.1047,mps
+nq-3598,HuggingFaceTB/SmolLM2-1.7B-Instruct,Ernest Rutherford,Ernest Rutherford,-0.5460818409919739,-1.5884641408920288,3,0.1047,mps
+nq-289,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""Picking Up Pebbles and Throwing Them into the Sea"" was performed by the band The Beatles.","The song ""Picking Up Pebbles and Throwing Them into the Sea"" was performed by the band The Beatles.",-0.5080034732818604,-2.2912981510162354,26,0.1047,mps
+nq-3194,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The name Habib means ""servant of God"" in Arabic.","The name Habib means ""servant of God"" in Arabic.",-0.29045340418815613,-0.922782838344574,14,0.1047,mps
+nq-2095,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.2193298637866974,-0.7959460020065308,5,0.1047,mps
+nq-621,HuggingFaceTB/SmolLM2-1.7B-Instruct,The cast of Law & Order: Special Victims Unit includes:,"The cast of Law & Order: Special Victims Unit includes:
+
+Jerry Orbach as Detective Elliot Stabler
+Mariska Harg",-0.28605636954307556,-1.8462622165679932,32,0.1047,mps
+nq-2228,HuggingFaceTB/SmolLM2-1.7B-Instruct,Chrome 98,Chrome 98,-0.7674384713172913,-1.7498805522918701,5,0.1047,mps
+nq-2996,HuggingFaceTB/SmolLM2-1.7B-Instruct,New York City's water comes from the Catskill and Delaware watersheds.,New York City's water comes from the Catskill and Delaware watersheds.,-0.3478598892688751,-1.262873649597168,14,0.1047,mps
+nq-1927,HuggingFaceTB/SmolLM2-1.7B-Instruct,The one-child policy in China ended in 2016.,The one-child policy in China ended in 2016.,-0.16706305742263794,-0.5549865365028381,15,0.1047,mps
+nq-2606,HuggingFaceTB/SmolLM2-1.7B-Instruct,Neil Armstrong,Neil Armstrong,-0.084920734167099,-0.16980427503585815,2,0.1047,mps
+nq-1725,HuggingFaceTB/SmolLM2-1.7B-Instruct,the Via Appia,the Via Appia,-1.0799039602279663,-1.722632646560669,4,0.1047,mps
+nq-1289,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dolly Parton,Dolly Parton,-0.883463978767395,-2.5531225204467773,4,0.1047,mps
+nq-2586,HuggingFaceTB/SmolLM2-1.7B-Instruct,John Peter Agyemang Nyantakyi,John Peter Agyemang Nyantakyi,-0.6667208671569824,-1.810978889465332,10,0.1047,mps
+nq-817,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.25674599409103394,-1.0354111194610596,5,0.1047,mps
+nq-602,HuggingFaceTB/SmolLM2-1.7B-Instruct,There are 10 episodes in Chicago Fire Season 4.,There are 10 episodes in Chicago Fire Season 4.,-0.23343917727470398,-1.2252275943756104,13,0.1047,mps
+nq-997,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The movie ""Summer of the Monkeys"" takes place in the Amazon rainforest.","The movie ""Summer of the Monkeys"" takes place in the Amazon rainforest.",-0.5359038710594177,-2.1146557331085205,16,0.1047,mps
+nq-3245,HuggingFaceTB/SmolLM2-1.7B-Instruct,Amy Winehouse,Amy Winehouse,-0.8122265934944153,-2.277215003967285,4,0.1047,mps
+nq-2462,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3321073353290558,-1.4305163621902466,5,0.1047,mps
+nq-3558,HuggingFaceTB/SmolLM2-1.7B-Instruct,Dick virtual,Dick virtual,-1.1449276208877563,-1.7589374780654907,3,0.1047,mps
+nq-2247,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Hero Golf Challenge is being played at the Royal Liverpool Golf Club in Liverpool, England.","The Hero Golf Challenge is being played at the Royal Liverpool Golf Club in Liverpool, England.",-0.5010836720466614,-3.2705159187316895,18,0.1047,mps
+nq-2602,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The Beer Hall Putsch took place in Munich, Bavaria, Germany.","The Beer Hall Putsch took place in Munich, Bavaria, Germany.",-0.10453591495752335,-0.49919435381889343,14,0.1047,mps
+nq-3247,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The phrase ""get out of dodge"" comes from the American West, specifically from the 1880s, where ""dodge"" referred to","The phrase ""get out of dodge"" comes from the American West, specifically from the 1880s, where ""dodge"" referred to",-0.4307660460472107,-1.9357290267944336,32,0.1047,mps
+nq-1586,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard the Lionheart,Richard the Lionheart,-0.17433024942874908,-0.38098567724227905,4,0.1047,mps
+nq-438,HuggingFaceTB/SmolLM2-1.7B-Instruct,The first temple built in Jerusalem is believed to have been built by King Solomon around 957 BC.,The first temple built in Jerusalem is believed to have been built by King Solomon around 957 BC.,-0.29882708191871643,-1.286921501159668,22,0.1047,mps
+nq-2196,HuggingFaceTB/SmolLM2-1.7B-Instruct,Billy West,Billy West,-0.5433129668235779,-1.491268515586853,3,0.1047,mps
+nq-30,HuggingFaceTB/SmolLM2-1.7B-Instruct,The first Hunger Games book was published in 2008.,The first Hunger Games book was published in 2008.,-0.11695756018161774,-0.5370211005210876,14,0.1047,mps
+nq-203,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Ole Miss beat Alabama in football on November 28, 2019.","Ole Miss beat Alabama in football on November 28, 2019.",-0.43333566188812256,-1.6976431608200073,19,0.1047,mps
+nq-3430,HuggingFaceTB/SmolLM2-1.7B-Instruct,Three,Three,-1.3978108167648315,-1.3978108167648315,1,0.1047,mps
+nq-2464,HuggingFaceTB/SmolLM2-1.7B-Instruct,Who was the girl that played Cindy Lou Who?,Who was the girl that played Cindy Lou Who?,-0.2212943136692047,-1.4401307106018066,11,0.1047,mps
+nq-1071,HuggingFaceTB/SmolLM2-1.7B-Instruct,Muhammad Ali won an Olympic Gold Medal in 1960.,Muhammad Ali won an Olympic Gold Medal in 1960.,-0.14874503016471863,-0.5055969953536987,16,0.1047,mps
+nq-3125,HuggingFaceTB/SmolLM2-1.7B-Instruct,"World War 2 officially started on September 1, 1939, and ended on September 2, 1945.","World War 2 officially started on September 1, 1939, and ended on September 2, 1945.",-0.05091023072600365,-0.4067581593990326,30,0.1047,mps
+nq-807,HuggingFaceTB/SmolLM2-1.7B-Instruct,Larry D. Jacobson,Larry D. Jacobson,-1.0836642980575562,-2.2380449771881104,6,0.1047,mps
+nq-969,HuggingFaceTB/SmolLM2-1.7B-Instruct,The symbol for Christmas in Brazil is the star of Bethlehem.,The symbol for Christmas in Brazil is the star of Bethlehem.,-0.39828553795814514,-1.1991723775863647,12,0.1047,mps
+nq-2259,HuggingFaceTB/SmolLM2-1.7B-Instruct,The Oasis in Ready Player One is a virtual reality world.,The Oasis in Ready Player One is a virtual reality world.,-0.2853100895881653,-1.0118348598480225,13,0.1047,mps
+nq-461,HuggingFaceTB/SmolLM2-1.7B-Instruct,"Jojo is a character in the children's book ""Horton Hears a Who!"" by Dr. Seuss.","Jojo is a character in the children's book ""Horton Hears a Who!"" by Dr. Seuss.",-0.17031124234199524,-1.3166372776031494,25,0.1047,mps
+nq-192,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.3926461935043335,-1.7799575328826904,5,0.1047,mps
+nq-3394,HuggingFaceTB/SmolLM2-1.7B-Instruct,Padawan,Padawan,-0.6585979461669922,-1.3152040243148804,2,0.1047,mps
+nq-1178,HuggingFaceTB/SmolLM2-1.7B-Instruct,Elvis Presley sold more records.,Elvis Presley sold more records.,-0.1583060622215271,-0.38372528553009033,8,0.1047,mps
+nq-2353,HuggingFaceTB/SmolLM2-1.7B-Instruct,Whitney Houston,Whitney Houston,-0.6395546793937683,-1.9182325601577759,3,0.1047,mps
+nq-2658,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.20865312218666077,-0.7727375030517578,5,0.1047,mps
+nq-166,HuggingFaceTB/SmolLM2-1.7B-Instruct,Season 2 of Jessica Jones is expected to be released in 2018.,Season 2 of Jessica Jones is expected to be released in 2018.,-0.2821403741836548,-1.3679198026657104,18,0.1047,mps
+nq-3043,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.39420321583747864,-1.7353328466415405,5,0.1047,mps
+nq-1653,HuggingFaceTB/SmolLM2-1.7B-Instruct,France,France,-0.4796852767467499,-0.4796852767467499,1,0.1047,mps
+nq-2057,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The new Jurassic World game is expected to release on June 24, 2018.","The new Jurassic World game is expected to release on June 24, 2018.",-0.39692288637161255,-1.9035801887512207,21,0.1047,mps
+nq-2686,HuggingFaceTB/SmolLM2-1.7B-Instruct,Jackie Robinson,Jackie Robinson,-0.4766369163990021,-1.4196032285690308,3,0.1047,mps
+nq-578,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The girl in the video ""Brenda Got a Baby"" is unknown.","The girl in the video ""Brenda Got a Baby"" is unknown.",-0.31214797496795654,-1.818512201309204,16,0.1047,mps
+nq-1592,HuggingFaceTB/SmolLM2-1.7B-Instruct,electrons.,electrons.,-0.36927613615989685,-0.6342730522155762,3,0.1047,mps
+nq-3276,HuggingFaceTB/SmolLM2-1.7B-Instruct,Former presidents receive Secret Service protection for life.,Former presidents receive Secret Service protection for life.,-0.41841554641723633,-1.1236234903335571,9,0.1047,mps
+nq-1398,HuggingFaceTB/SmolLM2-1.7B-Instruct,Men's curling started in the Olympics in 1998.,Men's curling started in the Olympics in 1998.,-0.07397299259901047,-0.6036807298660278,14,0.1047,mps
+nq-2817,HuggingFaceTB/SmolLM2-1.7B-Instruct,Prince Albert,Prince Albert,-0.4559253454208374,-0.9105204939842224,2,0.1047,mps
+nq-3030,HuggingFaceTB/SmolLM2-1.7B-Instruct,Olivia Newton-John,Olivia Newton-John,-0.4443732798099518,-2.0997138023376465,5,0.1047,mps
+nq-194,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The song ""Whiskey Ain't Workin' Anymore"" is sung by the American country music artist Johnny Cash.","The song ""Whiskey Ain't Workin' Anymore"" is sung by the American country music artist Johnny Cash.",-0.49723324179649353,-2.488262891769409,27,0.1047,mps
+nq-2078,HuggingFaceTB/SmolLM2-1.7B-Instruct,Richard Chamberlain,Richard Chamberlain,-0.9958864450454712,-1.3338730335235596,2,0.1047,mps
+nq-1553,HuggingFaceTB/SmolLM2-1.7B-Instruct,The commissioner of insurance is appointed by the governor of Texas.,The commissioner of insurance is appointed by the governor of Texas.,-0.3118896186351776,-0.784509539604187,12,0.1047,mps
+nq-3489,HuggingFaceTB/SmolLM2-1.7B-Instruct,I don't know.,I don't know.,-0.13005155324935913,-0.332106351852417,5,0.1047,mps
+nq-2855,HuggingFaceTB/SmolLM2-1.7B-Instruct,100 degrees Celsius is equivalent to 373.15 Kelvin.,100 degrees Celsius is equivalent to 373.15 Kelvin.,-0.26966342329978943,-1.6091139316558838,17,0.1047,mps
+nq-3265,HuggingFaceTB/SmolLM2-1.7B-Instruct,The last time the New York Rangers won the Stanley Cup was in 2015.,The last time the New York Rangers won the Stanley Cup was in 2015.,-0.08158282190561295,-0.6473890542984009,20,0.1047,mps
+nq-393,HuggingFaceTB/SmolLM2-1.7B-Instruct,The formation of ATP takes place in the mitochondria.,The formation of ATP takes place in the mitochondria.,-0.17261472344398499,-1.0310636758804321,10,0.1047,mps
+nq-2687,HuggingFaceTB/SmolLM2-1.7B-Instruct,G-Wagon is a type of car.,G-Wagon is a type of car.,-0.35533976554870605,-1.6225028038024902,10,0.1047,mps
+nq-1064,HuggingFaceTB/SmolLM2-1.7B-Instruct,"The girl in ""My Two Dads"" is played by actress Kirsten Dunst.","The girl in ""My Two Dads"" is played by actress Kirsten Dunst.",-0.6961825489997864,-3.7691702842712402,19,0.1047,mps
+nq-3387,HuggingFaceTB/SmolLM2-1.7B-Instruct,General elections in the US are held every 2 years.,General elections in the US are held every 2 years.,-0.28174176812171936,-0.8647331595420837,12,0.1047,mps
+nq-2162,HuggingFaceTB/SmolLM2-1.7B-Instruct,Homo sapiens are members of the domain Eukarya.,Homo sapiens are members of the domain Eukarya.,-0.30183807015419006,-1.3423036336898804,12,0.1047,mps
+nq-1242,HuggingFaceTB/SmolLM2-1.7B-Instruct,The United States won its independence from Great Britain.,The United States won its independence from Great Britain.,-0.11545377969741821,-0.9446252584457397,10,0.1047,mps
+nq-1803,HuggingFaceTB/SmolLM2-1.7B-Instruct,Where Are You Now came out in 2017.,Where Are You Now came out in 2017.,-0.41871199011802673,-2.129840850830078,13,0.1047,mps
+nq-2752,HuggingFaceTB/SmolLM2-1.7B-Instruct,ecliptic plane,ecliptic plane,-0.5284283757209778,-1.425067663192749,4,0.1047,mps

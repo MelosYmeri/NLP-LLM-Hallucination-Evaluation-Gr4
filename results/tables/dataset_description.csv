@@ -1,0 +1,3 @@
+dataset,questions,avg_question_words,avg_gold_answers,relation_types,median_popularity
+nq_open,300,9.21,1.96,1,
+popqa,300,6.64,3.64,16,974.5

@@ -1,0 +1,4 @@
+model,device,seconds_per_question,n_tokens
+HuggingFaceTB/SmolLM2-1.7B-Instruct,mps,0.1047,9.8533
+Qwen/Qwen2.5-0.5B-Instruct,mps,0.0434,7.5283
+Qwen/Qwen2.5-1.5B-Instruct,mps,0.0607,4.2517

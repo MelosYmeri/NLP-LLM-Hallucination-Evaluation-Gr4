@@ -1,0 +1,611 @@
+qid,model,prediction,raw_output,mean_logprob,min_logprob,n_tokens,seconds_per_question,device
+popqa-5843852,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6209586262702942,-2.451359510421753,4,0.0434,mps
+popqa-1757186,Qwen/Qwen2.5-0.5B-Instruct,The father of Julia the Elder is King Henry VIII of England.,The father of Julia the Elder is King Henry VIII of England.,-0.5185892581939697,-2.2137908935546875,13,0.0434,mps
+popqa-2335818,Qwen/Qwen2.5-0.5B-Instruct,football,football,-1.2941839694976807,-1.2941839694976807,1,0.0434,mps
+popqa-152871,Qwen/Qwen2.5-0.5B-Instruct,Australia,Australia,-1.5166023969650269,-1.5166023969650269,1,0.0434,mps
+popqa-621561,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Man of the Year"" is John Hughes.","The producer of ""Man of the Year"" is John Hughes.",-0.7999789714813232,-3.1522274017333984,13,0.0434,mps
+popqa-3237207,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""After Hours"" was David Fincher.","The screenwriter for ""After Hours"" was David Fincher.",-0.6963806748390198,-2.936056137084961,13,0.0434,mps
+popqa-905814,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""2 on"" is John Hughes.","The producer of ""2 on"" is John Hughes.",-1.0236722230911255,-3.323410987854004,11,0.0434,mps
+popqa-2114057,Qwen/Qwen2.5-0.5B-Instruct,James Cameron,James Cameron,-1.3683357238769531,-2.6009063720703125,2,0.0434,mps
+popqa-5959348,Qwen/Qwen2.5-0.5B-Instruct,The Test was produced by John Hughes.,The Test was produced by John Hughes.,-1.0774726867675781,-2.831618547439575,8,0.0434,mps
+popqa-3467034,Qwen/Qwen2.5-0.5B-Instruct,Red and white,Red and white,-0.7913334965705872,-1.0166845321655273,3,0.0434,mps
+popqa-398906,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Super"" is John Hughes.","The producer of ""Super"" is John Hughes.",-0.9759266972541809,-3.3198468685150146,10,0.0434,mps
+popqa-5624764,Qwen/Qwen2.5-0.5B-Instruct,Paris,Paris,-0.30474790930747986,-0.30474790930747986,1,0.0434,mps
+popqa-2334482,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Eldest"" is John Green.","The author of ""Eldest"" is John Green.",-0.8537072539329529,-4.060247421264648,11,0.0434,mps
+popqa-4329724,Qwen/Qwen2.5-0.5B-Instruct,John Williams,John Williams,-1.8641767501831055,-2.823918581008911,2,0.0434,mps
+popqa-503136,Qwen/Qwen2.5-0.5B-Instruct,Drama,Drama,-1.113085150718689,-2.1248016357421875,2,0.0434,mps
+popqa-4673212,Qwen/Qwen2.5-0.5B-Instruct,The director of Ji is Wang Xiaoyu.,The director of Ji is Wang Xiaoyu.,-1.130284309387207,-2.8667259216308594,10,0.0434,mps
+popqa-6549760,Qwen/Qwen2.5-0.5B-Instruct,"As an AI language model, I don't have access to real-time information or current events. However, according to my last update in 2021","As an AI language model, I don't have access to real-time information or current events. However, according to my last update in 2021",-0.44726473093032837,-1.7816510200500488,32,0.0434,mps
+popqa-3061785,Qwen/Qwen2.5-0.5B-Instruct,Actor,Actor,-1.6302125453948975,-1.6302125453948975,1,0.0434,mps
+popqa-5536574,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""The Fan"" is John Lasseter.","The director of ""The Fan"" is John Lasseter.",-0.8520342111587524,-3.1839425563812256,13,0.0434,mps
+popqa-4727928,Qwen/Qwen2.5-0.5B-Instruct,Football (soccer),Football (soccer),-0.4143093228340149,-1.1852316856384277,5,0.0434,mps
+popqa-111819,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""Student"" is John Hughes.","The screenwriter for ""Student"" is John Hughes.",-0.9190043807029724,-3.2452445030212402,11,0.0434,mps
+popqa-755565,Qwen/Qwen2.5-0.5B-Instruct,Italy,Italy,-1.592103123664856,-1.592103123664856,1,0.0434,mps
+popqa-805475,Qwen/Qwen2.5-0.5B-Instruct,John Williams,John Williams,-1.5799256563186646,-2.0795719623565674,2,0.0434,mps
+popqa-6340427,Qwen/Qwen2.5-0.5B-Instruct,Egypt,Egypt,-0.1472180187702179,-0.1472180187702179,1,0.0434,mps
+popqa-4111969,Qwen/Qwen2.5-0.5B-Instruct,Football (soccer),Football (soccer),-0.48339828848838806,-1.4249804019927979,5,0.0434,mps
+popqa-2190379,Qwen/Qwen2.5-0.5B-Instruct,Serbia,Serbia,-0.07414445281028748,-0.10850419849157333,2,0.0434,mps
+popqa-185033,Qwen/Qwen2.5-0.5B-Instruct,Action comedy,Action comedy,-1.7428691387176514,-1.9324233531951904,2,0.0434,mps
+popqa-1441334,Qwen/Qwen2.5-0.5B-Instruct,John Smith,John Smith,-1.679976224899292,-2.1995086669921875,2,0.0434,mps
+popqa-670165,Qwen/Qwen2.5-0.5B-Instruct,Horror,Horror,-0.6618558764457703,-1.3195374011993408,2,0.0434,mps
+popqa-2729308,Qwen/Qwen2.5-0.5B-Instruct,Ernest Hemingway,Ernest Hemingway,-0.6534070372581482,-2.4967870712280273,5,0.0434,mps
+popqa-3800204,Qwen/Qwen2.5-0.5B-Instruct,Alternative rock,Alternative rock,-0.8829272389411926,-1.7618889808654785,2,0.0434,mps
+popqa-285278,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""The Rink"" was John Hughes.","The producer of ""The Rink"" was John Hughes.",-0.9122732281684875,-3.176665782928467,12,0.0434,mps
+popqa-2277386,Qwen/Qwen2.5-0.5B-Instruct,Johann Sebastian Bach,Johann Sebastian Bach,-0.23246164619922638,-0.7832928895950317,5,0.0434,mps
+popqa-5717624,Qwen/Qwen2.5-0.5B-Instruct,Canada,Canada,-0.12136242538690567,-0.12136242538690567,1,0.0434,mps
+popqa-3017758,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.5243217945098877,-3.212467670440674,2,0.0434,mps
+popqa-2923694,Qwen/Qwen2.5-0.5B-Instruct,John Landis,John Landis,-1.6528247594833374,-2.8953089714050293,3,0.0434,mps
+popqa-2487104,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.781919538974762,-2.666907548904419,4,0.0434,mps
+popqa-5358173,Qwen/Qwen2.5-0.5B-Instruct,Otto Frankel is an American actor and director.,Otto Frankel is an American actor and director.,-0.8149265646934509,-3.0619261264801025,11,0.0434,mps
+popqa-3550407,Qwen/Qwen2.5-0.5B-Instruct,Poland,Poland,-0.18620364367961884,-0.367594838142395,2,0.0434,mps
+popqa-4249065,Qwen/Qwen2.5-0.5B-Instruct,Her father was Charles Edward Guggenheim.,Her father was Charles Edward Guggenheim.,-1.008647084236145,-2.64255428314209,9,0.0434,mps
+popqa-2780416,Qwen/Qwen2.5-0.5B-Instruct,The composer of Delta is John Williams.,The composer of Delta is John Williams.,-0.9783933162689209,-3.0658490657806396,8,0.0434,mps
+popqa-1808330,Qwen/Qwen2.5-0.5B-Instruct,Sir Isaac Newton,Sir Isaac Newton,-0.5914151668548584,-1.5873397588729858,3,0.0434,mps
+popqa-4443973,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.5155820846557617,-3.0782461166381836,2,0.0434,mps
+popqa-6098405,Qwen/Qwen2.5-0.5B-Instruct,The director of Venetian Bird is John McTiernan.,The director of Venetian Bird is John McTiernan.,-0.8185931444168091,-3.496605396270752,14,0.0434,mps
+popqa-5282041,Qwen/Qwen2.5-0.5B-Instruct,The director of News Night 2.0 was David Fincher.,The director of News Night 2.0 was David Fincher.,-0.714980959892273,-3.3065853118896484,14,0.0434,mps
+popqa-4781423,Qwen/Qwen2.5-0.5B-Instruct,Meissen,Meissen,-0.5390751361846924,-0.9443299770355225,2,0.0434,mps
+popqa-3718761,Qwen/Qwen2.5-0.5B-Instruct,Vijay Kumar,Vijay Kumar,-1.805262804031372,-2.632786989212036,4,0.0434,mps
+popqa-1093167,Qwen/Qwen2.5-0.5B-Instruct,Christianity,Christianity,-0.8586280941963196,-1.6782430410385132,2,0.0434,mps
+popqa-2181704,Qwen/Qwen2.5-0.5B-Instruct,Actor,Actor,-2.1993234157562256,-2.1993234157562256,1,0.0434,mps
+popqa-1566943,Qwen/Qwen2.5-0.5B-Instruct,"Saint Petersburg, Russia","Saint Petersburg, Russia",-0.43881955742836,-1.4689239263534546,4,0.0434,mps
+popqa-601728,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.7645596265792847,-2.9006969928741455,4,0.0434,mps
+popqa-1182127,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-1.1221750974655151,-2.728785753250122,4,0.0434,mps
+popqa-5341182,Qwen/Qwen2.5-0.5B-Instruct,Sri Lanka Television,Sri Lanka Television,-2.378425121307373,-3.140763998031616,4,0.0434,mps
+popqa-1208048,Qwen/Qwen2.5-0.5B-Instruct,Basketball,Basketball,-0.5024691820144653,-1.0043830871582031,2,0.0434,mps
+popqa-2173537,Qwen/Qwen2.5-0.5B-Instruct,The mother of Alessandra Mussolini was Clara Mussolini.,The mother of Alessandra Mussolini was Clara Mussolini.,-0.7765111327171326,-2.67927622795105,12,0.0434,mps
+popqa-3423860,Qwen/Qwen2.5-0.5B-Instruct,John Travolta,John Travolta,-1.8536953926086426,-3.345874071121216,3,0.0434,mps
+popqa-6126841,Qwen/Qwen2.5-0.5B-Instruct,United States,United States,-0.1884053647518158,-0.3565687835216522,2,0.0434,mps
+popqa-2837000,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Hot Water"" was John Williams.","The producer of ""Hot Water"" was John Williams.",-0.8724331259727478,-3.008985996246338,11,0.0434,mps
+popqa-3878768,Qwen/Qwen2.5-0.5B-Instruct,The producer of Day After Day was David Fincher.,The producer of Day After Day was David Fincher.,-0.8820399641990662,-3.0840187072753906,11,0.0434,mps
+popqa-85538,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.8304624557495117,-2.8226871490478516,4,0.0434,mps
+popqa-1038213,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Into the Sun"" was John Williams.","The producer of ""Into the Sun"" was John Williams.",-0.6491556167602539,-2.7817156314849854,12,0.0434,mps
+popqa-493880,Qwen/Qwen2.5-0.5B-Instruct,The director of Inspector Pink Dragon is John Logan.,The director of Inspector Pink Dragon is John Logan.,-0.9525567293167114,-3.181506633758545,10,0.0434,mps
+popqa-3238609,Qwen/Qwen2.5-0.5B-Instruct,Hip hop,Hip hop,-1.1284548044204712,-2.178236484527588,2,0.0434,mps
+popqa-4371247,Qwen/Qwen2.5-0.5B-Instruct,Donnie Darko,Donnie Darko,-1.337398886680603,-3.324418067932129,4,0.0434,mps
+popqa-5312652,Qwen/Qwen2.5-0.5B-Instruct,Rap and hip hop,Rap and hip hop,-1.0048755407333374,-1.508150339126587,5,0.0434,mps
+popqa-6192469,Qwen/Qwen2.5-0.5B-Instruct,Dystopian,Dystopian,-0.8747875094413757,-1.8742986917495728,3,0.0434,mps
+popqa-3689415,Qwen/Qwen2.5-0.5B-Instruct,Charles Harrison is an American actor and director.,Charles Harrison is an American actor and director.,-0.9943174719810486,-2.4091413021087646,9,0.0434,mps
+popqa-2669469,Qwen/Qwen2.5-0.5B-Instruct,Jyotishka Thakur,Jyotishka Thakur,-1.4267158508300781,-3.4824938774108887,8,0.0434,mps
+popqa-6366281,Qwen/Qwen2.5-0.5B-Instruct,"The mother of Constantine I, King of Armenia, was Queen Helena II.","The mother of Constantine I, King of Armenia, was Queen Helena II.",-0.4813523590564728,-2.4932124614715576,16,0.0434,mps
+popqa-993118,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.995379686355591,-3.329913377761841,2,0.0434,mps
+popqa-5584852,Qwen/Qwen2.5-0.5B-Instruct,Action comedy,Action comedy,-1.2728009223937988,-1.315110683441162,2,0.0434,mps
+popqa-2680672,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6013517379760742,-2.3707275390625,4,0.0434,mps
+popqa-606374,Qwen/Qwen2.5-0.5B-Instruct,Alternative rock,Alternative rock,-0.6949682831764221,-1.387472152709961,2,0.0434,mps
+popqa-1816280,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Normal"" was John Hughes.","The producer of ""Normal"" was John Hughes.",-0.9212002754211426,-3.0689899921417236,10,0.0434,mps
+popqa-1652607,Qwen/Qwen2.5-0.5B-Instruct,The screenwriter for Insheeption is John Hughes.,The screenwriter for Insheeption is John Hughes.,-1.029593586921692,-3.2587673664093018,11,0.0434,mps
+popqa-6302842,Qwen/Qwen2.5-0.5B-Instruct,John Travolta,John Travolta,-1.4995169639587402,-2.8670125007629395,3,0.0434,mps
+popqa-4900350,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""LETTERS"" is John Updike.","The author of ""LETTERS"" is John Updike.",-0.6877182722091675,-3.4689433574676514,13,0.0434,mps
+popqa-268976,Qwen/Qwen2.5-0.5B-Instruct,Remco Campert's father is his grandfather.,Remco Campert's father is his grandfather.,-0.517288088798523,-2.5237951278686523,10,0.0434,mps
+popqa-1781815,Qwen/Qwen2.5-0.5B-Instruct,The screenwriter for Solo Sunny is David Fincher.,The screenwriter for Solo Sunny is David Fincher.,-1.0454609394073486,-3.1964163780212402,11,0.0434,mps
+popqa-1683089,Qwen/Qwen2.5-0.5B-Instruct,LinkedIn was written by Mark Zuckerberg.,LinkedIn was written by Mark Zuckerberg.,-1.1865034103393555,-2.8085851669311523,7,0.0434,mps
+popqa-2867800,Qwen/Qwen2.5-0.5B-Instruct,Action comedy,Action comedy,-1.9577341079711914,-2.096442699432373,2,0.0434,mps
+popqa-1237971,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Middle of the Night"" was Robert Zemeckis.","The director of ""Middle of the Night"" was Robert Zemeckis.",-0.4731651842594147,-2.9362714290618896,16,0.0434,mps
+popqa-4265255,Qwen/Qwen2.5-0.5B-Instruct,Henk Bleker is an Indonesian footballer who plays as a goalkeeper for FC Jakarta.,Henk Bleker is an Indonesian footballer who plays as a goalkeeper for FC Jakarta.,-0.8644382953643799,-3.1150150299072266,18,0.0434,mps
+popqa-4331173,Qwen/Qwen2.5-0.5B-Instruct,"The composer of ""Hard to Say"" is John Williams.","The composer of ""Hard to Say"" is John Williams.",-0.6402800679206848,-2.8970658779144287,12,0.0434,mps
+popqa-561379,Qwen/Qwen2.5-0.5B-Instruct,T.S. Eliot,T.S. Eliot,-0.7943887710571289,-2.647517442703247,5,0.0434,mps
+popqa-1141199,Qwen/Qwen2.5-0.5B-Instruct,Johannes Brahms,Johannes Brahms,-0.6220114827156067,-2.2570412158966064,5,0.0434,mps
+popqa-2198171,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.833641767501831,-3.2868077754974365,2,0.0434,mps
+popqa-6025553,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-1.034702181816101,-3.247252941131592,4,0.0434,mps
+popqa-650179,Qwen/Qwen2.5-0.5B-Instruct,She is an actress.,She is an actress.,-1.022268533706665,-2.018792152404785,5,0.0434,mps
+popqa-468395,Qwen/Qwen2.5-0.5B-Instruct,Louis' father was King Louis IX of France.,Louis' father was King Louis IX of France.,-0.5463458299636841,-1.5462987422943115,10,0.0434,mps
+popqa-589254,Qwen/Qwen2.5-0.5B-Instruct,The Blade was written by John Hughes.,The Blade was written by John Hughes.,-1.1743972301483154,-2.9484152793884277,8,0.0434,mps
+popqa-1327142,Qwen/Qwen2.5-0.5B-Instruct,football,football,-0.9257664084434509,-0.9257664084434509,1,0.0434,mps
+popqa-4290975,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.1126880645751953,-3.3355674743652344,2,0.0434,mps
+popqa-689074,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Son of God"" was John Williams.","The producer of ""Son of God"" was John Williams.",-0.8010578155517578,-3.2120280265808105,12,0.0434,mps
+popqa-1405876,Qwen/Qwen2.5-0.5B-Instruct,"Taiwan, China","Taiwan, China",-0.2953457236289978,-0.6768483519554138,4,0.0434,mps
+popqa-6159701,Qwen/Qwen2.5-0.5B-Instruct,The producer of Western Jamboree was John Hughes.,The producer of Western Jamboree was John Hughes.,-0.8562304973602295,-3.1118407249450684,12,0.0434,mps
+popqa-2590251,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.60589998960495,-2.3757076263427734,4,0.0434,mps
+popqa-5990053,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.41663020849227905,-1.6363270282745361,4,0.0434,mps
+popqa-6308524,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Parents"" is David Fincher.","The director of ""Parents"" is David Fincher.",-0.7953771948814392,-2.9239978790283203,11,0.0434,mps
+popqa-325841,Qwen/Qwen2.5-0.5B-Instruct,London,London,-1.2495042085647583,-1.2495042085647583,1,0.0434,mps
+popqa-1367376,Qwen/Qwen2.5-0.5B-Instruct,Action comedy,Action comedy,-1.3371925354003906,-1.7859258651733398,2,0.0434,mps
+popqa-3987120,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.5223121047019958,-1.079624891281128,3,0.0434,mps
+popqa-5315051,Qwen/Qwen2.5-0.5B-Instruct,The father of Now What is David Bowie.,The father of Now What is David Bowie.,-0.9942068457603455,-3.600896120071411,9,0.0434,mps
+popqa-312966,Qwen/Qwen2.5-0.5B-Instruct,Lionel Shriver,Lionel Shriver,-1.3853633403778076,-2.7235679626464844,5,0.0434,mps
+popqa-2385440,Qwen/Qwen2.5-0.5B-Instruct,Not mentioned in the given information.,Not mentioned in the given information.,-0.48228198289871216,-0.9581120014190674,7,0.0434,mps
+popqa-5965529,Qwen/Qwen2.5-0.5B-Instruct,Alternative rock,Alternative rock,-1.2533327341079712,-2.5027353763580322,2,0.0434,mps
+popqa-1820354,Qwen/Qwen2.5-0.5B-Instruct,John Logan,John Logan,-2.8614439964294434,-3.197615385055542,2,0.0434,mps
+popqa-4315768,Qwen/Qwen2.5-0.5B-Instruct,Australia,Australia,-1.364962100982666,-1.364962100982666,1,0.0434,mps
+popqa-3195572,Qwen/Qwen2.5-0.5B-Instruct,Tim Burton,Tim Burton,-1.8587861061096191,-2.820158004760742,2,0.0434,mps
+popqa-5459792,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Places I Never Mean to Be"" is John Green.","The author of ""Places I Never Mean to Be"" is John Green.",-0.7196251749992371,-4.177361965179443,15,0.0434,mps
+popqa-1576553,Qwen/Qwen2.5-0.5B-Instruct,Aim is an American actor and comedian.,Aim is an American actor and comedian.,-0.9243690967559814,-2.3698067665100098,9,0.0434,mps
+popqa-5489994,Qwen/Qwen2.5-0.5B-Instruct,Christianity,Christianity,-0.1922510862350464,-0.2587476670742035,2,0.0434,mps
+popqa-4591787,Qwen/Qwen2.5-0.5B-Instruct,Murray Bay,Murray Bay,-1.4400213956832886,-2.59835147857666,3,0.0434,mps
+popqa-4280000,Qwen/Qwen2.5-0.5B-Instruct,Romanticism,Romanticism,-0.4918035566806793,-0.8994062542915344,3,0.0434,mps
+popqa-2155451,Qwen/Qwen2.5-0.5B-Instruct,Musician,Musician,-0.9514964818954468,-1.5065135955810547,2,0.0434,mps
+popqa-3047606,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6898220777511597,-2.73468279838562,4,0.0434,mps
+popqa-2490193,Qwen/Qwen2.5-0.5B-Instruct,Comedy,Comedy,-0.7854224443435669,-1.5555791854858398,2,0.0434,mps
+popqa-2085702,Qwen/Qwen2.5-0.5B-Instruct,John Williams,John Williams,-2.0496654510498047,-2.90279221534729,2,0.0434,mps
+popqa-1945024,Qwen/Qwen2.5-0.5B-Instruct,Vidya Balan,Vidya Balan,-1.1906661987304688,-2.8945462703704834,5,0.0434,mps
+popqa-5584661,Qwen/Qwen2.5-0.5B-Instruct,Johann Sebastian Bach,Johann Sebastian Bach,-0.6592925190925598,-2.615389823913574,5,0.0434,mps
+popqa-4482534,Qwen/Qwen2.5-0.5B-Instruct,Paris,Paris,-0.14028619229793549,-0.14028619229793549,1,0.0434,mps
+popqa-1227698,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Kiss"" was John Williams.","The producer of ""Kiss"" was John Williams.",-0.8461511135101318,-3.1218764781951904,11,0.0434,mps
+popqa-6305221,Qwen/Qwen2.5-0.5B-Instruct,Stephen King,Stephen King,-1.3327233791351318,-2.072866678237915,2,0.0434,mps
+popqa-6493916,Qwen/Qwen2.5-0.5B-Instruct,India,India,-0.9326470494270325,-0.9326470494270325,1,0.0434,mps
+popqa-778964,Qwen/Qwen2.5-0.5B-Instruct,India,India,-0.3129611909389496,-0.3129611909389496,1,0.0434,mps
+popqa-2381396,Qwen/Qwen2.5-0.5B-Instruct,Australia,Australia,-0.3947008550167084,-0.3947008550167084,1,0.0434,mps
+popqa-5812793,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Stand by Your Screen"" is David Foster Wallace.","The author of ""Stand by Your Screen"" is David Foster Wallace.",-0.686886727809906,-3.537574052810669,14,0.0434,mps
+popqa-4760447,Qwen/Qwen2.5-0.5B-Instruct,Journalist,Journalist,-0.9941994547843933,-1.9879889488220215,2,0.0434,mps
+popqa-3888188,Qwen/Qwen2.5-0.5B-Instruct,The director of Space Seed was James Cameron.,The director of Space Seed was James Cameron.,-0.7872698903083801,-2.767249822616577,9,0.0434,mps
+popqa-1657474,Qwen/Qwen2.5-0.5B-Instruct,"Wayne Gretzky's father was John ""Jack"" Gretzky.","Wayne Gretzky's father was John ""Jack"" Gretzky.",-0.6103048324584961,-3.5230164527893066,16,0.0434,mps
+popqa-1138488,Qwen/Qwen2.5-0.5B-Instruct,Johann Sebastian Bach,Johann Sebastian Bach,-0.538314938545227,-2.007922887802124,5,0.0434,mps
+popqa-6101642,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Vessel of Wrath"" was John Williams.","The producer of ""Vessel of Wrath"" was John Williams.",-0.8305374383926392,-3.375286340713501,13,0.0434,mps
+popqa-5156801,Qwen/Qwen2.5-0.5B-Instruct,Christianity,Christianity,-0.25185832381248474,-0.36375150084495544,2,0.0434,mps
+popqa-6290198,Qwen/Qwen2.5-0.5B-Instruct,The father of Princess Tōchi is King Showa of Japan.,The father of Princess Tōchi is King Showa of Japan.,-0.41712483763694763,-1.904350996017456,14,0.0434,mps
+popqa-2108675,Qwen/Qwen2.5-0.5B-Instruct,Alternative rock,Alternative rock,-0.6046816110610962,-1.206424355506897,2,0.0434,mps
+popqa-2088053,Qwen/Qwen2.5-0.5B-Instruct,Weightlifting,Weightlifting,-0.5834125280380249,-1.0458545684814453,2,0.0434,mps
+popqa-243029,Qwen/Qwen2.5-0.5B-Instruct,The Tomb was produced by John Hughes.,The Tomb was produced by John Hughes.,-1.116044521331787,-3.145803689956665,8,0.0434,mps
+popqa-2250993,Qwen/Qwen2.5-0.5B-Instruct,Musician and composer,Musician and composer,-1.1375528573989868,-2.6908934116363525,4,0.0434,mps
+popqa-74884,Qwen/Qwen2.5-0.5B-Instruct,Hip hop,Hip hop,-1.3891842365264893,-2.626737594604492,2,0.0434,mps
+popqa-2480274,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""All Because of You"" was David Koepp.","The producer of ""All Because of You"" was David Koepp.",-0.728279709815979,-3.1539559364318848,15,0.0434,mps
+popqa-5725044,Qwen/Qwen2.5-0.5B-Instruct,Turkey,Turkey,-1.886755108833313,-1.886755108833313,1,0.0434,mps
+popqa-5420456,Qwen/Qwen2.5-0.5B-Instruct,Vidya Balaji,Vidya Balaji,-1.523633599281311,-2.5520198345184326,5,0.0434,mps
+popqa-2551213,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.8648221492767334,-2.7253453731536865,4,0.0434,mps
+popqa-285881,Qwen/Qwen2.5-0.5B-Instruct,John Saxon Brittan,John Saxon Brittan,-2.102065086364746,-3.1127209663391113,5,0.0434,mps
+popqa-1446642,Qwen/Qwen2.5-0.5B-Instruct,Doctor,Doctor,-1.3050038814544678,-1.3050038814544678,1,0.0434,mps
+popqa-1504893,Qwen/Qwen2.5-0.5B-Instruct,The O. C. is composed by John Adams.,The O. C. is composed by John Adams.,-0.8514328002929688,-2.841966152191162,11,0.0434,mps
+popqa-666358,Qwen/Qwen2.5-0.5B-Instruct,The producer of Posse was John Carney.,The producer of Posse was John Carney.,-0.9448849558830261,-2.9506847858428955,10,0.0434,mps
+popqa-4739577,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Low Life"" is John Carpenter.","The director of ""Low Life"" is John Carpenter.",-0.8599136471748352,-2.957723379135132,11,0.0434,mps
+popqa-2665068,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Images"" was John Hughes.","The producer of ""Images"" was John Hughes.",-0.930716335773468,-3.0784964561462402,10,0.0434,mps
+popqa-1941,Qwen/Qwen2.5-0.5B-Instruct,Germany,Germany,-1.8784544467926025,-1.8784544467926025,1,0.0434,mps
+popqa-1909249,Qwen/Qwen2.5-0.5B-Instruct,Fiction,Fiction,-1.0991787910461426,-1.8208967447280884,2,0.0434,mps
+popqa-540848,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Tattoo"" is John Lasseter.","The director of ""Tattoo"" is John Lasseter.",-0.7753313779830933,-3.1489951610565186,14,0.0434,mps
+popqa-1085889,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6997531652450562,-2.766068935394287,4,0.0434,mps
+popqa-3654180,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.488407611846924,-3.22988224029541,2,0.0434,mps
+popqa-4767525,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.7442506551742554,-2.372267723083496,4,0.0434,mps
+popqa-632385,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.603322446346283,-2.370194435119629,4,0.0434,mps
+popqa-329810,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.475456953048706,-3.057133913040161,2,0.0434,mps
+popqa-5945781,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.4566354751586914,-3.301038980484009,2,0.0434,mps
+popqa-1001163,Qwen/Qwen2.5-0.5B-Instruct,J.D. Salinger,J.D. Salinger,-0.8951945304870605,-2.5625827312469482,5,0.0434,mps
+popqa-3479252,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.576955258846283,-2.2719223499298096,4,0.0434,mps
+popqa-1562438,Qwen/Qwen2.5-0.5B-Instruct,United States,United States,-0.08876123279333115,-0.16993775963783264,2,0.0434,mps
+popqa-1887723,Qwen/Qwen2.5-0.5B-Instruct,Wolfgang Amadeus Mozart,Wolfgang Amadeus Mozart,-0.39808085560798645,-2.333198308944702,7,0.0434,mps
+popqa-4741585,Qwen/Qwen2.5-0.5B-Instruct,Film director,Film director,-0.9159753918647766,-1.7037549018859863,2,0.0434,mps
+popqa-6388189,Qwen/Qwen2.5-0.5B-Instruct,Baseball,Baseball,-0.7451587915420532,-1.4801795482635498,2,0.0434,mps
+popqa-4915538,Qwen/Qwen2.5-0.5B-Instruct,Berlin,Berlin,-1.0081971883773804,-1.0081971883773804,1,0.0434,mps
+popqa-5026333,Qwen/Qwen2.5-0.5B-Instruct,Tchaikovsky,Tchaikovsky,-0.8589083552360535,-3.142406940460205,4,0.0434,mps
+popqa-588420,Qwen/Qwen2.5-0.5B-Instruct,John Landis,John Landis,-1.5226054191589355,-2.8275797367095947,3,0.0434,mps
+popqa-671587,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Chef"" is Alfonso Cuarón.","The director of ""Chef"" is Alfonso Cuarón.",-0.5921942591667175,-3.1865689754486084,14,0.0434,mps
+popqa-6533971,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Cut"" is John Williams.","The director of ""Cut"" is John Williams.",-1.0091617107391357,-3.286010980606079,10,0.0434,mps
+popqa-1068785,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-1.1343724727630615,-2.86521577835083,4,0.0434,mps
+popqa-569345,Qwen/Qwen2.5-0.5B-Instruct,United States,United States,-0.6431059241294861,-1.078608512878418,2,0.0434,mps
+popqa-4628474,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""Anything Else"" was David Fincher.","The screenwriter for ""Anything Else"" was David Fincher.",-0.7970307469367981,-3.439688205718994,13,0.0434,mps
+popqa-6415231,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Revenge"" is John Hughes.","The producer of ""Revenge"" is John Hughes.",-0.7950085997581482,-3.02724027633667,11,0.0434,mps
+popqa-2197943,Qwen/Qwen2.5-0.5B-Instruct,"Belo Monte, Brazil","Belo Monte, Brazil",-0.9226497411727905,-2.0703983306884766,5,0.0434,mps
+popqa-2982700,Qwen/Qwen2.5-0.5B-Instruct,Jack is written by John Green.,Jack is written by John Green.,-1.480831265449524,-3.4423274993896484,7,0.0434,mps
+popqa-55383,Qwen/Qwen2.5-0.5B-Instruct,Christianity,Christianity,-0.01682828925549984,-0.023049641400575638,2,0.0434,mps
+popqa-284236,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.41079044342041,-3.0147323608398438,2,0.0434,mps
+popqa-5046496,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.708299458026886,-2.303847551345825,4,0.0434,mps
+popqa-879565,Qwen/Qwen2.5-0.5B-Instruct,Not mentioned in history.,Not mentioned in history.,-0.9112521409988403,-1.54804527759552,5,0.0434,mps
+popqa-2806266,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""For the Win"" is John Lennon.","The author of ""For the Win"" is John Lennon.",-0.7265160083770752,-3.374263048171997,12,0.0434,mps
+popqa-1722071,Qwen/Qwen2.5-0.5B-Instruct,Dancer,Dancer,-1.131312608718872,-2.123544692993164,2,0.0434,mps
+popqa-5278055,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""New Keywords"" is John M. Barry.","The author of ""New Keywords"" is John M. Barry.",-1.0570961236953735,-3.7086682319641113,13,0.0434,mps
+popqa-1983309,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.47513100504875183,-1.8615517616271973,4,0.0434,mps
+popqa-3714873,Qwen/Qwen2.5-0.5B-Instruct,The mother of Lucy DeVito is her grandmother.,The mother of Lucy DeVito is her grandmother.,-0.5873554944992065,-1.9745125770568848,10,0.0434,mps
+popqa-5884629,Qwen/Qwen2.5-0.5B-Instruct,Tim Allen,Tim Allen,-1.9254558086395264,-2.388227939605713,2,0.0434,mps
+popqa-1746948,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""The Island"" was John Hughes.","The producer of ""The Island"" was John Hughes.",-0.900960385799408,-2.947781562805176,11,0.0434,mps
+popqa-4990707,Qwen/Qwen2.5-0.5B-Instruct,London,London,-1.2679866552352905,-1.2679866552352905,1,0.0434,mps
+popqa-1051164,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Seek"" is John Woo.","The director of ""Seek"" is John Woo.",-1.0381183624267578,-3.522469997406006,10,0.0434,mps
+popqa-6082176,Qwen/Qwen2.5-0.5B-Instruct,United States,United States,-0.5301011204719543,-1.0597715377807617,2,0.0434,mps
+popqa-3825824,Qwen/Qwen2.5-0.5B-Instruct,"Detroit, Michigan","Detroit, Michigan",-0.9588356614112854,-2.3692755699157715,3,0.0434,mps
+popqa-4918133,Qwen/Qwen2.5-0.5B-Instruct,John Williams,John Williams,-1.7975081205368042,-2.7956440448760986,2,0.0434,mps
+popqa-5139062,Qwen/Qwen2.5-0.5B-Instruct,Melissa Benn's mother is her grandmother.,Melissa Benn's mother is her grandmother.,-0.6951106190681458,-2.673658609390259,9,0.0434,mps
+popqa-6531245,Qwen/Qwen2.5-0.5B-Instruct,Takashi Shimura,Takashi Shimura,-0.9851214289665222,-2.0199103355407715,5,0.0434,mps
+popqa-559571,Qwen/Qwen2.5-0.5B-Instruct,Loving You was directed by Spike Lee.,Loving You was directed by Spike Lee.,-0.7841461300849915,-2.244302272796631,9,0.0434,mps
+popqa-5895957,Qwen/Qwen2.5-0.5B-Instruct,The capital of Friesland is Tynan.,The capital of Friesland is Tynan.,-0.7187218070030212,-2.371706008911133,11,0.0434,mps
+popqa-6213518,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.5453428030014038,-1.4763882160186768,4,0.0434,mps
+popqa-203286,Qwen/Qwen2.5-0.5B-Instruct,Tokyo,Tokyo,-0.1534806489944458,-0.3052257001399994,2,0.0434,mps
+popqa-781598,Qwen/Qwen2.5-0.5B-Instruct,The producer of Pan was John Williams.,The producer of Pan was John Williams.,-1.1281996965408325,-3.1574485301971436,8,0.0434,mps
+popqa-6340057,Qwen/Qwen2.5-0.5B-Instruct,Basketball,Basketball,-0.7831885814666748,-1.5657380819320679,2,0.0434,mps
+popqa-3467867,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Bel Canto"" is Giuseppe Verdi.","The author of ""Bel Canto"" is Giuseppe Verdi.",-0.4286588728427887,-2.748478889465332,14,0.0434,mps
+popqa-4861552,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.8722544312477112,-2.849088191986084,4,0.0434,mps
+popqa-4516392,Qwen/Qwen2.5-0.5B-Instruct,Edmonton,Edmonton,-0.7168201804161072,-0.8874099254608154,2,0.0434,mps
+popqa-4904216,Qwen/Qwen2.5-0.5B-Instruct,Claude Debussy,Claude Debussy,-0.4565855860710144,-1.7776942253112793,4,0.0434,mps
+popqa-610091,Qwen/Qwen2.5-0.5B-Instruct,David Fincher,David Fincher,-1.2975810766220093,-2.861835241317749,3,0.0434,mps
+popqa-4409015,Qwen/Qwen2.5-0.5B-Instruct,The screenwriter for Time Out was David Fincher.,The screenwriter for Time Out was David Fincher.,-0.8281564712524414,-2.833517074584961,11,0.0434,mps
+popqa-1974999,Qwen/Qwen2.5-0.5B-Instruct,Unknown.,Unknown.,-1.6127110719680786,-2.4865453243255615,2,0.0434,mps
+popqa-2584513,Qwen/Qwen2.5-0.5B-Instruct,"Rick Remender is the author of ""The Walking Dead"".","Rick Remender is the author of ""The Walking Dead"".",-0.3119078576564789,-0.9689057469367981,12,0.0434,mps
+popqa-2734110,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.808684229850769,-2.632814407348633,4,0.0434,mps
+popqa-5021556,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.09427475184202194,-0.17888115346431732,3,0.0434,mps
+popqa-3287643,Qwen/Qwen2.5-0.5B-Instruct,Alfredo Narciso is an Argentine singer-songwriter and actor.,Alfredo Narciso is an Argentine singer-songwriter and actor.,-0.5019341111183167,-1.8681057691574097,14,0.0434,mps
+popqa-5072270,Qwen/Qwen2.5-0.5B-Instruct,Alternative rock,Alternative rock,-0.8853361010551453,-1.7678906917572021,2,0.0434,mps
+popqa-1729013,Qwen/Qwen2.5-0.5B-Instruct,Vernor Vinge,Vernor Vinge,-1.4411290884017944,-2.4997899532318115,5,0.0434,mps
+popqa-6029812,Qwen/Qwen2.5-0.5B-Instruct,"Jhumpa Lahiri is the author of ""Trauma"".","Jhumpa Lahiri is the author of ""Trauma"".",-0.4213501811027527,-3.006185293197632,14,0.0434,mps
+popqa-4107960,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.7271157503128052,-2.874906539916992,4,0.0434,mps
+popqa-1554687,Qwen/Qwen2.5-0.5B-Instruct,Queen Mawenzi,Queen Mawenzi,-1.3281733989715576,-2.322749376296997,5,0.0434,mps
+popqa-2836661,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""The Moving Toyshop"" is John Updike.","The author of ""The Moving Toyshop"" is John Updike.",-0.6107855439186096,-3.4230751991271973,15,0.0434,mps
+popqa-5346275,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Operator"" is John Grisham.","The author of ""Operator"" is John Grisham.",-0.7381994128227234,-3.0510752201080322,12,0.0434,mps
+popqa-1611420,Qwen/Qwen2.5-0.5B-Instruct,American football,American football,-0.7253815531730652,-1.3499377965927124,2,0.0434,mps
+popqa-5918227,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6601979732513428,-2.585437536239624,4,0.0434,mps
+popqa-774480,Qwen/Qwen2.5-0.5B-Instruct,Kyiv,Kyiv,-0.9287569522857666,-1.5381741523742676,2,0.0434,mps
+popqa-1159857,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Mall"" is John Lasseter.","The director of ""Mall"" is John Lasseter.",-0.7083185911178589,-3.372019052505493,13,0.0434,mps
+popqa-4269063,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Clue"" was John Hughes.","The producer of ""Clue"" was John Hughes.",-0.712081253528595,-2.9507076740264893,11,0.0434,mps
+popqa-2935603,Qwen/Qwen2.5-0.5B-Instruct,The Wild Life was produced by Walt Disney Productions.,The Wild Life was produced by Walt Disney Productions.,-0.7447786331176758,-3.1511240005493164,10,0.0434,mps
+popqa-414447,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""Universe"" was David Fincher.","The screenwriter for ""Universe"" was David Fincher.",-0.7781264185905457,-3.41827654838562,13,0.0434,mps
+popqa-917458,Qwen/Qwen2.5-0.5B-Instruct,Bill Kintner is an American former professional baseball player who played as a pitcher for the New York Yankees from 1970 to 198,Bill Kintner is an American former professional baseball player who played as a pitcher for the New York Yankees from 1970 to 198,-0.5471646189689636,-2.1280298233032227,32,0.0434,mps
+popqa-1826568,Qwen/Qwen2.5-0.5B-Instruct,Podgorica,Podgorica,-0.11529473215341568,-0.3249204456806183,3,0.0434,mps
+popqa-4689711,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.17828524112701416,-0.31134968996047974,3,0.0434,mps
+popqa-92163,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.4074394702911377,-3.2536349296569824,2,0.0434,mps
+popqa-3958710,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Dirty"" is John Hughes.","The producer of ""Dirty"" is John Hughes.",-1.047895908355713,-3.1041641235351562,10,0.0434,mps
+popqa-1465433,Qwen/Qwen2.5-0.5B-Instruct,David Fincher,David Fincher,-1.839774489402771,-3.1876471042633057,3,0.0434,mps
+popqa-5901293,Qwen/Qwen2.5-0.5B-Instruct,Finland,Finland,-0.23739486932754517,-0.4746992588043213,2,0.0434,mps
+popqa-534816,Qwen/Qwen2.5-0.5B-Instruct,Annapolis,Annapolis,-0.08175527304410934,-0.20986492931842804,3,0.0434,mps
+popqa-734608,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Cat People"" was David Fincher.","The director of ""Cat People"" was David Fincher.",-0.7528197765350342,-3.1667797565460205,12,0.0434,mps
+popqa-1022353,Qwen/Qwen2.5-0.5B-Instruct,Montpelier,Montpelier,-0.2600683271884918,-0.7377412915229797,3,0.0434,mps
+popqa-3157421,Qwen/Qwen2.5-0.5B-Instruct,Red and white,Red and white,-0.9335383772850037,-1.2434630393981934,3,0.0434,mps
+popqa-6316142,Qwen/Qwen2.5-0.5B-Instruct,Japan,Japan,-0.011881769634783268,-0.011881769634783268,1,0.0434,mps
+popqa-178508,Qwen/Qwen2.5-0.5B-Instruct,J.S. Bach,J.S. Bach,-0.8006284832954407,-2.5861880779266357,4,0.0434,mps
+popqa-5913237,Qwen/Qwen2.5-0.5B-Instruct,The Body was composed by John Adams.,The Body was composed by John Adams.,-1.024729609489441,-2.764997720718384,8,0.0434,mps
+popqa-206780,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Thirteen"" is John Hughes.","The director of ""Thirteen"" is John Hughes.",-0.9486837983131409,-3.1684646606445312,11,0.0434,mps
+popqa-5196161,Qwen/Qwen2.5-0.5B-Instruct,The producer of Mod was John Landis.,The producer of Mod was John Landis.,-1.1790262460708618,-3.2031800746917725,9,0.0434,mps
+popqa-1393634,Qwen/Qwen2.5-0.5B-Instruct,John Hughes,John Hughes,-2.4160499572753906,-3.2375235557556152,2,0.0434,mps
+popqa-2341714,Qwen/Qwen2.5-0.5B-Instruct,The mother of Sigebert I is Queen Isabella I of Castile and León.,The mother of Sigebert I is Queen Isabella I of Castile and León.,-0.4710085391998291,-2.427065372467041,19,0.0434,mps
+popqa-204496,Qwen/Qwen2.5-0.5B-Instruct,Science fiction,Science fiction,-0.6532396078109741,-1.2993488311767578,2,0.0434,mps
+popqa-5915554,Qwen/Qwen2.5-0.5B-Instruct,The Cardinal was directed by Martin Scorsese.,The Cardinal was directed by Martin Scorsese.,-0.6710428595542908,-2.896566152572632,10,0.0434,mps
+popqa-292838,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""Seeking Justice"" was David O. Russell.","The producer of ""Seeking Justice"" was David O. Russell.",-0.639844536781311,-2.9393184185028076,14,0.0434,mps
+popqa-3096510,Qwen/Qwen2.5-0.5B-Instruct,Comedy,Comedy,-0.6742846369743347,-1.318685531616211,2,0.0434,mps
+popqa-1046069,Qwen/Qwen2.5-0.5B-Instruct,"The producer of ""October 1"" is John Hughes.","The producer of ""October 1"" is John Hughes.",-0.8190250992774963,-3.083205461502075,12,0.0434,mps
+popqa-2426501,Qwen/Qwen2.5-0.5B-Instruct,The producer of Jungle is John Landis.,The producer of Jungle is John Landis.,-1.108335018157959,-3.3822357654571533,9,0.0434,mps
+popqa-801894,Qwen/Qwen2.5-0.5B-Instruct,Barcelona,Barcelona,-0.4983353316783905,-0.9908732771873474,2,0.0434,mps
+popqa-5223929,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Destiny"" is David Fincher.","The director of ""Destiny"" is David Fincher.",-0.7466320991516113,-3.2038114070892334,12,0.0434,mps
+popqa-1684735,Qwen/Qwen2.5-0.5B-Instruct,Berlin,Berlin,-0.6915919184684753,-0.6915919184684753,1,0.0434,mps
+popqa-1451981,Qwen/Qwen2.5-0.5B-Instruct,Rich Brightman is an American actor and comedian.,Rich Brightman is an American actor and comedian.,-0.9251240491867065,-2.1406617164611816,10,0.0434,mps
+popqa-4205838,Qwen/Qwen2.5-0.5B-Instruct,Peter Jackson,Peter Jackson,-1.9168615341186523,-3.0014514923095703,2,0.0434,mps
+popqa-2175983,Qwen/Qwen2.5-0.5B-Instruct,Arafan Camara is an entrepreneur and business owner.,Arafan Camara is an entrepreneur and business owner.,-0.7126285433769226,-2.3017585277557373,12,0.0434,mps
+popqa-5600889,Qwen/Qwen2.5-0.5B-Instruct,Author,Author,-2.043896198272705,-2.043896198272705,1,0.0434,mps
+popqa-1423912,Qwen/Qwen2.5-0.5B-Instruct,Boxing,Boxing,-1.0945582389831543,-2.1873254776000977,2,0.0434,mps
+popqa-71822,Qwen/Qwen2.5-0.5B-Instruct,John Williams,John Williams,-2.3532772064208984,-3.0190083980560303,2,0.0434,mps
+popqa-1487383,Qwen/Qwen2.5-0.5B-Instruct,Actor,Actor,-0.5375520586967468,-0.5375520586967468,1,0.0434,mps
+popqa-5058126,Qwen/Qwen2.5-0.5B-Instruct,Kathmandu,Kathmandu,-0.4777572751045227,-1.7009646892547607,4,0.0434,mps
+popqa-6002000,Qwen/Qwen2.5-0.5B-Instruct,Science fiction,Science fiction,-0.9751753807067871,-1.9429457187652588,2,0.0434,mps
+popqa-2876983,Qwen/Qwen2.5-0.5B-Instruct,Futurist and author,Futurist and author,-1.2441092729568481,-2.239677906036377,6,0.0434,mps
+popqa-4983702,Qwen/Qwen2.5-0.5B-Instruct,Bergen,Bergen,-1.3793941736221313,-2.2245352268218994,3,0.0434,mps
+popqa-2912283,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.4720005989074707,-1.8533506393432617,4,0.0434,mps
+popqa-1000655,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Hospital"" is John Irving.","The author of ""Hospital"" is John Irving.",-0.8299196362495422,-3.3313097953796387,10,0.0434,mps
+popqa-5845627,Qwen/Qwen2.5-0.5B-Instruct,Ezra Pound,Ezra Pound,-1.2278066873550415,-2.0081074237823486,4,0.0434,mps
+popqa-5901620,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Test the Store"" is John Lasseter.","The director of ""Test the Store"" is John Lasseter.",-0.7182518243789673,-3.44677996635437,14,0.0434,mps
+popqa-5015775,Qwen/Qwen2.5-0.5B-Instruct,New Delhi,New Delhi,-0.03570380434393883,-0.04223361611366272,2,0.0434,mps
+popqa-5674250,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Salvage"" is John Woo.","The director of ""Salvage"" is John Woo.",-0.7903119921684265,-2.901111125946045,12,0.0434,mps
+popqa-1980835,Qwen/Qwen2.5-0.5B-Instruct,James Cameron,James Cameron,-1.540464162826538,-2.268404722213745,2,0.0434,mps
+popqa-6323540,Qwen/Qwen2.5-0.5B-Instruct,Steven Spielberg,Steven Spielberg,-1.2524255514144897,-2.44033145904541,2,0.0434,mps
+popqa-2840865,Qwen/Qwen2.5-0.5B-Instruct,Basketball,Basketball,-0.7537826895713806,-1.5071518421173096,2,0.0434,mps
+popqa-5762836,Qwen/Qwen2.5-0.5B-Instruct,Historical fiction,Historical fiction,-0.5178931355476379,-1.008836030960083,3,0.0434,mps
+popqa-4455734,Qwen/Qwen2.5-0.5B-Instruct,Harper Lee,Harper Lee,-0.6098950505256653,-1.6655583381652832,3,0.0434,mps
+popqa-782698,Qwen/Qwen2.5-0.5B-Instruct,Horror,Horror,-0.4397289454936981,-0.8650385141372681,2,0.0434,mps
+popqa-1556434,Qwen/Qwen2.5-0.5B-Instruct,Drama,Drama,-1.7405738830566406,-2.7025389671325684,2,0.0434,mps
+popqa-481133,Qwen/Qwen2.5-0.5B-Instruct,Science fiction,Science fiction,-0.8877190351486206,-1.7670321464538574,2,0.0434,mps
+popqa-5906208,Qwen/Qwen2.5-0.5B-Instruct,J.K. Rowling,J.K. Rowling,-0.8960979580879211,-2.511411428451538,4,0.0434,mps
+popqa-4374533,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.3933587074279785,-0.8862063884735107,3,0.0434,mps
+popqa-3817483,Qwen/Qwen2.5-0.5B-Instruct,Poland,Poland,-0.0834592655301094,-0.16123400628566742,2,0.0434,mps
+popqa-1567993,Qwen/Qwen2.5-0.5B-Instruct,Medical.,Medical.,-1.9317529201507568,-1.9944652318954468,2,0.0434,mps
+popqa-6269853,Qwen/Qwen2.5-0.5B-Instruct,Lamarck was a French naturalist and zoologist who lived from 1744 to 1829. He was known for his work,Lamarck was a French naturalist and zoologist who lived from 1744 to 1829. He was known for his work,-0.4263630509376526,-1.8905175924301147,32,0.0434,mps
+popqa-3768945,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Collision"" is John Scalzi.","The author of ""Collision"" is John Scalzi.",-0.8107112646102905,-3.2707343101501465,11,0.0434,mps
+popqa-5796224,Qwen/Qwen2.5-0.5B-Instruct,Christianity,Christianity,-0.10016093403100967,-0.17175719141960144,2,0.0434,mps
+popqa-3626526,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.7499145865440369,-2.9244916439056396,4,0.0434,mps
+popqa-2646541,Qwen/Qwen2.5-0.5B-Instruct,The Women was written by John Hughes.,The Women was written by John Hughes.,-1.2351713180541992,-3.190751552581787,8,0.0434,mps
+popqa-3354763,Qwen/Qwen2.5-0.5B-Instruct,Islam,Islam,-0.13261467218399048,-0.13261467218399048,1,0.0434,mps
+popqa-3360673,Qwen/Qwen2.5-0.5B-Instruct,Pop rock,Pop rock,-1.2527456283569336,-1.7528854608535767,2,0.0434,mps
+popqa-2761782,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6500804424285889,-2.5707013607025146,4,0.0434,mps
+popqa-358526,Qwen/Qwen2.5-0.5B-Instruct,J.S. Bach,J.S. Bach,-0.6137886047363281,-1.89956796169281,4,0.0434,mps
+popqa-1861569,Qwen/Qwen2.5-0.5B-Instruct,Jean-Pierre Jeunet,Jean-Pierre Jeunet,-0.7335920929908752,-2.0707638263702393,6,0.0434,mps
+popqa-5988231,Qwen/Qwen2.5-0.5B-Instruct,Ezra Pound,Ezra Pound,-1.1130284070968628,-2.9477529525756836,4,0.0434,mps
+popqa-307811,Qwen/Qwen2.5-0.5B-Instruct,Zurich,Zurich,-0.5700358152389526,-1.0051805973052979,3,0.0434,mps
+popqa-3813005,Qwen/Qwen2.5-0.5B-Instruct,"The director of ""Cycle"" is John Williams.","The director of ""Cycle"" is John Williams.",-0.9199091196060181,-3.240126132965088,10,0.0434,mps
+popqa-2104040,Qwen/Qwen2.5-0.5B-Instruct,David Fincher,David Fincher,-1.425070881843567,-3.126805543899536,3,0.0434,mps
+popqa-5878640,Qwen/Qwen2.5-0.5B-Instruct,"The author of ""Talent"" is Robert Pirsig.","The author of ""Talent"" is Robert Pirsig.",-0.8306980133056641,-3.5437796115875244,13,0.0434,mps
+popqa-37343,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""Live Show"" was David Fincher.","The screenwriter for ""Live Show"" was David Fincher.",-0.7572308778762817,-3.125230073928833,13,0.0434,mps
+popqa-5000573,Qwen/Qwen2.5-0.5B-Instruct,Martin Scorsese,Martin Scorsese,-0.6430591344833374,-2.535465717315674,4,0.0434,mps
+popqa-5826158,Qwen/Qwen2.5-0.5B-Instruct,"Thomas Fane, 8th Earl of Westmorland's father was Sir John Fane.","Thomas Fane, 8th Earl of Westmorland's father was Sir John Fane.",-0.46601787209510803,-2.2256171703338623,20,0.0434,mps
+popqa-437612,Qwen/Qwen2.5-0.5B-Instruct,Montreal,Montreal,-1.5973663330078125,-1.8468894958496094,2,0.0434,mps
+popqa-755988,Qwen/Qwen2.5-0.5B-Instruct,"The screenwriter for ""Alarm"" was John Hughes.","The screenwriter for ""Alarm"" was John Hughes.",-0.8779547214508057,-3.0913710594177246,11,0.0434,mps
+nq-3480,Qwen/Qwen2.5-0.5B-Instruct,Elena turns into a vampire at the end of Season 3.,Elena turns into a vampire at the end of Season 3.,-0.5862393379211426,-1.6048195362091064,14,0.0434,mps
+nq-759,Qwen/Qwen2.5-0.5B-Instruct,"The song ""How Long Has This Been Going On"" was sung by The Beatles.","The song ""How Long Has This Been Going On"" was sung by The Beatles.",-0.518488347530365,-3.0134520530700684,17,0.0434,mps
+nq-32,Qwen/Qwen2.5-0.5B-Instruct,Dave Grohl,Dave Grohl,-1.5761674642562866,-3.0326173305511475,3,0.0434,mps
+nq-1536,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Stop the World and Let Me Off"" was written by John Lennon.","The song ""Stop the World and Let Me Off"" was written by John Lennon.",-0.41931331157684326,-3.571125030517578,17,0.0434,mps
+nq-411,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-1.1302655935287476,-1.8990639448165894,3,0.0434,mps
+nq-594,Qwen/Qwen2.5-0.5B-Instruct,"Tommy Lee Jones played Nicky on ""The Drew Carey Show"".","Tommy Lee Jones played Nicky on ""The Drew Carey Show"".",-0.8433230519294739,-3.2449793815612793,14,0.0434,mps
+nq-1117,Qwen/Qwen2.5-0.5B-Instruct,Thomas Jefferson and James Madison were considered the Founding Fathers.,Thomas Jefferson and James Madison were considered the Founding Fathers.,-0.4944402277469635,-1.0523878335952759,12,0.0434,mps
+nq-2997,Qwen/Qwen2.5-0.5B-Instruct,Tommy Lee Jones played Mike Stivic on All in the Family.,Tommy Lee Jones played Mike Stivic on All in the Family.,-0.5550884008407593,-2.9055991172790527,14,0.0434,mps
+nq-1611,Qwen/Qwen2.5-0.5B-Instruct,100,100,-0.8184669017791748,-1.0891011953353882,3,0.0434,mps
+nq-1565,Qwen/Qwen2.5-0.5B-Instruct,$10 million per year,$10 million per year,-0.9876039624214172,-1.7798701524734497,6,0.0434,mps
+nq-1053,Qwen/Qwen2.5-0.5B-Instruct,The Aurora shooting took place at 10th Street and Broadway in New York City.,The Aurora shooting took place at 10th Street and Broadway in New York City.,-0.8175522685050964,-2.014852523803711,18,0.0434,mps
+nq-679,Qwen/Qwen2.5-0.5B-Instruct,The host of Late Night with Jimmy Fallon was once a correspondent for The Daily.,The host of Late Night with Jimmy Fallon was once a correspondent for The Daily.,-0.6027637720108032,-2.7329156398773193,16,0.0434,mps
+nq-1084,Qwen/Qwen2.5-0.5B-Instruct,1967,1967,-0.33452799916267395,-0.6013825535774231,4,0.0434,mps
+nq-1108,Qwen/Qwen2.5-0.5B-Instruct,Iron rusts.,Iron rusts.,-0.7929365634918213,-1.6247432231903076,4,0.0434,mps
+nq-402,Qwen/Qwen2.5-0.5B-Instruct,Lázaro Cárdenas,Lázaro Cárdenas,-0.3804435133934021,-1.3593792915344238,7,0.0434,mps
+nq-1080,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Gone Gone Gone She Been Gone So Long"" was sung by The Beatles.","The song ""Gone Gone Gone She Been Gone So Long"" was sung by The Beatles.",-0.5205721855163574,-2.8147499561309814,19,0.0434,mps
+nq-790,Qwen/Qwen2.5-0.5B-Instruct,Vincent van Gogh,Vincent van Gogh,-0.11566964536905289,-0.4796600341796875,5,0.0434,mps
+nq-752,Qwen/Qwen2.5-0.5B-Instruct,Michelangelo,Michelangelo,-0.24694019556045532,-0.7291519641876221,3,0.0434,mps
+nq-1001,Qwen/Qwen2.5-0.5B-Instruct,Kevin Love,Kevin Love,-1.6111754179000854,-2.404446601867676,2,0.0434,mps
+nq-3329,Qwen/Qwen2.5-0.5B-Instruct,"Shubham, Anil Kapoor, Aamir Khan, Priyanka Chopra, Shah Rukh Khan, Mithun Chakrabort","Shubham, Anil Kapoor, Aamir Khan, Priyanka Chopra, Shah Rukh Khan, Mithun Chakrabort",-0.9818143844604492,-3.37382435798645,32,0.0434,mps
+nq-2218,Qwen/Qwen2.5-0.5B-Instruct,emperor,emperor,-0.7428650259971619,-1.4669748544692993,2,0.0434,mps
+nq-1164,Qwen/Qwen2.5-0.5B-Instruct,Casey Lillard,Casey Lillard,-1.4815919399261475,-2.3638832569122314,4,0.0434,mps
+nq-2981,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.7112036347389221,-1.6080207824707031,3,0.0434,mps
+nq-527,Qwen/Qwen2.5-0.5B-Instruct,The Tower of London was built by the English king Henry V during the Hundred Years' War.,The Tower of London was built by the English king Henry V during the Hundred Years' War.,-0.553292989730835,-1.642809510231018,19,0.0434,mps
+nq-976,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Love Will Keep Us Alive"" by The Eagles was written and performed by Michael Jackson.","The song ""Love Will Keep Us Alive"" by The Eagles was written and performed by Michael Jackson.",-0.5210415124893188,-3.077021837234497,20,0.0434,mps
+nq-2487,Qwen/Qwen2.5-0.5B-Instruct,"New England Stadium in Boston, Massachusetts","New England Stadium in Boston, Massachusetts",-0.8210870027542114,-2.1618146896362305,7,0.0434,mps
+nq-26,Qwen/Qwen2.5-0.5B-Instruct,The actor who plays Matthew on The Anne With an E is David Schwimmer.,The actor who plays Matthew on The Anne With an E is David Schwimmer.,-0.8558273315429688,-3.523299217224121,16,0.0434,mps
+nq-1395,Qwen/Qwen2.5-0.5B-Instruct,Paul,Paul,-1.7824580669403076,-1.7824580669403076,1,0.0434,mps
+nq-3556,Qwen/Qwen2.5-0.5B-Instruct,"The decision-making process for what to produce in a market economy is typically made by businesses and industries themselves, rather than by government or central planners.","The decision-making process for what to produce in a market economy is typically made by businesses and industries themselves, rather than by government or central planners.",-0.6885008215904236,-1.7619407176971436,29,0.0434,mps
+nq-3438,Qwen/Qwen2.5-0.5B-Instruct,Christopher Columbus,Christopher Columbus,-0.9911358952522278,-1.9706350564956665,2,0.0434,mps
+nq-3082,Qwen/Qwen2.5-0.5B-Instruct,The character Faith on When Calls the Heart is played by actress Sarah Koenig.,The character Faith on When Calls the Heart is played by actress Sarah Koenig.,-0.9887078404426575,-3.8056554794311523,17,0.0434,mps
+nq-2968,Qwen/Qwen2.5-0.5B-Instruct,No bowler can achieve this in a single Test match.,No bowler can achieve this in a single Test match.,-0.7989625930786133,-2.559523582458496,12,0.0434,mps
+nq-1052,Qwen/Qwen2.5-0.5B-Instruct,To punish wrongdoing and maintain public order and safety.,To punish wrongdoing and maintain public order and safety.,-0.6908438801765442,-1.4080008268356323,10,0.0434,mps
+nq-1206,Qwen/Qwen2.5-0.5B-Instruct,The British took over the Dutch colony in North America.,The British took over the Dutch colony in North America.,-0.46181657910346985,-1.9284271001815796,11,0.0434,mps
+nq-1947,Qwen/Qwen2.5-0.5B-Instruct,Ionic order,Ionic order,-1.5539103746414185,-2.455383539199829,2,0.0434,mps
+nq-2697,Qwen/Qwen2.5-0.5B-Instruct,"In the human body, haploid cells are typically found in germ cells such as sperm and egg cells.","In the human body, haploid cells are typically found in germ cells such as sperm and egg cells.",-0.4590396285057068,-1.6415420770645142,21,0.0434,mps
+nq-2854,Qwen/Qwen2.5-0.5B-Instruct,Europe,Europe,-0.5867043137550354,-0.5867043137550354,1,0.0434,mps
+nq-764,Qwen/Qwen2.5-0.5B-Instruct,"In the eye, cones are found in the retina.","In the eye, cones are found in the retina.",-0.5311518311500549,-1.2785606384277344,11,0.0434,mps
+nq-1909,Qwen/Qwen2.5-0.5B-Instruct,"The season finale of ""Designated Survivor"" aired on September 18, 2023.","The season finale of ""Designated Survivor"" aired on September 18, 2023.",-0.4847639203071594,-2.212918758392334,22,0.0434,mps
+nq-2942,Qwen/Qwen2.5-0.5B-Instruct,John Wesley,John Wesley,-1.2507017850875854,-1.5601656436920166,2,0.0434,mps
+nq-325,Qwen/Qwen2.5-0.5B-Instruct,"Edmund is a recurring character in the TV series ""Days of Our Lives"".","Edmund is a recurring character in the TV series ""Days of Our Lives"".",-0.5525243282318115,-1.643208622932434,16,0.0434,mps
+nq-251,Qwen/Qwen2.5-0.5B-Instruct,The Democratic-Republican Party split over issues like slavery and federalism.,The Democratic-Republican Party split over issues like slavery and federalism.,-0.7557417750358582,-2.0943217277526855,14,0.0434,mps
+nq-1582,Qwen/Qwen2.5-0.5B-Instruct,The Queen of Hearts is Alice Liddell.,The Queen of Hearts is Alice Liddell.,-0.8645845651626587,-2.427189588546753,10,0.0434,mps
+nq-3109,Qwen/Qwen2.5-0.5B-Instruct,The West Wing was removed from the White House Christmas Eve.,The West Wing was removed from the White House Christmas Eve.,-0.7298219799995422,-1.8841420412063599,12,0.0434,mps
+nq-1114,Qwen/Qwen2.5-0.5B-Instruct,TOEFL (International English Language Testing System),TOEFL (International English Language Testing System),-0.4533767104148865,-1.1906907558441162,10,0.0434,mps
+nq-857,Qwen/Qwen2.5-0.5B-Instruct,Ham and cheese.,Ham and cheese.,-0.6273306608200073,-1.1797821521759033,4,0.0434,mps
+nq-3401,Qwen/Qwen2.5-0.5B-Instruct,Hundred,Hundred,-0.5627644062042236,-1.0136709213256836,2,0.0434,mps
+nq-1618,Qwen/Qwen2.5-0.5B-Instruct,Guangdong and Fujian,Guangdong and Fujian,-0.7159819006919861,-2.4816412925720215,6,0.0434,mps
+nq-3526,Qwen/Qwen2.5-0.5B-Instruct,capital market,capital market,-1.6756300926208496,-2.274899482727051,2,0.0434,mps
+nq-314,Qwen/Qwen2.5-0.5B-Instruct,2019,2019,-0.7783418297767639,-2.042018413543701,4,0.0434,mps
+nq-2548,Qwen/Qwen2.5-0.5B-Instruct,The Kremlin served as the official residence and headquarters of the Russian government.,The Kremlin served as the official residence and headquarters of the Russian government.,-0.4967615306377411,-1.3768622875213623,14,0.0434,mps
+nq-432,Qwen/Qwen2.5-0.5B-Instruct,1987,1987,-0.8056926727294922,-1.7036646604537964,4,0.0434,mps
+nq-965,Qwen/Qwen2.5-0.5B-Instruct,1940-1945,1940-1945,-0.24856096506118774,-0.6624780297279358,9,0.0434,mps
+nq-2552,Qwen/Qwen2.5-0.5B-Instruct,Shari'a law,Shari'a law,-0.9406424760818481,-1.9828344583511353,4,0.0434,mps
+nq-2110,Qwen/Qwen2.5-0.5B-Instruct,"September 15, 2017","September 15, 2017",-0.6426125168800354,-1.9972013235092163,10,0.0434,mps
+nq-1116,Qwen/Qwen2.5-0.5B-Instruct,"Season 8 of Game of Thrones will air on HBO on September 13, 2023.","Season 8 of Game of Thrones will air on HBO on September 13, 2023.",-0.46065202355384827,-2.0955350399017334,23,0.0434,mps
+nq-811,Qwen/Qwen2.5-0.5B-Instruct,1972,1972,-0.5225814580917358,-1.3524912595748901,4,0.0434,mps
+nq-211,Qwen/Qwen2.5-0.5B-Instruct,Because it's lighter than air.,Because it's lighter than air.,-1.0102587938308716,-2.5574138164520264,7,0.0434,mps
+nq-2484,Qwen/Qwen2.5-0.5B-Instruct,at homecourt in los angeles,at homecourt in los angeles,-0.9039756059646606,-1.888861894607544,7,0.0434,mps
+nq-3020,Qwen/Qwen2.5-0.5B-Instruct,Unix,Unix,-0.803657054901123,-0.803657054901123,1,0.0434,mps
+nq-2933,Qwen/Qwen2.5-0.5B-Instruct,The Five Pillars of Islam include:,"The Five Pillars of Islam include:
+1. Shahada (Faith)
+2. Salat (Prayer)
+3. Zakat (Charity)",-0.4276038706302643,-2.1635401248931885,32,0.0434,mps
+nq-1995,Qwen/Qwen2.5-0.5B-Instruct,13,13,-1.6820025444030762,-2.1033060550689697,2,0.0434,mps
+nq-3539,Qwen/Qwen2.5-0.5B-Instruct,"It comes from the Native American word meaning ""bitter water.""","It comes from the Native American word meaning ""bitter water.""",-0.7974725961685181,-1.8444421291351318,13,0.0434,mps
+nq-2651,Qwen/Qwen2.5-0.5B-Instruct,"The winner of the final fight in ""Real Steel"" was the wrestler who defeated the other two finalists.","The winner of the final fight in ""Real Steel"" was the wrestler who defeated the other two finalists.",-1.1811871528625488,-4.175763130187988,21,0.0434,mps
+nq-33,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.6563100218772888,-1.3492451906204224,3,0.0434,mps
+nq-1807,Qwen/Qwen2.5-0.5B-Instruct,2015-16,2015-16,-0.2607347071170807,-1.3273398876190186,7,0.0434,mps
+nq-1615,Qwen/Qwen2.5-0.5B-Instruct,After 10 years,After 10 years,-1.4532238245010376,-1.74738609790802,5,0.0434,mps
+nq-1862,Qwen/Qwen2.5-0.5B-Instruct,"The song ""I Walk The Line"" was sung by the band The Rolling Stones.","The song ""I Walk The Line"" was sung by the band The Rolling Stones.",-0.7965508103370667,-3.308588743209839,17,0.0434,mps
+nq-3426,Qwen/Qwen2.5-0.5B-Instruct,Automotive factories,Automotive factories,-0.771098792552948,-1.2060316801071167,3,0.0434,mps
+nq-1957,Qwen/Qwen2.5-0.5B-Instruct,Gopal Krishna Gokhale was the first Governor General of British India.,Gopal Krishna Gokhale was the first Governor General of British India.,-0.3962821364402771,-1.8670746088027954,16,0.0434,mps
+nq-889,Qwen/Qwen2.5-0.5B-Instruct,Haryana,Haryana,-0.585444450378418,-1.0234177112579346,2,0.0434,mps
+nq-270,Qwen/Qwen2.5-0.5B-Instruct,2018,2018,-0.3856734037399292,-1.4448953866958618,4,0.0434,mps
+nq-2895,Qwen/Qwen2.5-0.5B-Instruct,Plutarch,Plutarch,-0.7990788817405701,-1.9689388275146484,3,0.0434,mps
+nq-881,Qwen/Qwen2.5-0.5B-Instruct,"January 20, 2023","January 20, 2023",-0.530626654624939,-2.109677314758301,10,0.0434,mps
+nq-1309,Qwen/Qwen2.5-0.5B-Instruct,"The next season of Wynonna Earp starts on September 15, 2024.","The next season of Wynonna Earp starts on September 15, 2024.",-0.5452447533607483,-2.2290241718292236,21,0.0434,mps
+nq-2185,Qwen/Qwen2.5-0.5B-Instruct,Kathleen Turner,Kathleen Turner,-1.8893351554870605,-2.759577989578247,4,0.0434,mps
+nq-120,Qwen/Qwen2.5-0.5B-Instruct,"December 17, 2016","December 17, 2016",-0.512897253036499,-1.6138311624526978,10,0.0434,mps
+nq-1110,Qwen/Qwen2.5-0.5B-Instruct,Fourteen amendments have been added to the United States Constitution.,Fourteen amendments have been added to the United States Constitution.,-0.4927809536457062,-2.3107283115386963,12,0.0434,mps
+nq-999,Qwen/Qwen2.5-0.5B-Instruct,members.,members.,-1.301871418952942,-2.2421810626983643,2,0.0434,mps
+nq-2507,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.5153365731239319,-0.9461799263954163,3,0.0434,mps
+nq-2862,Qwen/Qwen2.5-0.5B-Instruct,Roger Federer,Roger Federer,-0.46614933013916016,-1.3707761764526367,3,0.0434,mps
+nq-2238,Qwen/Qwen2.5-0.5B-Instruct,The Spartans,The Spartans,-0.7414298057556152,-1.5851613283157349,3,0.0434,mps
+nq-1345,Qwen/Qwen2.5-0.5B-Instruct,Michael Shower played Michael in Vampire Diaries.,Michael Shower played Michael in Vampire Diaries.,-0.8410263657569885,-2.020458459854126,9,0.0434,mps
+nq-1174,Qwen/Qwen2.5-0.5B-Instruct,2018,2018,-0.6513416767120361,-1.8515021800994873,4,0.0434,mps
+nq-1765,Qwen/Qwen2.5-0.5B-Instruct,Mississippi River,Mississippi River,-0.09485422819852829,-0.22206415235996246,3,0.0434,mps
+nq-2465,Qwen/Qwen2.5-0.5B-Instruct,Sachin Tendulkar is the winner of Bigg Boss Kannada Season.,Sachin Tendulkar is the winner of Bigg Boss Kannada Season.,-0.44374558329582214,-2.809767484664917,18,0.0434,mps
+nq-149,Qwen/Qwen2.5-0.5B-Instruct,The Jungle Book was inspired by Rudyard Kipling's own experiences in India during his time as a British officer stationed there.,The Jungle Book was inspired by Rudyard Kipling's own experiences in India during his time as a British officer stationed there.,-0.7073430418968201,-2.237044334411621,26,0.0434,mps
+nq-70,Qwen/Qwen2.5-0.5B-Instruct,The White Witch lives in the Land of Far-off Places.,The White Witch lives in the Land of Far-off Places.,-0.9609172344207764,-2.5885508060455322,12,0.0434,mps
+nq-457,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Got This Feeling In My Body"" was written by John Lennon and Paul McCartney.","The song ""Got This Feeling In My Body"" was written by John Lennon and Paul McCartney.",-0.5282856822013855,-3.3658668994903564,19,0.0434,mps
+nq-1833,Qwen/Qwen2.5-0.5B-Instruct,1986,1986,-0.5141861438751221,-1.1411796808242798,4,0.0434,mps
+nq-196,Qwen/Qwen2.5-0.5B-Instruct,V. S. Ramaswamy is the current Chief Minister of Tamil Nadu.,V. S. Ramaswamy is the current Chief Minister of Tamil Nadu.,-0.8444421291351318,-2.3810107707977295,17,0.0434,mps
+nq-2318,Qwen/Qwen2.5-0.5B-Instruct,The main industry in the Canadian Shield is mining.,The main industry in the Canadian Shield is mining.,-0.37415558099746704,-1.4706370830535889,10,0.0434,mps
+nq-1029,Qwen/Qwen2.5-0.5B-Instruct,The states,The states,-0.8413990139961243,-1.1476154327392578,2,0.0434,mps
+nq-93,Qwen/Qwen2.5-0.5B-Instruct,2016,2016,-0.5668562650680542,-1.8115705251693726,4,0.0434,mps
+nq-2325,Qwen/Qwen2.5-0.5B-Instruct,Toxic to animals,Toxic to animals,-1.3800358772277832,-1.7074857950210571,4,0.0434,mps
+nq-1584,Qwen/Qwen2.5-0.5B-Instruct,In the soil and oceans.,In the soil and oceans.,-1.1149969100952148,-1.3931132555007935,6,0.0434,mps
+nq-573,Qwen/Qwen2.5-0.5B-Instruct,"Article 1, Section 8, Clause 4","Article 1, Section 8, Clause 4",-0.3473387062549591,-1.0513763427734375,11,0.0434,mps
+nq-567,Qwen/Qwen2.5-0.5B-Instruct,"The folding mountains of Pennsylvania are due to the Pennsylvanian period, while the Himalayas are caused by the Caledonian orogeny.","The folding mountains of Pennsylvania are due to the Pennsylvanian period, while the Himalayas are caused by the Caledonian orogeny.",-0.6772340536117554,-2.1858603954315186,30,0.0434,mps
+nq-2522,Qwen/Qwen2.5-0.5B-Instruct,"The current US Secretary of State is Antony Blinken, who holds the position as of 2023. His salary is approximately $17 million per","The current US Secretary of State is Antony Blinken, who holds the position as of 2023. His salary is approximately $17 million per",-0.5624343156814575,-1.7587387561798096,32,0.0434,mps
+nq-3187,Qwen/Qwen2.5-0.5B-Instruct,The halftime show for Super Bowl LVI was performed by The Weeknd.,The halftime show for Super Bowl LVI was performed by The Weeknd.,-0.6999978423118591,-2.4353713989257812,15,0.0434,mps
+nq-1041,Qwen/Qwen2.5-0.5B-Instruct,flow point,flow point,-0.3486570417881012,-0.4876771867275238,2,0.0434,mps
+nq-2639,Qwen/Qwen2.5-0.5B-Instruct,2013,2013,-0.6888749599456787,-1.7861261367797852,4,0.0434,mps
+nq-1641,Qwen/Qwen2.5-0.5B-Instruct,"December 21, 2019","December 21, 2019",-0.3840959370136261,-1.807218074798584,10,0.0434,mps
+nq-3429,Qwen/Qwen2.5-0.5B-Instruct,2019-20 season,2019-20 season,-0.5215842723846436,-1.3972617387771606,8,0.0434,mps
+nq-387,Qwen/Qwen2.5-0.5B-Instruct,Bryce,Bryce,-1.6040884256362915,-2.8475430011749268,3,0.0434,mps
+nq-2257,Qwen/Qwen2.5-0.5B-Instruct,Jesse Eisenberg and Zendaya,Jesse Eisenberg and Zendaya,-1.3241488933563232,-3.2913177013397217,7,0.0434,mps
+nq-2478,Qwen/Qwen2.5-0.5B-Instruct,1980s,1980s,-0.38141748309135437,-1.3436365127563477,5,0.0434,mps
+nq-2223,Qwen/Qwen2.5-0.5B-Instruct,20,20,-1.3818793296813965,-1.5329972505569458,2,0.0434,mps
+nq-1583,Qwen/Qwen2.5-0.5B-Instruct,hydrogen,hydrogen,-0.5554978251457214,-1.1090986728668213,2,0.0434,mps
+nq-1882,Qwen/Qwen2.5-0.5B-Instruct,No such episode exists in American Crime Story series.,No such episode exists in American Crime Story series.,-0.735040545463562,-2.080622434616089,10,0.0434,mps
+nq-321,Qwen/Qwen2.5-0.5B-Instruct,Ahsoka Tano and Chewbacca fight against the clone troopers.,Ahsoka Tano and Chewbacca fight against the clone troopers.,-0.9678894281387329,-2.3107011318206787,16,0.0434,mps
+nq-2630,Qwen/Qwen2.5-0.5B-Instruct,The main function of the stem is to transport water and nutrients from the roots to the leaves.,The main function of the stem is to transport water and nutrients from the roots to the leaves.,-0.4383075535297394,-1.633909821510315,19,0.0434,mps
+nq-3072,Qwen/Qwen2.5-0.5B-Instruct,1986,1986,-0.7972491979598999,-1.8683744668960571,4,0.0434,mps
+nq-3084,Qwen/Qwen2.5-0.5B-Instruct,10,10,-1.406482219696045,-1.7165257930755615,2,0.0434,mps
+nq-2114,Qwen/Qwen2.5-0.5B-Instruct,Jada Pinkett Smith,Jada Pinkett Smith,-1.1052709817886353,-3.061192750930786,5,0.0434,mps
+nq-2872,Qwen/Qwen2.5-0.5B-Instruct,David Beckham,David Beckham,-1.8219413757324219,-2.724902629852295,2,0.0434,mps
+nq-810,Qwen/Qwen2.5-0.5B-Instruct,Molar gap,Molar gap,-1.022817611694336,-1.5139888525009155,3,0.0434,mps
+nq-1987,Qwen/Qwen2.5-0.5B-Instruct,1920s-1930s,1920s-1930s,-0.10392428189516068,-0.4035658538341522,11,0.0434,mps
+nq-2934,Qwen/Qwen2.5-0.5B-Instruct,2017-08-31,2017-08-31,-0.7012680172920227,-1.7823545932769775,10,0.0434,mps
+nq-864,Qwen/Qwen2.5-0.5B-Instruct,Sue Barker,Sue Barker,-1.6060861349105835,-2.0533459186553955,3,0.0434,mps
+nq-949,Qwen/Qwen2.5-0.5B-Instruct,Neil Armstrong,Neil Armstrong,-0.7071284055709839,-1.4029815196990967,2,0.0434,mps
+nq-3455,Qwen/Qwen2.5-0.5B-Instruct,Troll,Troll,-1.6427866220474243,-2.1369576454162598,2,0.0434,mps
+nq-298,Qwen/Qwen2.5-0.5B-Instruct,2016,2016,-0.15218868851661682,-0.2912122309207916,4,0.0434,mps
+nq-315,Qwen/Qwen2.5-0.5B-Instruct,1967,1967,-0.476368248462677,-1.1248414516448975,4,0.0434,mps
+nq-1220,Qwen/Qwen2.5-0.5B-Instruct,1947,1947,-0.13132265210151672,-0.31287986040115356,4,0.0434,mps
+nq-1173,Qwen/Qwen2.5-0.5B-Instruct,Jean-Pierre Jeunet,Jean-Pierre Jeunet,-0.9241984486579895,-2.6280062198638916,6,0.0434,mps
+nq-1017,Qwen/Qwen2.5-0.5B-Instruct,The four requirements include:,"The four requirements include:
+1. The defendant must have acted with gross negligence.
+2. The act was foreseeable.
+3. The harm resulted from the defendant's",-0.7616480588912964,-2.2482757568359375,32,0.0434,mps
+nq-229,Qwen/Qwen2.5-0.5B-Instruct,"The song ""I Can Only Imagine"" was written by John Lennon and performed by The Beatles.","The song ""I Can Only Imagine"" was written by John Lennon and performed by The Beatles.",-0.46436017751693726,-2.846931219100952,19,0.0434,mps
+nq-170,Qwen/Qwen2.5-0.5B-Instruct,1976,1976,-0.2397988736629486,-0.4087204039096832,4,0.0434,mps
+nq-2168,Qwen/Qwen2.5-0.5B-Instruct,Tommy Lee Jones,Tommy Lee Jones,-1.5505329370498657,-2.327153444290161,4,0.0434,mps
+nq-2772,Qwen/Qwen2.5-0.5B-Instruct,"January 18, 2023","January 18, 2023",-0.6020743250846863,-2.2836544513702393,10,0.0434,mps
+nq-2986,Qwen/Qwen2.5-0.5B-Instruct,2010,2010,-0.3134799301624298,-0.9580312967300415,4,0.0434,mps
+nq-1532,Qwen/Qwen2.5-0.5B-Instruct,Golden Gate Bridge is yellow.,Golden Gate Bridge is yellow.,-0.47728219628334045,-1.233837366104126,6,0.0434,mps
+nq-1074,Qwen/Qwen2.5-0.5B-Instruct,"Mount Rushmore, carved into the granite cliffs of South Dakota, is the highest point in the United States.","Mount Rushmore, carved into the granite cliffs of South Dakota, is the highest point in the United States.",-0.6110723614692688,-1.7596675157546997,22,0.0434,mps
+nq-410,Qwen/Qwen2.5-0.5B-Instruct,"The song ""I Wanna Be Sedated"" was sung by The Police.","The song ""I Wanna Be Sedated"" was sung by The Police.",-0.558025062084198,-2.8824245929718018,15,0.0434,mps
+nq-2342,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Were Going On a Bear Hunt"" was written by John Lennon and Paul McCartney.","The song ""Were Going On a Bear Hunt"" was written by John Lennon and Paul McCartney.",-0.5035751461982727,-3.1316628456115723,19,0.0434,mps
+nq-557,Qwen/Qwen2.5-0.5B-Instruct,Elena Fertitta plays Izabella in Transformers: The Last Knight.,Elena Fertitta plays Izabella in Transformers: The Last Knight.,-0.7989591956138611,-3.0609655380249023,15,0.0434,mps
+nq-134,Qwen/Qwen2.5-0.5B-Instruct,1974,1974,-0.727724552154541,-1.3947340250015259,4,0.0434,mps
+nq-3531,Qwen/Qwen2.5-0.5B-Instruct,1970,1970,-0.4712008833885193,-0.960902214050293,4,0.0434,mps
+nq-964,Qwen/Qwen2.5-0.5B-Instruct,The Big Gold Dome is a large dome located on Mount Zion in Jerusalem.,The Big Gold Dome is a large dome located on Mount Zion in Jerusalem.,-0.8885367512702942,-2.235257387161255,15,0.0434,mps
+nq-179,Qwen/Qwen2.5-0.5B-Instruct,"In the novel ""The Vampire Diaries,"" the tomb vampires are burned at the end of the year on Founder's Day.","In the novel ""The Vampire Diaries,"" the tomb vampires are burned at the end of the year on Founder's Day.",-0.931079626083374,-2.699152946472168,25,0.0434,mps
+nq-2127,Qwen/Qwen2.5-0.5B-Instruct,1948,1948,-0.4142621159553528,-1.1500948667526245,4,0.0434,mps
+nq-2519,Qwen/Qwen2.5-0.5B-Instruct,The Prime Minister of Australia presides over the Joint Session of Parliament.,The Prime Minister of Australia presides over the Joint Session of Parliament.,-0.4493692219257355,-1.6457514762878418,14,0.0434,mps
+nq-1320,Qwen/Qwen2.5-0.5B-Instruct,Uralic,Uralic,-0.48675134778022766,-1.1281898021697998,3,0.0434,mps
+nq-3433,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.860443651676178,-1.7208428382873535,3,0.0434,mps
+nq-51,Qwen/Qwen2.5-0.5B-Instruct,Coronary artery,Coronary artery,-0.523780345916748,-1.4396486282348633,4,0.0434,mps
+nq-2155,Qwen/Qwen2.5-0.5B-Instruct,Jill and Mark Winfield,Jill and Mark Winfield,-2.6655046939849854,-3.571723222732544,6,0.0434,mps
+nq-279,Qwen/Qwen2.5-0.5B-Instruct,The Crown Plaza Hotel is owned by Marriott International.,The Crown Plaza Hotel is owned by Marriott International.,-0.5470089316368103,-2.276264190673828,10,0.0434,mps
+nq-1011,Qwen/Qwen2.5-0.5B-Instruct,Tom Cruise and Matthew McConaughey,Tom Cruise and Matthew McConaughey,-0.9675186276435852,-3.486898899078369,8,0.0434,mps
+nq-1748,Qwen/Qwen2.5-0.5B-Instruct,1970-1980,1970-1980,-0.8062101006507874,-1.8673731088638306,9,0.0434,mps
+nq-1850,Qwen/Qwen2.5-0.5B-Instruct,In the muscles and fascia surrounding tendons and ligaments.,In the muscles and fascia surrounding tendons and ligaments.,-0.7350924611091614,-1.437416672706604,13,0.0434,mps
+nq-3046,Qwen/Qwen2.5-0.5B-Instruct,Albert Einstein,Albert Einstein,-0.2755250334739685,-0.5282092094421387,2,0.0434,mps
+nq-940,Qwen/Qwen2.5-0.5B-Instruct,oil consumption,oil consumption,-1.0655332803726196,-1.3963464498519897,2,0.0434,mps
+nq-3557,Qwen/Qwen2.5-0.5B-Instruct,Spain,Spain,-0.7496614456176758,-0.7496614456176758,1,0.0434,mps
+nq-903,Qwen/Qwen2.5-0.5B-Instruct,"New York City, Tokyo, and Beijing","New York City, Tokyo, and Beijing",-0.3755439221858978,-0.8294103145599365,8,0.0434,mps
+nq-1392,Qwen/Qwen2.5-0.5B-Instruct,"London, England","London, England",-0.5964151620864868,-0.9505710005760193,3,0.0434,mps
+nq-183,Qwen/Qwen2.5-0.5B-Instruct,Karnataka,Karnataka,-1.0374523401260376,-2.2603871822357178,3,0.0434,mps
+nq-486,Qwen/Qwen2.5-0.5B-Instruct,The final episode of Quantum Leap concluded with the character of Dr. Zelko dying in a hospital room.,The final episode of Quantum Leap concluded with the character of Dr. Zelko dying in a hospital room.,-1.4547581672668457,-4.088308811187744,22,0.0434,mps
+nq-139,Qwen/Qwen2.5-0.5B-Instruct,Tom Kenny,Tom Kenny,-1.8639564514160156,-3.0961201190948486,2,0.0434,mps
+nq-3168,Qwen/Qwen2.5-0.5B-Instruct,Tom Hardy,Tom Hardy,-1.678025722503662,-2.474985361099243,2,0.0434,mps
+nq-2246,Qwen/Qwen2.5-0.5B-Instruct,Virat Kohli,Virat Kohli,-0.6816340684890747,-2.247999668121338,4,0.0434,mps
+nq-2486,Qwen/Qwen2.5-0.5B-Instruct,"January 18, 2017","January 18, 2017",-0.5037891864776611,-1.810388207435608,10,0.0434,mps
+nq-184,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Falling in Love with You"" was written and performed by The Beatles.","The song ""Falling in Love with You"" was written and performed by The Beatles.",-0.45448699593544006,-2.2678565979003906,18,0.0434,mps
+nq-3286,Qwen/Qwen2.5-0.5B-Instruct,"The actress who plays Jimmy's mother in ""8 Mile"" is Jennifer Jason Leigh.","The actress who plays Jimmy's mother in ""8 Mile"" is Jennifer Jason Leigh.",-0.6126955151557922,-3.799992799758911,17,0.0434,mps
+nq-2907,Qwen/Qwen2.5-0.5B-Instruct,in france,in france,-1.8538908958435059,-2.1492836475372314,2,0.0434,mps
+nq-2801,Qwen/Qwen2.5-0.5B-Instruct,2019-2020 season,2019-2020 season,-0.2935006022453308,-1.1923675537109375,10,0.0434,mps
+nq-893,Qwen/Qwen2.5-0.5B-Instruct,message,message,-1.2483853101730347,-1.2483853101730347,1,0.0434,mps
+nq-1338,Qwen/Qwen2.5-0.5B-Instruct,Tom Brady,Tom Brady,-1.1062742471694946,-1.74101984500885,2,0.0434,mps
+nq-2575,Qwen/Qwen2.5-0.5B-Instruct,Dust storms and overgrazing by cattle and sheep.,Dust storms and overgrazing by cattle and sheep.,-0.6841240525245667,-1.7543946504592896,12,0.0434,mps
+nq-802,Qwen/Qwen2.5-0.5B-Instruct,Kelly is known for selling more albums than Carrie.,Kelly is known for selling more albums than Carrie.,-0.37231793999671936,-1.6065301895141602,10,0.0434,mps
+nq-3541,Qwen/Qwen2.5-0.5B-Instruct,1938-1942,1938-1942,-0.3221336305141449,-0.6900845170021057,9,0.0434,mps
+nq-3123,Qwen/Qwen2.5-0.5B-Instruct,two origins of DNA replication,two origins of DNA replication,-0.45730918645858765,-0.8560156226158142,5,0.0434,mps
+nq-2329,Qwen/Qwen2.5-0.5B-Instruct,Rohit Sharma,Rohit Sharma,-0.8837003111839294,-1.804202914237976,4,0.0434,mps
+nq-351,Qwen/Qwen2.5-0.5B-Instruct,Cell division proves that cells come from other cells.,Cell division proves that cells come from other cells.,-0.5544691681861877,-1.838956594467163,10,0.0434,mps
+nq-1760,Qwen/Qwen2.5-0.5B-Instruct,2016,2016,-0.39294132590293884,-1.011165976524353,4,0.0434,mps
+nq-2461,Qwen/Qwen2.5-0.5B-Instruct,circulatory motion,circulatory motion,-0.7497965693473816,-1.526732087135315,3,0.0434,mps
+nq-479,Qwen/Qwen2.5-0.5B-Instruct,Tom Hanks,Tom Hanks,-1.0103492736816406,-1.813310146331787,3,0.0434,mps
+nq-3397,Qwen/Qwen2.5-0.5B-Instruct,River bed River Rouge,River bed River Rouge,-1.4201745986938477,-2.3827555179595947,4,0.0434,mps
+nq-2401,Qwen/Qwen2.5-0.5B-Instruct,Congratulations!,Congratulations!,-0.3411504924297333,-0.6482732892036438,2,0.0434,mps
+nq-2685,Qwen/Qwen2.5-0.5B-Instruct,4,4,-1.9428305625915527,-1.9428305625915527,1,0.0434,mps
+nq-291,Qwen/Qwen2.5-0.5B-Instruct,Greece,Greece,-0.875277578830719,-1.7187482118606567,2,0.0434,mps
+nq-897,Qwen/Qwen2.5-0.5B-Instruct,The Speaker of the House is voted for by the members of the House of Representatives.,The Speaker of the House is voted for by the members of the House of Representatives.,-0.4962438642978668,-1.5738633871078491,17,0.0434,mps
+nq-2463,Qwen/Qwen2.5-0.5B-Instruct,V. P. Singh,V. P. Singh,-0.6511343717575073,-1.741911768913269,5,0.0434,mps
+nq-2922,Qwen/Qwen2.5-0.5B-Instruct,Good Witch has 10 seasons.,Good Witch has 10 seasons.,-0.6136640310287476,-1.1484336853027344,8,0.0434,mps
+nq-1510,Qwen/Qwen2.5-0.5B-Instruct,Hindi,Hindi,-0.14859451353549957,-0.275964617729187,2,0.0434,mps
+nq-1298,Qwen/Qwen2.5-0.5B-Instruct,"The actress who plays Big Momma in ""Big Mommas House"" is Jennifer Aniston.","The actress who plays Big Momma in ""Big Mommas House"" is Jennifer Aniston.",-0.585158109664917,-3.809725284576416,19,0.0434,mps
+nq-3032,Qwen/Qwen2.5-0.5B-Instruct,The Mapp v. Ohio case involved the Supreme Court ruling that states could not require proof of citizenship for state-issued driver's licenses and identification cards.,The Mapp v. Ohio case involved the Supreme Court ruling that states could not require proof of citizenship for state-issued driver's licenses and identification cards.,-0.8296140432357788,-2.424375534057617,31,0.0434,mps
+nq-3037,Qwen/Qwen2.5-0.5B-Instruct,Labrador Retriever,Labrador Retriever,-0.28221625089645386,-1.327134609222412,5,0.0434,mps
+nq-1729,Qwen/Qwen2.5-0.5B-Instruct,the Atlantic Ocean,the Atlantic Ocean,-0.42683324217796326,-1.0855633020401,3,0.0434,mps
+nq-2153,Qwen/Qwen2.5-0.5B-Instruct,1940-1942,1940-1942,-0.5875474810600281,-1.549391269683838,9,0.0434,mps
+nq-2937,Qwen/Qwen2.5-0.5B-Instruct,1969,1969,-0.13273346424102783,-0.2820354998111725,4,0.0434,mps
+nq-2525,Qwen/Qwen2.5-0.5B-Instruct,arabesque garden,arabesque garden,-1.0766764879226685,-2.3357417583465576,5,0.0434,mps
+nq-3232,Qwen/Qwen2.5-0.5B-Instruct,Bipin Chandra Pal Singh,Bipin Chandra Pal Singh,-1.1499043703079224,-2.1701130867004395,7,0.0434,mps
+nq-2570,Qwen/Qwen2.5-0.5B-Instruct,Michael Phelps,Michael Phelps,-0.9129996299743652,-1.7898924350738525,2,0.0434,mps
+nq-670,Qwen/Qwen2.5-0.5B-Instruct,Richard Nixon,Richard Nixon,-1.0126590728759766,-1.9921905994415283,2,0.0434,mps
+nq-2348,Qwen/Qwen2.5-0.5B-Instruct,sexual reproduction,sexual reproduction,-0.8947202563285828,-1.5095343589782715,2,0.0434,mps
+nq-299,Qwen/Qwen2.5-0.5B-Instruct,1980-2000,1980-2000,-0.9956042766571045,-1.6434627771377563,9,0.0434,mps
+nq-1235,Qwen/Qwen2.5-0.5B-Instruct,2013,2013,-0.7529940605163574,-1.836741328239441,4,0.0434,mps
+nq-1491,Qwen/Qwen2.5-0.5B-Instruct,Ukraine,Ukraine,-1.0544703006744385,-2.092355489730835,2,0.0434,mps
+nq-2314,Qwen/Qwen2.5-0.5B-Instruct,New York,New York,-1.6385796070098877,-1.7611510753631592,2,0.0434,mps
+nq-599,Qwen/Qwen2.5-0.5B-Instruct,"Yes, Bruce Springsteen's ""We Shall Overcome"" is based on the song by Bob Seager.","Yes, Bruce Springsteen's ""We Shall Overcome"" is based on the song by Bob Seager.",-0.6775155067443848,-1.8247038125991821,22,0.0434,mps
+nq-1423,Qwen/Qwen2.5-0.5B-Instruct,Kendrick Lamar,Kendrick Lamar,-1.3709031343460083,-3.1442785263061523,4,0.0434,mps
+nq-3235,Qwen/Qwen2.5-0.5B-Instruct,100,100,-1.4626760482788086,-1.5570614337921143,3,0.0434,mps
+nq-2584,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.7606750130653381,-1.8503130674362183,3,0.0434,mps
+nq-1647,Qwen/Qwen2.5-0.5B-Instruct,"10, 924 square feet","10, 924 square feet",-0.7686929702758789,-1.742440104484558,9,0.0434,mps
+nq-2822,Qwen/Qwen2.5-0.5B-Instruct,20,20,-1.7386366128921509,-1.7432498931884766,2,0.0434,mps
+nq-1105,Qwen/Qwen2.5-0.5B-Instruct,Epinephrine and norepinephrine,Epinephrine and norepinephrine,-0.24294206500053406,-1.769522786140442,10,0.0434,mps
+nq-3345,Qwen/Qwen2.5-0.5B-Instruct,It is believed to have originated in Australia.,It is believed to have originated in Australia.,-0.6354571580886841,-1.534558653831482,9,0.0434,mps
+nq-52,Qwen/Qwen2.5-0.5B-Instruct,"Tommy Lee Jones played Solomon in ""Little House on the Prairie.""","Tommy Lee Jones played Solomon in ""Little House on the Prairie.""",-0.5404039025306702,-3.0042507648468018,14,0.0434,mps
+nq-2194,Qwen/Qwen2.5-0.5B-Instruct,Inventor's laboratory,Inventor's laboratory,-1.3802077770233154,-2.3470261096954346,5,0.0434,mps
+nq-2746,Qwen/Qwen2.5-0.5B-Instruct,"They are found in the mouth, nose, throat, and intestines. These areas have rich blood supply due to their mucous membranes.","They are found in the mouth, nose, throat, and intestines. These areas have rich blood supply due to their mucous membranes.",-0.6804337501525879,-1.791627049446106,28,0.0434,mps
+nq-2715,Qwen/Qwen2.5-0.5B-Instruct,South Georgia and South Sandwich Islands,South Georgia and South Sandwich Islands,-0.5657753944396973,-1.2608920335769653,6,0.0434,mps
+nq-2644,Qwen/Qwen2.5-0.5B-Instruct,The Maginot Line,The Maginot Line,-0.68846595287323,-1.724491834640503,5,0.0434,mps
+nq-2902,Qwen/Qwen2.5-0.5B-Instruct,12 hours behind eastern time,12 hours behind eastern time,-0.9281740188598633,-2.022681951522827,6,0.0434,mps
+nq-1937,Qwen/Qwen2.5-0.5B-Instruct,Nile River Crossing,Nile River Crossing,-1.3227050304412842,-2.131107807159424,4,0.0434,mps
+nq-3182,Qwen/Qwen2.5-0.5B-Instruct,"The song "" Somebody's Watching Me"" by Michael Jackson was sung by Lionel Richie and Diana Ross.","The song "" Somebody's Watching Me"" by Michael Jackson was sung by Lionel Richie and Diana Ross.",-0.5319582223892212,-2.4172518253326416,20,0.0434,mps
+nq-3602,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.5694947838783264,-1.1448609828948975,3,0.0434,mps
+nq-2825,Qwen/Qwen2.5-0.5B-Instruct,1974,1974,-0.9890544414520264,-1.9381598234176636,4,0.0434,mps
+nq-358,Qwen/Qwen2.5-0.5B-Instruct,"The cost of a passport varies depending on your nationality and whether you're traveling to the Philippines or another country. Generally, it's around $100-","The cost of a passport varies depending on your nationality and whether you're traveling to the Philippines or another country. Generally, it's around $100-",-0.680583119392395,-2.0921850204467773,32,0.0434,mps
+nq-144,Qwen/Qwen2.5-0.5B-Instruct,Manchester City won the Champions League final in 2016.,Manchester City won the Champions League final in 2016.,-0.19608543813228607,-1.1694321632385254,14,0.0434,mps
+nq-322,Qwen/Qwen2.5-0.5B-Instruct,High Performance,High Performance,-1.920577049255371,-2.094860315322876,2,0.0434,mps
+nq-1483,Qwen/Qwen2.5-0.5B-Instruct,The person wanting to become a millionaire is calling their father for advice.,The person wanting to become a millionaire is calling their father for advice.,-0.5499432682991028,-2.185241460800171,14,0.0434,mps
+nq-3384,Qwen/Qwen2.5-0.5B-Instruct,"New York City, New York","New York City, New York",-0.47233346104621887,-1.4976767301559448,6,0.0434,mps
+nq-76,Qwen/Qwen2.5-0.5B-Instruct,"The song ""She's Like the Wind"" by The Weeknd features a vocal performance from Lil Nas X.","The song ""She's Like the Wind"" by The Weeknd features a vocal performance from Lil Nas X.",-0.7226231098175049,-2.8110733032226562,22,0.0434,mps
+nq-3077,Qwen/Qwen2.5-0.5B-Instruct,1984,1984,-0.609642505645752,-1.2552266120910645,4,0.0434,mps
+nq-544,Qwen/Qwen2.5-0.5B-Instruct,Dayanand Sinha,Dayanand Sinha,-0.8066178560256958,-1.6213268041610718,5,0.0434,mps
+nq-879,Qwen/Qwen2.5-0.5B-Instruct,"There is one season of ""The White Princess"".","There is one season of ""The White Princess"".",-0.7482983469963074,-1.8507530689239502,10,0.0434,mps
+nq-17,Qwen/Qwen2.5-0.5B-Instruct,Luke Skywalker,Luke Skywalker,-1.1594339609146118,-2.2125015258789062,2,0.0434,mps
+nq-2230,Qwen/Qwen2.5-0.5B-Instruct,10 miles,10 miles,-1.5386327505111694,-1.6533313989639282,3,0.0434,mps
+nq-3330,Qwen/Qwen2.5-0.5B-Instruct,"The theme song for ""All That"" is sung by The Weeknd.","The theme song for ""All That"" is sung by The Weeknd.",-0.674375593662262,-2.996614456176758,15,0.0434,mps
+nq-1898,Qwen/Qwen2.5-0.5B-Instruct,"New York City, New York","New York City, New York",-0.5432992577552795,-1.5673595666885376,6,0.0434,mps
+nq-2423,Qwen/Qwen2.5-0.5B-Instruct,Jenifer newman played Buffy the Vampire Slayer in the 2001 film.,Jenifer newman played Buffy the Vampire Slayer in the 2001 film.,-0.7686149477958679,-2.962146043777466,19,0.0434,mps
+nq-925,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.8123719692230225,-1.7538975477218628,3,0.0434,mps
+nq-2954,Qwen/Qwen2.5-0.5B-Instruct,Electrons exchanged,Electrons exchanged,-1.099263310432434,-1.535719394683838,3,0.0434,mps
+nq-2273,Qwen/Qwen2.5-0.5B-Instruct,"Hotel chains, guesthouses, and vacation rentals.","Hotel chains, guesthouses, and vacation rentals.",-0.8250141143798828,-2.0393290519714355,10,0.0434,mps
+nq-2820,Qwen/Qwen2.5-0.5B-Instruct,Season 4 has 12 episodes.,Season 4 has 12 episodes.,-0.3929426074028015,-1.563430666923523,9,0.0434,mps
+nq-3598,Qwen/Qwen2.5-0.5B-Instruct,Niels Bohr,Niels Bohr,-0.43867552280426025,-1.7282036542892456,4,0.0434,mps
+nq-289,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Picking Up Pebbles and Throwing Them into the Sea"" was sung by The Beach Boys.","The song ""Picking Up Pebbles and Throwing Them into the Sea"" was sung by The Beach Boys.",-0.33093467354774475,-1.685200810432434,23,0.0434,mps
+nq-3194,Qwen/Qwen2.5-0.5B-Instruct,Habib is a French surname.,Habib is a French surname.,-0.8854516744613647,-2.4709060192108154,8,0.0434,mps
+nq-2095,Qwen/Qwen2.5-0.5B-Instruct,2018,2018,-0.8972774744033813,-1.744094729423523,4,0.0434,mps
+nq-621,Qwen/Qwen2.5-0.5B-Instruct,The cast of Law & Order: Special Victims Unit includes:,"The cast of Law & Order: Special Victims Unit includes:
+
+1. John D'Agostino
+2. Michael O'Hara
+3. David H",-1.1150119304656982,-4.184421539306641,32,0.0434,mps
+nq-2228,Qwen/Qwen2.5-0.5B-Instruct,183,183,-1.391318678855896,-1.783820390701294,3,0.0434,mps
+nq-2996,Qwen/Qwen2.5-0.5B-Instruct,The water comes from melting snow and ice in the mountains.,The water comes from melting snow and ice in the mountains.,-0.9387635588645935,-1.75419282913208,12,0.0434,mps
+nq-1927,Qwen/Qwen2.5-0.5B-Instruct,2015,2015,-0.5034071803092957,-0.9597488641738892,4,0.0434,mps
+nq-2606,Qwen/Qwen2.5-0.5B-Instruct,"Sputnik 1 launched by the Soviet Union on October 4, 1957.","Sputnik 1 launched by the Soviet Union on October 4, 1957.",-0.40750452876091003,-1.9896442890167236,21,0.0434,mps
+nq-1725,Qwen/Qwen2.5-0.5B-Instruct,The road connecting the tombs is called the Via Ercilla.,The road connecting the tombs is called the Via Ercilla.,-0.6846204400062561,-2.046088457107544,14,0.0434,mps
+nq-1289,Qwen/Qwen2.5-0.5B-Instruct,"The song ""How Can You Mend a Broken Heart"" was sung by The Beatles.","The song ""How Can You Mend a Broken Heart"" was sung by The Beatles.",-0.38774868845939636,-1.538593053817749,18,0.0434,mps
+nq-2586,Qwen/Qwen2.5-0.5B-Instruct,Chief Justice John Kufahota Mabatani,Chief Justice John Kufahota Mabatani,-1.7768954038619995,-2.9997386932373047,11,0.0434,mps
+nq-817,Qwen/Qwen2.5-0.5B-Instruct,fifth,fifth,-0.7578065395355225,-1.2773886919021606,2,0.0434,mps
+nq-602,Qwen/Qwen2.5-0.5B-Instruct,10,10,-1.2583725452423096,-1.4820069074630737,2,0.0434,mps
+nq-997,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-0.712394654750824,-1.3463916778564453,3,0.0434,mps
+nq-3245,Qwen/Qwen2.5-0.5B-Instruct,"The song ""War Don't Let Me Down"" is sung by The Killers.","The song ""War Don't Let Me Down"" is sung by The Killers.",-0.49429774284362793,-2.7155632972717285,17,0.0434,mps
+nq-2462,Qwen/Qwen2.5-0.5B-Instruct,"The first person to say ""I'm going to Disney World"" was Walt Disney himself in 1956.","The first person to say ""I'm going to Disney World"" was Walt Disney himself in 1956.",-0.5215808749198914,-3.2728660106658936,24,0.0434,mps
+nq-3558,Qwen/Qwen2.5-0.5B-Instruct,Kendall Jenner,Kendall Jenner,-1.6338211297988892,-3.4732398986816406,4,0.0434,mps
+nq-2247,Qwen/Qwen2.5-0.5B-Instruct,New York City,New York City,-1.0955933332443237,-1.942603349685669,3,0.0434,mps
+nq-2602,Qwen/Qwen2.5-0.5B-Instruct,"Berlin, Germany","Berlin, Germany",-0.6135522723197937,-1.122209906578064,3,0.0434,mps
+nq-3247,Qwen/Qwen2.5-0.5B-Instruct,"The saying ""out of dodge"" comes from the phrase ""to avoid trouble or danger.""","The saying ""out of dodge"" comes from the phrase ""to avoid trouble or danger.""",-0.8569529056549072,-1.994459629058838,18,0.0434,mps
+nq-1586,Qwen/Qwen2.5-0.5B-Instruct,The father of the princes in the Tower is King Henry VIII.,The father of the princes in the Tower is King Henry VIII.,-0.6551538705825806,-1.6467723846435547,13,0.0434,mps
+nq-438,Qwen/Qwen2.5-0.5B-Instruct,circa 1000 BCE,circa 1000 BCE,-0.5085135698318481,-1.3425618410110474,8,0.0434,mps
+nq-2196,Qwen/Qwen2.5-0.5B-Instruct,Amy Pond,Amy Pond,-2.2745883464813232,-2.3733036518096924,2,0.0434,mps
+nq-30,Qwen/Qwen2.5-0.5B-Instruct,1987,1987,-0.3418075740337372,-0.6845405697822571,4,0.0434,mps
+nq-203,Qwen/Qwen2.5-0.5B-Instruct,1960,1960,-0.7331757545471191,-1.5672956705093384,4,0.0434,mps
+nq-3430,Qwen/Qwen2.5-0.5B-Instruct,Two parties are needed for a deed to be entered into.,Two parties are needed for a deed to be entered into.,-0.4383715093135834,-1.3156218528747559,12,0.0434,mps
+nq-2464,Qwen/Qwen2.5-0.5B-Instruct,Jennifer Aniston,Jennifer Aniston,-1.4509705305099487,-2.69293475151062,3,0.0434,mps
+nq-1071,Qwen/Qwen2.5-0.5B-Instruct,1904 Summer Olympics in Paris,1904 Summer Olympics in Paris,-0.41878023743629456,-0.7215592265129089,8,0.0434,mps
+nq-3125,Qwen/Qwen2.5-0.5B-Instruct,1939-1945,1939-1945,-0.16606801748275757,-1.0171241760253906,9,0.0434,mps
+nq-807,Qwen/Qwen2.5-0.5B-Instruct,Steve Jobs,Steve Jobs,-2.1436188220977783,-2.8375954627990723,2,0.0434,mps
+nq-969,Qwen/Qwen2.5-0.5B-Instruct,Christmas tree,Christmas tree,-1.3120155334472656,-1.3490872383117676,2,0.0434,mps
+nq-2259,Qwen/Qwen2.5-0.5B-Instruct,The Oasis is a fictional location in the game Ready Player One.,The Oasis is a fictional location in the game Ready Player One.,-0.7863239645957947,-1.9049465656280518,13,0.0434,mps
+nq-461,Qwen/Qwen2.5-0.5B-Instruct,"Jojo is a character from the animated children's television series ""Horton Hears a Who"".","Jojo is a character from the animated children's television series ""Horton Hears a Who"".",-0.4910942614078522,-1.5581167936325073,20,0.0434,mps
+nq-192,Qwen/Qwen2.5-0.5B-Instruct,The winner is determined by a panel of judges.,The winner is determined by a panel of judges.,-0.7973262667655945,-2.0880091190338135,10,0.0434,mps
+nq-3394,Qwen/Qwen2.5-0.5B-Instruct,Paddawan,Paddawan,-0.9079330563545227,-1.548475742340088,3,0.0434,mps
+nq-1178,Qwen/Qwen2.5-0.5B-Instruct,Elvis Presley sold more records than The Beatles.,Elvis Presley sold more records than The Beatles.,-0.21297544240951538,-0.9156116247177124,11,0.0434,mps
+nq-2353,Qwen/Qwen2.5-0.5B-Instruct,"The song ""If Loving You Is Wrong I Don't Want To Be Right"" was sung by The Beatles.","The song ""If Loving You Is Wrong I Don't Want To Be Right"" was sung by The Beatles.",-0.4648986756801605,-2.56254243850708,22,0.0434,mps
+nq-2658,Qwen/Qwen2.5-0.5B-Instruct,"September 15, 2018","September 15, 2018",-0.6505657434463501,-1.9809075593948364,10,0.0434,mps
+nq-166,Qwen/Qwen2.5-0.5B-Instruct,"Season 2 of Jessica Jones will be released on September 15, 2023.","Season 2 of Jessica Jones will be released on September 15, 2023.",-0.42901521921157837,-2.4314124584198,21,0.0434,mps
+nq-3043,Qwen/Qwen2.5-0.5B-Instruct,Souter,Souter,-1.742102861404419,-1.7990766763687134,2,0.0434,mps
+nq-1653,Qwen/Qwen2.5-0.5B-Instruct,France,France,-0.9015998244285583,-0.9015998244285583,1,0.0434,mps
+nq-2057,Qwen/Qwen2.5-0.5B-Instruct,2015,2015,-0.8170819282531738,-1.8829962015151978,4,0.0434,mps
+nq-2686,Qwen/Qwen2.5-0.5B-Instruct,Jackie Robinson,Jackie Robinson,-1.3135509490966797,-2.05649471282959,3,0.0434,mps
+nq-578,Qwen/Qwen2.5-0.5B-Instruct,The girl in the video is Brie.,The girl in the video is Brie.,-0.9080851674079895,-2.0177814960479736,9,0.0434,mps
+nq-1592,Qwen/Qwen2.5-0.5B-Instruct,protons,protons,-0.7654015421867371,-1.5233174562454224,2,0.0434,mps
+nq-3276,Qwen/Qwen2.5-0.5B-Instruct,For 10 years after leaving office.,For 10 years after leaving office.,-0.7355951070785522,-1.965577483177185,9,0.0434,mps
+nq-1398,Qwen/Qwen2.5-0.5B-Instruct,1904 Winter Olympics,1904 Winter Olympics,-0.34870949387550354,-0.8838654160499573,6,0.0434,mps
+nq-2817,Qwen/Qwen2.5-0.5B-Instruct,Christopher Wren,Christopher Wren,-0.8752338886260986,-2.3601748943328857,3,0.0434,mps
+nq-3030,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Sudden"" by The Weeknd was sung by Olivia Newton-John.","The song ""Sudden"" by The Weeknd was sung by Olivia Newton-John.",-0.5985562801361084,-2.2261555194854736,18,0.0434,mps
+nq-194,Qwen/Qwen2.5-0.5B-Instruct,"The song ""Whiskey Ain't Workin' Now"" is sung by The Rolling Stones.","The song ""Whiskey Ain't Workin' Now"" is sung by The Rolling Stones.",-0.4921618402004242,-2.166518211364746,19,0.0434,mps
+nq-2078,Qwen/Qwen2.5-0.5B-Instruct,Timothy Hutton played the role of King David in the Ten Commandments film series.,Timothy Hutton played the role of King David in the Ten Commandments film series.,-0.6117257475852966,-2.2021727561950684,18,0.0434,mps
+nq-1553,Qwen/Qwen2.5-0.5B-Instruct,The Commissioner of Insurance is appointed by the Governor and confirmed by the Senate.,The Commissioner of Insurance is appointed by the Governor and confirmed by the Senate.,-0.3457724153995514,-1.0640523433685303,15,0.0434,mps
+nq-3489,Qwen/Qwen2.5-0.5B-Instruct,The movie is about two people meeting and falling in love while waiting for a star to fall from the sky.,The movie is about two people meeting and falling in love while waiting for a star to fall from the sky.,-0.9103365540504456,-1.9061990976333618,22,0.0434,mps
+nq-2855,Qwen/Qwen2.5-0.5B-Instruct,100 Celsius = 212 Fahrenheit,100 Celsius = 212 Fahrenheit,-0.27960479259490967,-0.958189070224762,10,0.0434,mps
+nq-3265,Qwen/Qwen2.5-0.5B-Instruct,2019-2020 season,2019-2020 season,-0.29239603877067566,-1.2619529962539673,10,0.0434,mps
+nq-393,Qwen/Qwen2.5-0.5B-Instruct,inside the mitochondria,inside the mitochondria,-0.7879183292388916,-2.114841938018799,4,0.0434,mps
+nq-2687,Qwen/Qwen2.5-0.5B-Instruct,A G-wagon is a small passenger car.,A G-wagon is a small passenger car.,-0.9152539968490601,-2.206818103790283,10,0.0434,mps
+nq-1064,Qwen/Qwen2.5-0.5B-Instruct,Kirsten Dunst,Kirsten Dunst,-1.0253959894180298,-3.0593738555908203,5,0.0434,mps
+nq-3387,Qwen/Qwen2.5-0.5B-Instruct,The US holds general elections every four years.,The US holds general elections every four years.,-0.5409397482872009,-1.408442735671997,9,0.0434,mps
+nq-2162,Qwen/Qwen2.5-0.5B-Instruct,animals,animals,-0.8841860890388489,-0.8841860890388489,1,0.0434,mps
+nq-1242,Qwen/Qwen2.5-0.5B-Instruct,The United States won its independence from Great Britain in 1783.,The United States won its independence from Great Britain in 1783.,-0.1850939840078354,-0.9033844470977783,16,0.0434,mps
+nq-1803,Qwen/Qwen2.5-0.5B-Instruct,2013,2013,-0.6143947243690491,-1.9098173379898071,4,0.0434,mps
+nq-2752,Qwen/Qwen2.5-0.5B-Instruct,solar system,solar system,-0.8076736927032471,-1.2549139261245728,3,0.0434,mps
