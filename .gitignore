@@ -13,7 +13,8 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Hugging Face / model caches and weights
+# Hugging Face / model caches and weights (models/ = manually downloaded models, several GB)
+models/
 .cache/
 hf_cache/
 *.safetensors
