@@ -10,6 +10,7 @@ from hallucination_eval.metrics import (
     contains_match,
     exact_match,
     is_abstention,
+    lenient_match,
     normalize_answer,
     score_answer,
     score_dataframe,
@@ -78,3 +79,38 @@ def test_score_dataframe_adds_columns_and_handles_missing_predictions():
     scored = score_dataframe(df)
     assert {"exact_match", "token_f1", "contains_match", "label"}.issubset(scored.columns)
     assert scored["label"].tolist() == [LABEL_CORRECT, LABEL_ABSTAINED]
+
+
+@pytest.mark.parametrize(
+    "prediction, golds",
+    [
+        ("Turkish, Finnish, and Hungarian belong to the Uralic language family.", ["Uralic languages"]),
+        ("He was born in Istanbul", ["İstanbul"]),
+        ("They adopted it for the 1994 season", ["for the 1994 season"]),
+        ("The cities of Paris", ["city of paris"]),
+        ("on the second Sunday in March", ["the second Sunday of March"]),
+    ],
+)
+def test_lenient_match_accepts_equivalent_answers(prediction, golds):
+    assert lenient_match(prediction, golds) == 1.0
+    assert score_answer(prediction, golds)["label"] == LABEL_CORRECT
+
+
+@pytest.mark.parametrize(
+    "prediction, golds",
+    [
+        ("John Williams", ["Robin Williams"]),
+        ("Turkey", ["Istanbul"]),
+        ("2015", ["June 12, 2018"]),
+        ("public companies are part of the financial sector.", ["public sector"]),
+        ("1940s", ["1940"]),
+    ],
+)
+def test_lenient_match_still_rejects_wrong_answers(prediction, golds):
+    assert lenient_match(prediction, golds) == 0.0
+    assert score_answer(prediction, golds)["label"] == LABEL_HALLUCINATED
+
+
+def test_strict_and_lenient_are_both_reported():
+    result = score_answer("Uralic language family", ["Uralic languages"])
+    assert result["is_correct"] and not result["is_correct_strict"]
