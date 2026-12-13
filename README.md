@@ -116,7 +116,7 @@ python -m hallucination_eval.pipeline --stage analyze  # only re-create tables a
 
 ### Run a larger model through the Groq API
 
-The optional API runner evaluates the Groq-hosted `openai/gpt-oss-120b` model on the same processed question set. It reads `GROQ_API_KEY` from the environment and saves responses to `results/tables/generations_gpt-oss-120b.csv`. The API runner checkpoints every response and resumes an incomplete run; pass `--overwrite` to start it again from the beginning. API log probabilities are not available, so confidence analysis will not include this model.
+The optional API runner evaluates the Groq-hosted `openai/gpt-oss-120b` model on the same processed question set. It reads `GROQ_API_KEY` from the environment and saves responses to `results/tables/generations_gpt-oss-120b.csv`. The API runner checkpoints every response and resumes an incomplete run; it also retries empty responses that hit the earlier token cap. Pass `--overwrite` to start it again from the beginning. API log probabilities are not available, so confidence analysis will not include this model.
 
 In PowerShell, from the repository root, install the dependencies and enter the API key without saving it in the source tree:
 

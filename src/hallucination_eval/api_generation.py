@@ -22,7 +22,8 @@ from .generation import SYSTEM_PROMPT, clean_generation, model_slug
 
 MODEL_NAME = "openai/gpt-oss-120b"
 MIN_REQUEST_INTERVAL_SECONDS = 2.1
-MAX_COMPLETION_TOKENS = 128
+MAX_COMPLETION_TOKENS = 512
+PREVIOUS_COMPLETION_TOKEN_LIMIT = 128
 
 
 def run_groq_generation(
@@ -58,7 +59,21 @@ def run_groq_generation(
         str(row["qid"]): row
         for row in saved.to_dict("records")
     } if not saved.empty else {}
-    pending = questions[~questions["qid"].astype(str).isin(saved_by_qid)].copy()
+    retry_qids = set()
+    for qid, row in saved_by_qid.items():
+        prediction_value = row.get("prediction", "")
+        raw_output_value = row.get("raw_output", "")
+        prediction = "" if pd.isna(prediction_value) else str(prediction_value).strip()
+        raw_output = "" if pd.isna(raw_output_value) else str(raw_output_value).strip()
+        try:
+            token_count = float(row.get("n_tokens", float("nan")))
+        except (TypeError, ValueError):
+            token_count = float("nan")
+        if not prediction and not raw_output and token_count >= PREVIOUS_COMPLETION_TOKEN_LIMIT:
+            retry_qids.add(qid)
+
+    pending_mask = ~questions["qid"].astype(str).isin(saved_by_qid) | questions["qid"].astype(str).isin(retry_qids)
+    pending = questions[pending_mask].copy()
 
     if pending.empty:
         print(f"[cache] {MODEL_NAME}: all {len(requested_qids)} answers already exist in {output_file.name}")
@@ -67,7 +82,7 @@ def run_groq_generation(
         last_request_start: Optional[float] = None
         print(
             f"Generating {len(pending)} of {len(requested_qids)} questions with {MODEL_NAME} via Groq. "
-            f"Completed answers will be checkpointed in {output_file}."
+            f"Completed answers will be checkpointed in {output_file}; token-cap-truncated empty answers are retried."
         )
 
         for question in tqdm(pending.itertuples(index=False), total=len(pending), desc="Groq API"):
