@@ -170,7 +170,7 @@ The pipeline has five steps, each implemented in its own module of `src/hallucin
 ```mermaid
 flowchart LR
     A[PopQA + NQ-Open<br/>raw files] --> B[1. Clean & sample<br/>600 questions]
-    B --> C[2. Generate answers<br/>3 LLMs, greedy]
+    B --> C[2. Generate answers<br/>3 local models + GPT-OSS-120B API]
     C --> D[3. Score answers<br/>strict + lenient match]
     D --> E[4. Taxonomy<br/>4 hallucination types]
     E --> F[5. Analysis<br/>tables & figures]
@@ -184,7 +184,7 @@ flowchart LR
 ### 5.2 Answer generation (`generation.py`, notebook 02)
 | Setting | Value | Why |
 |---|---|---|
-| Models | Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, SmolLM2-1.7B-Instruct | Two sizes of one family show the effect of **scale**; a second family shows the effect of the **training recipe**. All fit in laptop memory. |
+| Models | Local: Qwen2.5-0.5B-Instruct, Qwen2.5-1.5B-Instruct, SmolLM2-1.7B-Instruct | Two sizes of one family show the effect of **scale**; a second family shows the effect of the **training recipe**. All fit in laptop memory. |
 | Prompt | Same system instruction for all: *answer in a few words; if you do not know, reply "I don't know"* | Allowing an explicit abstention separates honest "I don't know" from hallucination. |
 | Decoding | Greedy, max 32 new tokens | Deterministic, reproducible answers; factual answers are short. |
 | Precision / device | float16 on Apple Silicon GPU (MPS) or CUDA; float32 on CPU | Halves memory and speeds up generation. |
@@ -192,9 +192,9 @@ flowchart LR
 | Confidence | Mean and minimum log-probability of the generated tokens | Used to test whether models "know when they don't know". |
 | Caching | One CSV per model in `results/tables/` | A finished model is never run twice. |
 
-**API comparison:** GPT-OSS-120B (`openai/gpt-oss-120b`) was run through Groq on the same 600 questions using the shared system prompt. Its responses are evaluated by the same scoring and taxonomy pipeline. It is a separate hosted model run, not a controlled size-only comparison with the local models.
+**API comparison:** GPT-OSS-120B (`openai/gpt-oss-120b`) was run through Groq on the same 600 questions using the shared system prompt. API generation used temperature 0, low reasoning effort and a 512-token completion limit; the responses were evaluated by the same scoring and taxonomy pipeline. Groq does not provide the log probabilities used for confidence analysis. This is a separate hosted model run, not a controlled size-only comparison with the local models.
 
-**Hardware constraint:** in half precision a model needs ≈2 bytes per parameter (7B ≈ 14 GB, 70B ≈ 140 GB). Larger open models exceeded the laptop's memory and proprietary models (GPT-4, Claude, …) cannot be downloaded, so they were not run; their published results are reported in Section 7. Evaluating a larger open model only requires changing the model name in `config.yaml` on a machine with enough memory.
+**Hardware constraint:** in half precision a model needs about 2 bytes per parameter (7B needs about 14 GB, 70B about 140 GB). The larger open models exceeded the laptop memory, so GPT-OSS-120B was evaluated through Groq; results for other large models in Section 7 come from published studies.
 
 ### 5.3 Correctness scoring (`metrics.py`, notebook 03)
 Every answer is compared with **every gold alias**; the best match counts.
