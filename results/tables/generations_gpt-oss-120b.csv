@@ -1,0 +1,601 @@
+qid,model,prediction,raw_output,mean_logprob,min_logprob,n_tokens,seconds_per_question,device
+popqa-5843852,openai/gpt-oss-120b,N. Chandra,N. Chandra,,,75,0.8632,groq_api
+popqa-1757186,openai/gpt-oss-120b,Augustus,Augustus,,,20,0.3977,groq_api
+popqa-2335818,openai/gpt-oss-120b,American football,American football,,,34,0.433,groq_api
+popqa-152871,openai/gpt-oss-120b,France,France,,,28,0.4194,groq_api
+popqa-621561,openai/gpt-oss-120b,John Davis,John Davis,,,113,0.3563,groq_api
+popqa-3237207,openai/gpt-oss-120b,Joseph Minion,Joseph Minion,,,54,0.4585,groq_api
+popqa-905814,openai/gpt-oss-120b,DJ Mustard,DJ Mustard,,,34,0.1956,groq_api
+popqa-2114057,openai/gpt-oss-120b,I don't know.,I don't know.,,,41,0.1742,groq_api
+popqa-5959348,openai/gpt-oss-120b,I don't know.,I don't know.,,,33,0.4987,groq_api
+popqa-3467034,openai/gpt-oss-120b,Pink.,Pink.,,,38,0.6133,groq_api
+popqa-398906,openai/gpt-oss-120b,I don't know.,I don't know.,,,105,0.3306,groq_api
+popqa-5624764,openai/gpt-oss-120b,New Orleans.,New Orleans.,,,32,0.2114,groq_api
+popqa-2334482,openai/gpt-oss-120b,Christopher Paolini,Christopher Paolini,,,29,0.1463,groq_api
+popqa-4329724,openai/gpt-oss-120b,Benny Andersson,Benny Andersson,,,86,0.2698,groq_api
+popqa-503136,openai/gpt-oss-120b,Teen romantic comedy,Teen romantic comedy,,,37,0.4381,groq_api
+popqa-4673212,openai/gpt-oss-120b,I don't know.,I don't know.,,,34,0.2176,groq_api
+popqa-6549760,openai/gpt-oss-120b,Asmara,Asmara,,,25,0.3319,groq_api
+popqa-3061785,openai/gpt-oss-120b,Mixed martial artist.,Mixed martial artist.,,,42,0.202,groq_api
+popqa-5536574,openai/gpt-oss-120b,Tony Scott,Tony Scott,,,29,0.3626,groq_api
+popqa-4727928,openai/gpt-oss-120b,Baseball.,Baseball.,,,20,0.308,groq_api
+popqa-111819,openai/gpt-oss-120b,I don't know.,I don't know.,,,47,0.3744,groq_api
+popqa-755565,openai/gpt-oss-120b,Spain,Spain,,,23,0.1674,groq_api
+popqa-805475,openai/gpt-oss-120b,Freddie Mercury,Freddie Mercury,,,34,0.1931,groq_api
+popqa-6340427,openai/gpt-oss-120b,I don't know.,I don't know.,,,66,0.4842,groq_api
+popqa-4111969,openai/gpt-oss-120b,Football (soccer),Football (soccer),,,31,0.4278,groq_api
+popqa-2190379,openai/gpt-oss-120b,Bosnia and Herzegovina,Bosnia and Herzegovina,,,32,0.3666,groq_api
+popqa-185033,openai/gpt-oss-120b,Action thriller,Action thriller,,,33,0.1844,groq_api
+popqa-1441334,openai/gpt-oss-120b,Various authors.,Various authors.,,,30,0.4165,groq_api
+popqa-670165,openai/gpt-oss-120b,Horror,Horror,,,75,0.2858,groq_api
+popqa-2729308,openai/gpt-oss-120b,Stephen King,Stephen King,,,35,0.3565,groq_api
+popqa-3800204,openai/gpt-oss-120b,Drama,Drama,,,32,0.3611,groq_api
+popqa-285278,openai/gpt-oss-120b,Arthur P. Jacobs,Arthur P. Jacobs,,,61,0.2436,groq_api
+popqa-2277386,openai/gpt-oss-120b,Johann Sebastian Bach,Johann Sebastian Bach,,,24,0.1629,groq_api
+popqa-5717624,openai/gpt-oss-120b,Canada,Canada,,,32,0.3453,groq_api
+popqa-3017758,openai/gpt-oss-120b,,,,,128,0.5502,groq_api
+popqa-2923694,openai/gpt-oss-120b,Michele Stephenson,Michele Stephenson,,,52,0.2269,groq_api
+popqa-2487104,openai/gpt-oss-120b,I don't know.,I don't know.,,,75,0.4005,groq_api
+popqa-5358173,openai/gpt-oss-120b,Geneticist.,Geneticist.,,,35,0.1869,groq_api
+popqa-3550407,openai/gpt-oss-120b,Poland,Poland,,,17,0.3144,groq_api
+popqa-4249065,openai/gpt-oss-120b,Charles Guggenheim,Charles Guggenheim,,,57,0.395,groq_api
+popqa-2780416,openai/gpt-oss-120b,I don't know.,I don't know.,,,51,0.2386,groq_api
+popqa-1808330,openai/gpt-oss-120b,I don't know.,I don't know.,,,53,0.4072,groq_api
+popqa-4443973,openai/gpt-oss-120b,Marlon Wayans,Marlon Wayans,,,124,0.3737,groq_api
+popqa-6098405,openai/gpt-oss-120b,Ralph Thomas,Ralph Thomas,,,34,0.4392,groq_api
+popqa-5282041,openai/gpt-oss-120b,I don't know.,I don't know.,,,45,0.3611,groq_api
+popqa-4781423,openai/gpt-oss-120b,Meissen,Meissen,,,28,0.3238,groq_api
+popqa-3718761,openai/gpt-oss-120b,Uttam Kumar,Uttam Kumar,,,81,1.4047,groq_api
+popqa-1093167,openai/gpt-oss-120b,Judaism,Judaism,,,25,0.406,groq_api
+popqa-2181704,openai/gpt-oss-120b,Manga artist,Manga artist,,,26,0.3317,groq_api
+popqa-1566943,openai/gpt-oss-120b,Lviv.,Lviv.,,,37,0.3612,groq_api
+popqa-601728,openai/gpt-oss-120b,I don't know.,I don't know.,,,49,0.376,groq_api
+popqa-1182127,openai/gpt-oss-120b,I don't know.,I don't know.,,,96,0.479,groq_api
+popqa-5341182,openai/gpt-oss-120b,S. R. Prabhu,S. R. Prabhu,,,98,0.5725,groq_api
+popqa-1208048,openai/gpt-oss-120b,Football.,Football.,,,33,0.2614,groq_api
+popqa-2173537,openai/gpt-oss-120b,Anna Maria Lante della Rovere,Anna Maria Lante della Rovere,,,68,0.962,groq_api
+popqa-3423860,openai/gpt-oss-120b,Park Chan-wook,Park Chan-wook,,,86,0.4593,groq_api
+popqa-6126841,openai/gpt-oss-120b,United States,United States,,,32,0.6009,groq_api
+popqa-2837000,openai/gpt-oss-120b,I don't know.,I don't know.,,,77,0.2759,groq_api
+popqa-3878768,openai/gpt-oss-120b,George Harrison,George Harrison,,,56,0.3945,groq_api
+popqa-85538,openai/gpt-oss-120b,I don't know.,I don't know.,,,68,0.4282,groq_api
+popqa-1038213,openai/gpt-oss-120b,Michael Oblowitz,Michael Oblowitz,,,93,0.3405,groq_api
+popqa-493880,openai/gpt-oss-120b,Gordon Chan,Gordon Chan,,,55,0.4662,groq_api
+popqa-3238609,openai/gpt-oss-120b,Highlife.,Highlife.,,,55,0.3992,groq_api
+popqa-4371247,openai/gpt-oss-120b,Jake Kasdan,Jake Kasdan,,,62,0.4362,groq_api
+popqa-5312652,openai/gpt-oss-120b,Reggae.,Reggae.,,,72,0.2755,groq_api
+popqa-6192469,openai/gpt-oss-120b,Opera.,Opera.,,,42,0.2837,groq_api
+popqa-3689415,openai/gpt-oss-120b,I don't know.,I don't know.,,,34,0.3541,groq_api
+popqa-2669469,openai/gpt-oss-120b,Himanshu Sharma,Himanshu Sharma,,,44,0.2105,groq_api
+popqa-6366281,openai/gpt-oss-120b,Alice of Lusignan,Alice of Lusignan,,,127,0.3699,groq_api
+popqa-993118,openai/gpt-oss-120b,Won Shin‑yeon,Won Shin‑yeon,,,68,0.5136,groq_api
+popqa-5584852,openai/gpt-oss-120b,I don't know.,I don't know.,,,49,0.3823,groq_api
+popqa-2680672,openai/gpt-oss-120b,Scott McGehee and David Siegel,Scott McGehee and David Siegel,,,78,0.5202,groq_api
+popqa-606374,openai/gpt-oss-120b,Pop.,Pop.,,,32,0.4471,groq_api
+popqa-1816280,openai/gpt-oss-120b,Michael Riley,Michael Riley,,,72,0.2383,groq_api
+popqa-1652607,openai/gpt-oss-120b,Christopher Nolan,Christopher Nolan,,,25,0.3277,groq_api
+popqa-6302842,openai/gpt-oss-120b,Oliver Stone,Oliver Stone,,,39,0.1977,groq_api
+popqa-4900350,openai/gpt-oss-120b,I don't know.,I don't know.,,,75,0.5213,groq_api
+popqa-268976,openai/gpt-oss-120b,Jan Campert,Jan Campert,,,45,0.3695,groq_api
+popqa-1781815,openai/gpt-oss-120b,,,,,128,0.3886,groq_api
+popqa-1683089,openai/gpt-oss-120b,Reid Hoffman,Reid Hoffman,,,25,0.1653,groq_api
+popqa-2867800,openai/gpt-oss-120b,I don't know.,I don't know.,,,56,0.4135,groq_api
+popqa-1237971,openai/gpt-oss-120b,Mitchell Leisen,Mitchell Leisen,,,36,0.4674,groq_api
+popqa-4265255,openai/gpt-oss-120b,Politician.,Politician.,,,39,0.493,groq_api
+popqa-4331173,openai/gpt-oss-120b,I don't know.,I don't know.,,,73,0.4585,groq_api
+popqa-561379,openai/gpt-oss-120b,I don't know.,I don't know.,,,73,0.4999,groq_api
+popqa-1141199,openai/gpt-oss-120b,Beethoven,Beethoven,,,35,0.2175,groq_api
+popqa-2198171,openai/gpt-oss-120b,Robert Mark Kamen,Robert Mark Kamen,,,84,0.4626,groq_api
+popqa-6025553,openai/gpt-oss-120b,I don't know.,I don't know.,,,77,0.3704,groq_api
+popqa-650179,openai/gpt-oss-120b,Composer,Composer,,,24,0.4155,groq_api
+popqa-468395,openai/gpt-oss-120b,I don't know.,I don't know.,,,62,0.4902,groq_api
+popqa-589254,openai/gpt-oss-120b,David S. Goyer,David S. Goyer,,,51,0.2642,groq_api
+popqa-1327142,openai/gpt-oss-120b,Football.,Football.,,,25,0.1755,groq_api
+popqa-4290975,openai/gpt-oss-120b,I don't know.,I don't know.,,,54,0.3988,groq_api
+popqa-689074,openai/gpt-oss-120b,Mark V. Smith,Mark V. Smith,,,86,0.2667,groq_api
+popqa-1405876,openai/gpt-oss-120b,Bolivia,Bolivia,,,29,0.2044,groq_api
+popqa-6159701,openai/gpt-oss-120b,Nat Levine,Nat Levine,,,52,0.1931,groq_api
+popqa-2590251,openai/gpt-oss-120b,Robert K. Weiss,Robert K. Weiss,,,62,0.4048,groq_api
+popqa-5990053,openai/gpt-oss-120b,Aphex Twin,Aphex Twin,,,76,0.2524,groq_api
+popqa-6308524,openai/gpt-oss-120b,Bob Balaban,Bob Balaban,,,34,0.4191,groq_api
+popqa-325841,openai/gpt-oss-120b,Bourges,Bourges,,,75,0.5074,groq_api
+popqa-1367376,openai/gpt-oss-120b,Horror,Horror,,,57,0.4688,groq_api
+popqa-3987120,openai/gpt-oss-120b,Istanbul,Istanbul,,,23,0.4001,groq_api
+popqa-5315051,openai/gpt-oss-120b,I don't know.,I don't know.,,,28,0.1807,groq_api
+popqa-312966,openai/gpt-oss-120b,Federico Fellini,Federico Fellini,,,93,0.5038,groq_api
+popqa-2385440,openai/gpt-oss-120b,Dusty Rhodes,Dusty Rhodes,,,33,0.2115,groq_api
+popqa-5965529,openai/gpt-oss-120b,Coming-of-age comedy-drama,Coming-of-age comedy-drama,,,52,0.5096,groq_api
+popqa-1820354,openai/gpt-oss-120b,David L. Cunningham,David L. Cunningham,,,79,0.5138,groq_api
+popqa-4315768,openai/gpt-oss-120b,United States,United States,,,35,0.1607,groq_api
+popqa-3195572,openai/gpt-oss-120b,David A. Glover,David A. Glover,,,59,0.4717,groq_api
+popqa-5459792,openai/gpt-oss-120b,Megan Mayhew Berg,Megan Mayhew Berg,,,50,0.217,groq_api
+popqa-1576553,openai/gpt-oss-120b,I don't know.,I don't know.,,,29,0.4106,groq_api
+popqa-5489994,openai/gpt-oss-120b,Protestant Christianity,Protestant Christianity,,,67,0.5025,groq_api
+popqa-4591787,openai/gpt-oss-120b,Moama,Moama,,,60,0.4752,groq_api
+popqa-4280000,openai/gpt-oss-120b,Baroque.,Baroque.,,,25,0.3515,groq_api
+popqa-2155451,openai/gpt-oss-120b,Singer,Singer,,,33,0.4325,groq_api
+popqa-3047606,openai/gpt-oss-120b,,,,,128,0.5711,groq_api
+popqa-2490193,openai/gpt-oss-120b,Sitcom.,Sitcom.,,,30,0.3602,groq_api
+popqa-2085702,openai/gpt-oss-120b,Sam Zimbalist,Sam Zimbalist,,,36,0.431,groq_api
+popqa-1945024,openai/gpt-oss-120b,Mahesh Bhatt,Mahesh Bhatt,,,83,0.4503,groq_api
+popqa-5584661,openai/gpt-oss-120b,Tyler Joseph,Tyler Joseph,,,39,0.3464,groq_api
+popqa-4482534,openai/gpt-oss-120b,Paris,Paris,,,39,0.3856,groq_api
+popqa-1227698,openai/gpt-oss-120b,Bill Aucoin,Bill Aucoin,,,112,0.4544,groq_api
+popqa-6305221,openai/gpt-oss-120b,Theodore Sturgeon,Theodore Sturgeon,,,24,0.1643,groq_api
+popqa-6493916,openai/gpt-oss-120b,United States,United States,,,35,0.3618,groq_api
+popqa-778964,openai/gpt-oss-120b,Tunisia,Tunisia,,,24,0.1338,groq_api
+popqa-2381396,openai/gpt-oss-120b,Victoria.,Victoria.,,,22,0.322,groq_api
+popqa-5812793,openai/gpt-oss-120b,Michele H. H.,Michele H. H.,,,78,0.3747,groq_api
+popqa-4760447,openai/gpt-oss-120b,Television presenter.,Television presenter.,,,35,0.4258,groq_api
+popqa-3888188,openai/gpt-oss-120b,Robert Wise,Robert Wise,,,107,0.6658,groq_api
+popqa-1657474,openai/gpt-oss-120b,Walter Gretzky,Walter Gretzky,,,23,0.3285,groq_api
+popqa-1138488,openai/gpt-oss-120b,Kristen Anderson‑Lopez and Robert Lopez,Kristen Anderson‑Lopez and Robert Lopez,,,71,0.4211,groq_api
+popqa-6101642,openai/gpt-oss-120b,Edward Small,Edward Small,,,63,0.4776,groq_api
+popqa-5156801,openai/gpt-oss-120b,Catholicism,Catholicism,,,37,0.1972,groq_api
+popqa-6290198,openai/gpt-oss-120b,Emperor Tenmu,Emperor Tenmu,,,57,0.2078,groq_api
+popqa-2108675,openai/gpt-oss-120b,Eurodisco.,Eurodisco.,,,32,0.1815,groq_api
+popqa-2088053,openai/gpt-oss-120b,Bodybuilding,Bodybuilding,,,40,0.1706,groq_api
+popqa-243029,openai/gpt-oss-120b,I don't know.,I don't know.,,,44,0.4456,groq_api
+popqa-2250993,openai/gpt-oss-120b,Poet.,Poet.,,,26,0.1956,groq_api
+popqa-74884,openai/gpt-oss-120b,Disco,Disco,,,49,0.4716,groq_api
+popqa-2480274,openai/gpt-oss-120b,Howard Benson,Howard Benson,,,54,0.3958,groq_api
+popqa-5725044,openai/gpt-oss-120b,Istanbul,Istanbul,,,29,0.1465,groq_api
+popqa-5420456,openai/gpt-oss-120b,K. S. S. R. K.,K. S. S. R. K.,,,85,0.2924,groq_api
+popqa-2551213,openai/gpt-oss-120b,Knut Hamsun,Knut Hamsun,,,64,0.4147,groq_api
+popqa-285881,openai/gpt-oss-120b,Jean Racine,Jean Racine,,,23,0.1629,groq_api
+popqa-1446642,openai/gpt-oss-120b,Film director.,Film director.,,,35,0.6245,groq_api
+popqa-1504893,openai/gpt-oss-120b,Christopher Tyng,Christopher Tyng,,,33,0.5598,groq_api
+popqa-666358,openai/gpt-oss-120b,Mario Van Peebles,Mario Van Peebles,,,89,0.713,groq_api
+popqa-4739577,openai/gpt-oss-120b,I don't know.,I don't know.,,,81,0.2867,groq_api
+popqa-2665068,openai/gpt-oss-120b,Robert Altman,Robert Altman,,,113,0.3977,groq_api
+popqa-1941,openai/gpt-oss-120b,Hallsberg Municipality.,Hallsberg Municipality.,,,43,0.4702,groq_api
+popqa-1909249,openai/gpt-oss-120b,Novel,Novel,,,58,0.2395,groq_api
+popqa-540848,openai/gpt-oss-120b,I don't know.,I don't know.,,,79,0.4471,groq_api
+popqa-1085889,openai/gpt-oss-120b,Zachary Donohue,Zachary Donohue,,,37,0.1914,groq_api
+popqa-3654180,openai/gpt-oss-120b,Stephen Milburn Anderson,Stephen Milburn Anderson,,,65,0.3561,groq_api
+popqa-4767525,openai/gpt-oss-120b,Stephen King,Stephen King,,,21,0.3241,groq_api
+popqa-632385,openai/gpt-oss-120b,Joe Dante,Joe Dante,,,21,1.016,groq_api
+popqa-329810,openai/gpt-oss-120b,Robert Rossen,Robert Rossen,,,128,0.7711,groq_api
+popqa-5945781,openai/gpt-oss-120b,John D. MacDonald,John D. MacDonald,,,95,1.9231,groq_api
+popqa-1001163,openai/gpt-oss-120b,David Sedaris,David Sedaris,,,23,0.7544,groq_api
+popqa-3479252,openai/gpt-oss-120b,I don't know.,I don't know.,,,45,0.4058,groq_api
+popqa-1562438,openai/gpt-oss-120b,Marshall Islands,Marshall Islands,,,27,0.3251,groq_api
+popqa-1887723,openai/gpt-oss-120b,Nikolai Rimsky‑Korsakov,Nikolai Rimsky‑Korsakov,,,95,0.3175,groq_api
+popqa-4741585,openai/gpt-oss-120b,Farmer.,Farmer.,,,57,0.2663,groq_api
+popqa-6388189,openai/gpt-oss-120b,I don't know.,I don't know.,,,22,0.7985,groq_api
+popqa-4915538,openai/gpt-oss-120b,Trier,Trier,,,39,0.4589,groq_api
+popqa-5026333,openai/gpt-oss-120b,Finneas O'Connell,Finneas O'Connell,,,98,0.3321,groq_api
+popqa-588420,openai/gpt-oss-120b,Brian Grazer,Brian Grazer,,,62,0.435,groq_api
+popqa-671587,openai/gpt-oss-120b,Jon Favreau,Jon Favreau,,,25,0.3401,groq_api
+popqa-6533971,openai/gpt-oss-120b,,,,,128,0.6578,groq_api
+popqa-1068785,openai/gpt-oss-120b,Katherine J. McCoy,Katherine J. McCoy,,,80,0.4487,groq_api
+popqa-569345,openai/gpt-oss-120b,United States,United States,,,33,0.9034,groq_api
+popqa-4628474,openai/gpt-oss-120b,Woody Allen,Woody Allen,,,34,0.7391,groq_api
+popqa-6415231,openai/gpt-oss-120b,Mike Kelley,Mike Kelley,,,61,0.214,groq_api
+popqa-2197943,openai/gpt-oss-120b,I don't know.,I don't know.,,,21,0.3211,groq_api
+popqa-2982700,openai/gpt-oss-120b,I don't know.,I don't know.,,,47,0.2541,groq_api
+popqa-55383,openai/gpt-oss-120b,Christianity,Christianity,,,20,0.1509,groq_api
+popqa-284236,openai/gpt-oss-120b,James Ponsoldt and Tom McCarthy,James Ponsoldt and Tom McCarthy,,,82,0.4507,groq_api
+popqa-5046496,openai/gpt-oss-120b,I don't know.,I don't know.,,,71,0.6303,groq_api
+popqa-879565,openai/gpt-oss-120b,Charles Xavier,Charles Xavier,,,40,0.3959,groq_api
+popqa-2806266,openai/gpt-oss-120b,Cory Doctorow,Cory Doctorow,,,30,0.4181,groq_api
+popqa-1722071,openai/gpt-oss-120b,Vestal Virgin,Vestal Virgin,,,26,0.2343,groq_api
+popqa-5278055,openai/gpt-oss-120b,John H. McGowan,John H. McGowan,,,51,0.2327,groq_api
+popqa-1983309,openai/gpt-oss-120b,George Seaton,George Seaton,,,23,0.4588,groq_api
+popqa-3714873,openai/gpt-oss-120b,Rhea Perlman,Rhea Perlman,,,56,0.4336,groq_api
+popqa-5884629,openai/gpt-oss-120b,I don't know.,I don't know.,,,61,0.4602,groq_api
+popqa-1746948,openai/gpt-oss-120b,Dean Devlin,Dean Devlin,,,82,0.4546,groq_api
+popqa-4990707,openai/gpt-oss-120b,Chicago,Chicago,,,41,0.1677,groq_api
+popqa-1051164,openai/gpt-oss-120b,,,,,128,0.5888,groq_api
+popqa-6082176,openai/gpt-oss-120b,United States,United States,,,28,0.4572,groq_api
+popqa-3825824,openai/gpt-oss-120b,"Columbia, South Carolina","Columbia, South Carolina",,,40,0.3746,groq_api
+popqa-4918133,openai/gpt-oss-120b,I don't know.,I don't know.,,,58,0.473,groq_api
+popqa-5139062,openai/gpt-oss-120b,Caroline Benn,Caroline Benn,,,54,0.2465,groq_api
+popqa-6531245,openai/gpt-oss-120b,Tomonobu Itagaki,Tomonobu Itagaki,,,70,0.5297,groq_api
+popqa-559571,openai/gpt-oss-120b,Hal Kanter,Hal Kanter,,,43,0.227,groq_api
+popqa-5895957,openai/gpt-oss-120b,Leeuwarden,Leeuwarden,,,29,0.3846,groq_api
+popqa-6213518,openai/gpt-oss-120b,I don't know.,I don't know.,,,78,0.4108,groq_api
+popqa-203286,openai/gpt-oss-120b,"Tokyo, Japan","Tokyo, Japan",,,40,0.3685,groq_api
+popqa-781598,openai/gpt-oss-120b,David Heyman,David Heyman,,,53,0.242,groq_api
+popqa-6340057,openai/gpt-oss-120b,Ice hockey,Ice hockey,,,37,0.3563,groq_api
+popqa-3467867,openai/gpt-oss-120b,Ann Patchett,Ann Patchett,,,25,0.1683,groq_api
+popqa-4861552,openai/gpt-oss-120b,Megan,Megan,,,128,0.7163,groq_api
+popqa-4516392,openai/gpt-oss-120b,Lynchburg,Lynchburg,,,110,0.5076,groq_api
+popqa-4904216,openai/gpt-oss-120b,André Messager,André Messager,,,82,0.3204,groq_api
+popqa-610091,openai/gpt-oss-120b,I don't know.,I don't know.,,,47,0.4967,groq_api
+popqa-4409015,openai/gpt-oss-120b,Michael,Michael,,,128,0.3577,groq_api
+popqa-1974999,openai/gpt-oss-120b,Rabbi Shneur Zalman of Liadi,Rabbi Shneur Zalman of Liadi,,,39,0.4613,groq_api
+popqa-2584513,openai/gpt-oss-120b,Robert Kirkman,Robert Kirkman,,,23,0.4368,groq_api
+popqa-2734110,openai/gpt-oss-120b,I don't know.,I don't know.,,,83,0.5648,groq_api
+popqa-5021556,openai/gpt-oss-120b,Philadelphia,Philadelphia,,,23,0.1983,groq_api
+popqa-3287643,openai/gpt-oss-120b,Actor,Actor,,,22,0.2912,groq_api
+popqa-5072270,openai/gpt-oss-120b,Fantasy.,Fantasy.,,,38,0.6666,groq_api
+popqa-1729013,openai/gpt-oss-120b,Ronald D. Moore and Brannon Braga,Ronald D. Moore and Brannon Braga,,,56,0.22,groq_api
+popqa-6029812,openai/gpt-oss-120b,Megan Abbott,Megan Abbott,,,116,0.5542,groq_api
+popqa-4107960,openai/gpt-oss-120b,I don't know.,I don't know.,,,52,0.392,groq_api
+popqa-1554687,openai/gpt-oss-120b,Tagawa Matsu,Tagawa Matsu,,,63,0.4374,groq_api
+popqa-2836661,openai/gpt-oss-120b,Edmund Crispin,Edmund Crispin,,,24,0.1636,groq_api
+popqa-5346275,openai/gpt-oss-120b,Robert Crais,Robert Crais,,,69,0.5379,groq_api
+popqa-1611420,openai/gpt-oss-120b,Soccer,Soccer,,,29,0.1813,groq_api
+popqa-5918227,openai/gpt-oss-120b,Robert Altman,Robert Altman,,,58,0.4873,groq_api
+popqa-774480,openai/gpt-oss-120b,"Laishevsky District, Tatarstan.","Laishevsky District, Tatarstan.",,,54,0.4718,groq_api
+popqa-1159857,openai/gpt-oss-120b,Joe Hahn,Joe Hahn,,,50,0.3836,groq_api
+popqa-4269063,openai/gpt-oss-120b,,,,,128,0.3928,groq_api
+popqa-2935603,openai/gpt-oss-120b,Art Linson,Art Linson,,,77,0.4431,groq_api
+popqa-414447,openai/gpt-oss-120b,Michael J. McCarthy,Michael J. McCarthy,,,54,0.202,groq_api
+popqa-917458,openai/gpt-oss-120b,Former Nebraska state senator.,Former Nebraska state senator.,,,56,0.4128,groq_api
+popqa-1826568,openai/gpt-oss-120b,Podgorica,Podgorica,,,23,0.2272,groq_api
+popqa-4689711,openai/gpt-oss-120b,The Hague,The Hague,,,71,0.2373,groq_api
+popqa-92163,openai/gpt-oss-120b,I don't know.,I don't know.,,,123,0.5633,groq_api
+popqa-3958710,openai/gpt-oss-120b,I don't know.,I don't know.,,,80,0.5225,groq_api
+popqa-1465433,openai/gpt-oss-120b,Alex Ross Perry,Alex Ross Perry,,,74,0.5072,groq_api
+popqa-5901293,openai/gpt-oss-120b,Finland,Finland,,,17,0.3477,groq_api
+popqa-534816,openai/gpt-oss-120b,Annapolis,Annapolis,,,24,0.1463,groq_api
+popqa-734608,openai/gpt-oss-120b,Jacques Tourneur,Jacques Tourneur,,,31,0.2139,groq_api
+popqa-1022353,openai/gpt-oss-120b,Montpelier,Montpelier,,,25,0.3383,groq_api
+popqa-3157421,openai/gpt-oss-120b,Red and black,Red and black,,,29,0.3388,groq_api
+popqa-6316142,openai/gpt-oss-120b,Japan,Japan,,,24,0.4031,groq_api
+popqa-178508,openai/gpt-oss-120b,I don't know.,I don't know.,,,80,0.5216,groq_api
+popqa-5913237,openai/gpt-oss-120b,Javier Navarrete,Javier Navarrete,,,62,0.465,groq_api
+popqa-206780,openai/gpt-oss-120b,Catherine Hardwicke,Catherine Hardwicke,,,36,0.4236,groq_api
+popqa-5196161,openai/gpt-oss-120b,I don't know.,I don't know.,,,35,0.1922,groq_api
+popqa-1393634,openai/gpt-oss-120b,Mark Rosenthal and Lawrence Konner,Mark Rosenthal and Lawrence Konner,,,49,0.3923,groq_api
+popqa-2341714,openai/gpt-oss-120b,,,,,128,0.5704,groq_api
+popqa-204496,openai/gpt-oss-120b,Science fiction.,Science fiction.,,,34,0.4632,groq_api
+popqa-5915554,openai/gpt-oss-120b,Otto Preminger,Otto Preminger,,,34,0.2089,groq_api
+popqa-292838,openai/gpt-oss-120b,Michael J. Werner,Michael J. Werner,,,84,0.5091,groq_api
+popqa-3096510,openai/gpt-oss-120b,Indie rock.,Indie rock.,,,39,0.5075,groq_api
+popqa-1046069,openai/gpt-oss-120b,Kemi Lala,Kemi Lala,,,128,0.5958,groq_api
+popqa-2426501,openai/gpt-oss-120b,Dwayne Johnson,Dwayne Johnson,,,71,0.4064,groq_api
+popqa-801894,openai/gpt-oss-120b,Santo Domingo.,Santo Domingo.,,,26,0.3356,groq_api
+popqa-5223929,openai/gpt-oss-120b,I don't know.,I don't know.,,,81,0.4494,groq_api
+popqa-1684735,openai/gpt-oss-120b,Düsseldorf.,Düsseldorf.,,,47,0.2592,groq_api
+popqa-1451981,openai/gpt-oss-120b,Writer,Writer,,,45,0.2312,groq_api
+popqa-4205838,openai/gpt-oss-120b,Frank Launder,Frank Launder,,,57,0.2604,groq_api
+popqa-2175983,openai/gpt-oss-120b,Footballer,Footballer,,,48,0.2249,groq_api
+popqa-5600889,openai/gpt-oss-120b,Actor,Actor,,,24,0.4888,groq_api
+popqa-1423912,openai/gpt-oss-120b,American football,American football,,,29,0.1896,groq_api
+popqa-71822,openai/gpt-oss-120b,I don't know.,I don't know.,,,40,0.1784,groq_api
+popqa-1487383,openai/gpt-oss-120b,Conductor.,Conductor.,,,40,0.3688,groq_api
+popqa-5058126,openai/gpt-oss-120b,Vallabhi,Vallabhi,,,42,0.3705,groq_api
+popqa-6002000,openai/gpt-oss-120b,Science fiction,Science fiction,,,59,0.4104,groq_api
+popqa-2876983,openai/gpt-oss-120b,Journalist.,Journalist.,,,41,0.3788,groq_api
+popqa-4983702,openai/gpt-oss-120b,Zofingen,Zofingen,,,28,0.3547,groq_api
+popqa-2912283,openai/gpt-oss-120b,Joshua Michael Stern,Joshua Michael Stern,,,28,0.4513,groq_api
+popqa-1000655,openai/gpt-oss-120b,I don't know.,I don't know.,,,79,0.599,groq_api
+popqa-5845627,openai/gpt-oss-120b,I don't know.,I don't know.,,,58,0.6099,groq_api
+popqa-5901620,openai/gpt-oss-120b,I don't know.,I don't know.,,,46,0.4732,groq_api
+popqa-5015775,openai/gpt-oss-120b,New Delhi,New Delhi,,,23,0.1491,groq_api
+popqa-5674250,openai/gpt-oss-120b,I don't know.,I don't know.,,,61,0.6529,groq_api
+popqa-1980835,openai/gpt-oss-120b,Alfonso Cuarón,Alfonso Cuarón,,,70,0.5353,groq_api
+popqa-6323540,openai/gpt-oss-120b,Penny Marshall,Penny Marshall,,,27,0.351,groq_api
+popqa-2840865,openai/gpt-oss-120b,volleyball,volleyball,,,52,0.3887,groq_api
+popqa-5762836,openai/gpt-oss-120b,Historical biography,Historical biography,,,49,0.371,groq_api
+popqa-4455734,openai/gpt-oss-120b,Jim Sheridan,Jim Sheridan,,,40,0.4869,groq_api
+popqa-782698,openai/gpt-oss-120b,Horror.,Horror.,,,22,0.1597,groq_api
+popqa-1556434,openai/gpt-oss-120b,Science fantasy,Science fantasy,,,28,0.4068,groq_api
+popqa-481133,openai/gpt-oss-120b,I don't know.,I don't know.,,,46,0.1766,groq_api
+popqa-5906208,openai/gpt-oss-120b,Sarah Dessen,Sarah Dessen,,,60,0.4098,groq_api
+popqa-4374533,openai/gpt-oss-120b,I don't know.,I don't know.,,,35,0.1973,groq_api
+popqa-3817483,openai/gpt-oss-120b,Poland,Poland,,,29,0.2277,groq_api
+popqa-1567993,openai/gpt-oss-120b,I don't know.,I don't know.,,,45,0.4702,groq_api
+popqa-6269853,openai/gpt-oss-120b,French naturalist.,French naturalist.,,,35,0.3155,groq_api
+popqa-3768945,openai/gpt-oss-120b,Jeff Abbott,Jeff Abbott,,,53,0.2575,groq_api
+popqa-5796224,openai/gpt-oss-120b,Christianity,Christianity,,,51,0.2184,groq_api
+popqa-3626526,openai/gpt-oss-120b,Danny Boyle,Danny Boyle,,,29,0.3809,groq_api
+popqa-2646541,openai/gpt-oss-120b,Anita Loos,Anita Loos,,,31,0.1518,groq_api
+popqa-3354763,openai/gpt-oss-120b,Islam,Islam,,,17,0.1197,groq_api
+popqa-3360673,openai/gpt-oss-120b,I don't know.,I don't know.,,,36,0.4248,groq_api
+popqa-2761782,openai/gpt-oss-120b,,,,,128,0.3753,groq_api
+popqa-358526,openai/gpt-oss-120b,George Frideric Handel,George Frideric Handel,,,45,0.2286,groq_api
+popqa-1861569,openai/gpt-oss-120b,Jean‑Pierre Jeunet and Guillaume Laurant,Jean‑Pierre Jeunet and Guillaume Laurant,,,95,0.3377,groq_api
+popqa-5988231,openai/gpt-oss-120b,Tim Powers,Tim Powers,,,21,0.4421,groq_api
+popqa-307811,openai/gpt-oss-120b,Lucerne,Lucerne,,,26,0.4122,groq_api
+popqa-3813005,openai/gpt-oss-120b,I don't know.,I don't know.,,,47,0.4935,groq_api
+popqa-2104040,openai/gpt-oss-120b,James Cameron,James Cameron,,,128,0.8385,groq_api
+popqa-5878640,openai/gpt-oss-120b,John C. Maxwell,John C. Maxwell,,,58,0.2134,groq_api
+popqa-37343,openai/gpt-oss-120b,Jang Jin,Jang Jin,,,48,0.2228,groq_api
+popqa-5000573,openai/gpt-oss-120b,Bruce McCulloch,Bruce McCulloch,,,65,0.2695,groq_api
+popqa-5826158,openai/gpt-oss-120b,"John Fane, 7th Earl of Westmorland","John Fane, 7th Earl of Westmorland",,,62,0.4119,groq_api
+popqa-437612,openai/gpt-oss-120b,Plymouth,Plymouth,,,52,0.529,groq_api
+popqa-755988,openai/gpt-oss-120b,John H. McIntyre,John H. McIntyre,,,67,0.5199,groq_api
+nq-3480,openai/gpt-oss-120b,Season 5 premiere (episode 1).,Season 5 premiere (episode 1).,,,85,0.3031,groq_api
+nq-759,openai/gpt-oss-120b,Ella Fitzgerald,Ella Fitzgerald,,,53,0.2384,groq_api
+nq-32,openai/gpt-oss-120b,Dave Gahan,Dave Gahan,,,24,0.1691,groq_api
+nq-1536,openai/gpt-oss-120b,,,,,128,0.3852,groq_api
+nq-411,openai/gpt-oss-120b,,,,,128,0.546,groq_api
+nq-594,openai/gpt-oss-120b,Katherine LaNasa,Katherine LaNasa,,,103,0.2968,groq_api
+nq-1117,openai/gpt-oss-120b,"George Washington, Thomas Jefferson, John Adams, Benjamin Franklin, James Madison, Alexander Hamilton, John Jay","George Washington, Thomas Jefferson, John Adams, Benjamin Franklin, James Madison, Alexander Hamilton, John Jay",,,59,0.217,groq_api
+nq-2997,openai/gpt-oss-120b,Rob Reiner,Rob Reiner,,,23,0.3228,groq_api
+nq-1611,openai/gpt-oss-120b,100,100,,,18,0.1216,groq_api
+nq-1565,openai/gpt-oss-120b,"$174,000 per year","$174,000 per year",,,28,0.3549,groq_api
+nq-1053,openai/gpt-oss-120b,Century 16,Century 16,,,61,0.48,groq_api
+nq-679,openai/gpt-oss-120b,Stephen Colbert,Stephen Colbert,,,52,0.4296,groq_api
+nq-1084,openai/gpt-oss-120b,1948,1948,,,47,0.3228,groq_api
+nq-1108,openai/gpt-oss-120b,Iron oxidizes to form rust (hydrated iron(III) oxide).,Iron oxidizes to form rust (hydrated iron(III) oxide).,,,36,1.0331,groq_api
+nq-402,openai/gpt-oss-120b,Vicente Fox,Vicente Fox,,,28,0.3389,groq_api
+nq-1080,openai/gpt-oss-120b,I don't know.,I don't know.,,,99,0.6942,groq_api
+nq-790,openai/gpt-oss-120b,Alphonse Mucha,Alphonse Mucha,,,59,0.5087,groq_api
+nq-752,openai/gpt-oss-120b,Michelangelo,Michelangelo,,,18,0.4999,groq_api
+nq-1001,openai/gpt-oss-120b,Andrew Bynum,Andrew Bynum,,,91,0.5301,groq_api
+nq-3329,openai/gpt-oss-120b,"Amitabh Bachchan, Ajay Devgn, Akshay Kumar, Sunil Shetty, and Sonu Sood.","Amitabh Bachchan, Ajay Devgn, Akshay Kumar, Sunil Shetty, and Sonu Sood.",,,96,0.4904,groq_api
+nq-2218,openai/gpt-oss-120b,imperator,imperator,,,35,0.1541,groq_api
+nq-1164,openai/gpt-oss-120b,Justin Fields,Justin Fields,,,25,0.2154,groq_api
+nq-2981,openai/gpt-oss-120b,I don't know.,I don't know.,,,28,0.3477,groq_api
+nq-527,openai/gpt-oss-120b,William the Conqueror,William the Conqueror,,,28,0.349,groq_api
+nq-976,openai/gpt-oss-120b,The Eagles,The Eagles,,,34,0.4681,groq_api
+nq-2487,openai/gpt-oss-120b,"Allegiant Stadium in Las Vegas, Nevada.","Allegiant Stadium in Las Vegas, Nevada.",,,43,0.1793,groq_api
+nq-26,openai/gpt-oss-120b,R. H. Thomson,R. H. Thomson,,,58,0.4853,groq_api
+nq-1395,openai/gpt-oss-120b,James,James,,,19,0.1663,groq_api
+nq-3556,openai/gpt-oss-120b,Consumers and producers,Consumers and producers,,,30,0.1816,groq_api
+nq-3438,openai/gpt-oss-120b,Christopher Columbus,Christopher Columbus,,,23,0.3295,groq_api
+nq-3082,openai/gpt-oss-120b,,,,,128,0.6363,groq_api
+nq-2968,openai/gpt-oss-120b,,,,,128,0.3883,groq_api
+nq-1052,openai/gpt-oss-120b,To define and punish crimes.,To define and punish crimes.,,,20,0.2705,groq_api
+nq-1206,openai/gpt-oss-120b,England,England,,,30,0.1788,groq_api
+nq-1947,openai/gpt-oss-120b,architectural orders,architectural orders,,,33,0.3379,groq_api
+nq-2697,openai/gpt-oss-120b,Sperm and ova (egg cells),Sperm and ova (egg cells),,,33,0.442,groq_api
+nq-2854,openai/gpt-oss-120b,North America,North America,,,23,0.4477,groq_api
+nq-764,openai/gpt-oss-120b,In the retina.,In the retina.,,,24,0.3299,groq_api
+nq-1909,openai/gpt-oss-120b,"May 19 , 2019","May 19 , 2019",,,65,0.2682,groq_api
+nq-2942,openai/gpt-oss-120b,Thomas O. Chisholm,Thomas O. Chisholm,,,30,0.4114,groq_api
+nq-325,openai/gpt-oss-120b,I don't know.,I don't know.,,,44,0.4696,groq_api
+nq-251,openai/gpt-oss-120b,The 1824 election and ensuing factional splits.,The 1824 election and ensuing factional splits.,,,68,0.4929,groq_api
+nq-1582,openai/gpt-oss-120b,The Queen of Hearts,The Queen of Hearts,,,48,0.455,groq_api
+nq-3109,openai/gpt-oss-120b,I don't know.,I don't know.,,,27,0.3693,groq_api
+nq-1114,openai/gpt-oss-120b,TOEFL,TOEFL,,,23,0.3252,groq_api
+nq-857,openai/gpt-oss-120b,Chicken patty.,Chicken patty.,,,24,0.1379,groq_api
+nq-3401,openai/gpt-oss-120b,lakh,lakh,,,23,0.4419,groq_api
+nq-1618,openai/gpt-oss-120b,Yangtze River Valley and Pearl River Delta,Yangtze River Valley and Pearl River Delta,,,65,0.6606,groq_api
+nq-3526,openai/gpt-oss-120b,private sector,private sector,,,46,0.2058,groq_api
+nq-314,openai/gpt-oss-120b,April 2019,April 2019,,,43,0.3929,groq_api
+nq-2548,openai/gpt-oss-120b,Royal fortified residence and seat of power.,Royal fortified residence and seat of power.,,,45,0.3911,groq_api
+nq-432,openai/gpt-oss-120b,"March 26, 1973","March 26, 1973",,,37,0.1954,groq_api
+nq-965,openai/gpt-oss-120b,May 10 1940.,May 10 1940.,,,39,0.3602,groq_api
+nq-2552,openai/gpt-oss-120b,Rashidun Caliphate,Rashidun Caliphate,,,51,0.226,groq_api
+nq-2110,openai/gpt-oss-120b,"May 12, 2016","May 12, 2016",,,33,0.3567,groq_api
+nq-1116,openai/gpt-oss-120b,2019,2019,,,31,0.3676,groq_api
+nq-811,openai/gpt-oss-120b,1994,1994,,,16,0.3134,groq_api
+nq-211,openai/gpt-oss-120b,Capillary action draws it upward.,Capillary action draws it upward.,,,21,0.3977,groq_api
+nq-2484,openai/gpt-oss-120b,Los Angeles Memorial Coliseum.,Los Angeles Memorial Coliseum.,,,46,0.7974,groq_api
+nq-3020,openai/gpt-oss-120b,MIT's Multics project.,MIT's Multics project.,,,76,0.5823,groq_api
+nq-2933,openai/gpt-oss-120b,"Shahada, Salat, Zakat, Sawm, Hajj","Shahada, Salat, Zakat, Sawm, Hajj",,,29,0.1429,groq_api
+nq-1995,openai/gpt-oss-120b,82,82,,,24,0.1833,groq_api
+nq-3539,openai/gpt-oss-120b,English occupational name.,English occupational name.,,,30,0.6906,groq_api
+nq-2651,openai/gpt-oss-120b,Atom,Atom,,,38,0.4368,groq_api
+nq-33,openai/gpt-oss-120b,New Orleans.,New Orleans.,,,47,0.2165,groq_api
+nq-1807,openai/gpt-oss-120b,1947,1947,,,41,0.4372,groq_api
+nq-1615,openai/gpt-oss-120b,I don't know.,I don't know.,,,63,0.5296,groq_api
+nq-1862,openai/gpt-oss-120b,Johnny Cash,Johnny Cash,,,57,0.4041,groq_api
+nq-3426,openai/gpt-oss-120b,Contract manufacturing.,Contract manufacturing.,,,21,0.1665,groq_api
+nq-1957,openai/gpt-oss-120b,Warren Hastings,Warren Hastings,,,27,0.1788,groq_api
+nq-889,openai/gpt-oss-120b,Bihar,Bihar,,,81,0.2861,groq_api
+nq-270,openai/gpt-oss-120b,2018,2018,,,43,0.2447,groq_api
+nq-2895,openai/gpt-oss-120b,A soothsayer.,A soothsayer.,,,65,0.4889,groq_api
+nq-881,openai/gpt-oss-120b,March 31 2018,March 31 2018,,,45,0.2422,groq_api
+nq-1309,openai/gpt-oss-120b,I don't know.,I don't know.,,,21,0.4133,groq_api
+nq-2185,openai/gpt-oss-120b,I don't know.,I don't know.,,,68,0.7429,groq_api
+nq-120,openai/gpt-oss-120b,November 2,November 2,,,27,0.3512,groq_api
+nq-1110,openai/gpt-oss-120b,27,27,,,19,0.1748,groq_api
+nq-999,openai/gpt-oss-120b,150; 31,150; 31,,,28,0.3403,groq_api
+nq-2507,openai/gpt-oss-120b,the kitchen,the kitchen,,,55,0.3944,groq_api
+nq-2862,openai/gpt-oss-120b,Rafael Nadal,Rafael Nadal,,,24,0.9029,groq_api
+nq-2238,openai/gpt-oss-120b,I don't know.,I don't know.,,,90,0.5085,groq_api
+nq-1345,openai/gpt-oss-120b,Tyler Lockwood,Tyler Lockwood,,,55,0.4707,groq_api
+nq-1174,openai/gpt-oss-120b,I don't know.,I don't know.,,,44,0.4498,groq_api
+nq-1765,openai/gpt-oss-120b,Missouri River,Missouri River,,,25,0.2558,groq_api
+nq-2465,openai/gpt-oss-120b,Pratham,Pratham,,,93,0.5386,groq_api
+nq-149,openai/gpt-oss-120b,Rudyard Kipling’s Indian tales.,Rudyard Kipling’s Indian tales.,,,32,0.1813,groq_api
+nq-70,openai/gpt-oss-120b,the North of Narnia,the North of Narnia,,,90,0.5453,groq_api
+nq-457,openai/gpt-oss-120b,I don't know.,I don't know.,,,74,0.4302,groq_api
+nq-1833,openai/gpt-oss-120b,,,,,128,0.6383,groq_api
+nq-196,openai/gpt-oss-120b,"M. Karunanidhi, J. Jayalalithaa, O. Panneerselvam, K. Palaniswami, M. K. Stalin.","M. Karunanidhi, J. Jayalalithaa, O. Panneerselvam, K. Palaniswami, M. K. Stalin.",,,58,0.5532,groq_api
+nq-2318,openai/gpt-oss-120b,Mining.,Mining.,,,21,0.3251,groq_api
+nq-1029,openai/gpt-oss-120b,The states (and the people).,The states (and the people).,,,30,0.1876,groq_api
+nq-93,openai/gpt-oss-120b,August 30 2015,August 30 2015,,,31,0.446,groq_api
+nq-2325,openai/gpt-oss-120b,Decomposers.,Decomposers.,,,42,0.4181,groq_api
+nq-1584,openai/gpt-oss-120b,In the Earth's crust (rock minerals).,In the Earth's crust (rock minerals).,,,30,0.3546,groq_api
+nq-573,openai/gpt-oss-120b,Article II.,Article II.,,,25,0.9233,groq_api
+nq-567,openai/gpt-oss-120b,Continental‑continental collision.,Continental‑continental collision.,,,54,0.2457,groq_api
+nq-2522,openai/gpt-oss-120b,"$221,400 per year","$221,400 per year",,,33,0.159,groq_api
+nq-3187,openai/gpt-oss-120b,Justin Timberlake,Justin Timberlake,,,27,0.4142,groq_api
+nq-1041,openai/gpt-oss-120b,pour point,pour point,,,20,0.3195,groq_api
+nq-2639,openai/gpt-oss-120b,1958,1958,,,28,0.1447,groq_api
+nq-1641,openai/gpt-oss-120b,Second Sunday in March (start) and first Sunday in November (end).,Second Sunday in March (start) and first Sunday in November (end).,,,44,0.3771,groq_api
+nq-3429,openai/gpt-oss-120b,"January 7 , 2018","January 7 , 2018",,,61,0.4868,groq_api
+nq-387,openai/gpt-oss-120b,Coleman,Coleman,,,23,0.345,groq_api
+nq-2257,openai/gpt-oss-120b,"Aisha Tyler, Shia LaBeouf, Christy Carlson Romano, Nick Spano.","Aisha Tyler, Shia LaBeouf, Christy Carlson Romano, Nick Spano.",,,71,0.3564,groq_api
+nq-2478,openai/gpt-oss-120b,Early 1990s.,Early 1990s.,,,34,0.4433,groq_api
+nq-2223,openai/gpt-oss-120b,I don't know.,I don't know.,,,28,0.4201,groq_api
+nq-1583,openai/gpt-oss-120b,neon,neon,,,31,0.4222,groq_api
+nq-1882,openai/gpt-oss-120b,The Murder of a Legend,The Murder of a Legend,,,47,0.265,groq_api
+nq-321,openai/gpt-oss-120b,"Anakin Skywalker, Obi‑Wan Kenobi, Padmé Amidala, Mace Windu, Yoda, Count Dooku, Jango Fett, Boba Fett, Ki‑Adi‑Mundi, Kit Fisto, Captain Rex.","Anakin Skywalker, Obi‑Wan Kenobi, Padmé Amidala, Mace Windu, Yoda, Count Dooku, Jango Fett, Boba Fett, Ki‑Adi‑Mundi, Kit Fisto, Captain Rex.",,,76,0.4386,groq_api
+nq-2630,openai/gpt-oss-120b,"Support, transport, storage, and photosynthesis.","Support, transport, storage, and photosynthesis.",,,24,0.3954,groq_api
+nq-3072,openai/gpt-oss-120b,1997,1997,,,24,0.4009,groq_api
+nq-3084,openai/gpt-oss-120b,5 seasons,5 seasons,,,29,0.5459,groq_api
+nq-2114,openai/gpt-oss-120b,Nick Bakay,Nick Bakay,,,46,0.2113,groq_api
+nq-2872,openai/gpt-oss-120b,Gareth Barry,Gareth Barry,,,25,0.1745,groq_api
+nq-810,openai/gpt-oss-120b,Diastema,Diastema,,,28,0.4276,groq_api
+nq-1987,openai/gpt-oss-120b,1920s–1930s,1920s–1930s,,,56,0.3945,groq_api
+nq-2934,openai/gpt-oss-120b,2002,2002,,,48,0.2267,groq_api
+nq-864,openai/gpt-oss-120b,Canada,Canada,,,47,0.2134,groq_api
+nq-949,openai/gpt-oss-120b,Felix Baumgartner,Felix Baumgartner,,,26,0.1423,groq_api
+nq-3455,openai/gpt-oss-120b,cursed prince,cursed prince,,,42,0.5138,groq_api
+nq-298,openai/gpt-oss-120b,1980,1980,,,50,0.3837,groq_api
+nq-315,openai/gpt-oss-120b,1976,1976,,,24,0.1895,groq_api
+nq-1220,openai/gpt-oss-120b,"World War I, 1917.","World War I, 1917.",,,58,0.4425,groq_api
+nq-1173,openai/gpt-oss-120b,Eddie Redmayne,Eddie Redmayne,,,40,0.4111,groq_api
+nq-1017,openai/gpt-oss-120b,"Duty of care, breach of that duty, gross negligence, causation of death.","Duty of care, breach of that duty, gross negligence, causation of death.",,,53,0.2394,groq_api
+nq-229,openai/gpt-oss-120b,MercyMe,MercyMe,,,52,0.4544,groq_api
+nq-170,openai/gpt-oss-120b,1790,1790,,,37,0.1737,groq_api
+nq-2168,openai/gpt-oss-120b,Michael Cimino,Michael Cimino,,,104,0.5163,groq_api
+nq-2772,openai/gpt-oss-120b,April 2023,April 2023,,,42,0.4398,groq_api
+nq-2986,openai/gpt-oss-120b,March 2024,March 2024,,,63,0.4265,groq_api
+nq-1532,openai/gpt-oss-120b,International Orange,International Orange,,,21,0.5088,groq_api
+nq-1074,openai/gpt-oss-120b,Denali,Denali,,,22,0.3561,groq_api
+nq-410,openai/gpt-oss-120b,The Ramones,The Ramones,,,30,0.3653,groq_api
+nq-2342,openai/gpt-oss-120b,Michael Rosen,Michael Rosen,,,21,0.4416,groq_api
+nq-557,openai/gpt-oss-120b,Isabela Merced,Isabela Merced,,,97,0.585,groq_api
+nq-134,openai/gpt-oss-120b,2009,2009,,,26,0.1881,groq_api
+nq-3531,openai/gpt-oss-120b,1952,1952,,,26,0.215,groq_api
+nq-964,openai/gpt-oss-120b,Dome of the Rock,Dome of the Rock,,,26,0.2184,groq_api
+nq-179,openai/gpt-oss-120b,the cemetery,the cemetery,,,30,0.1789,groq_api
+nq-2127,openai/gpt-oss-120b,1975,1975,,,48,0.2873,groq_api
+nq-2519,openai/gpt-oss-120b,Speaker of the Lok Sabha,Speaker of the Lok Sabha,,,48,0.1893,groq_api
+nq-1320,openai/gpt-oss-120b,Uralic family.,Uralic family.,,,25,0.4873,groq_api
+nq-3433,openai/gpt-oss-120b,University of Michigan,University of Michigan,,,65,0.416,groq_api
+nq-51,openai/gpt-oss-120b,Aorta,Aorta,,,19,0.3257,groq_api
+nq-2155,openai/gpt-oss-120b,I don't know.,I don't know.,,,128,0.6109,groq_api
+nq-279,openai/gpt-oss-120b,,,,,128,0.3852,groq_api
+nq-1011,openai/gpt-oss-120b,Tom Cruise and Sean Penn,Tom Cruise and Sean Penn,,,29,0.4489,groq_api
+nq-1748,openai/gpt-oss-120b,2000,2000,,,24,0.4101,groq_api
+nq-1850,openai/gpt-oss-120b,In skeletal muscles throughout the body.,In skeletal muscles throughout the body.,,,28,0.1762,groq_api
+nq-3046,openai/gpt-oss-120b,I don't know.,I don't know.,,,73,0.4578,groq_api
+nq-940,openai/gpt-oss-120b,Latitude.,Latitude.,,,24,0.2642,groq_api
+nq-3557,openai/gpt-oss-120b,Spain,Spain,,,19,0.3376,groq_api
+nq-903,openai/gpt-oss-120b,"Tokyo, Delhi, Shanghai","Tokyo, Delhi, Shanghai",,,27,0.5985,groq_api
+nq-1392,openai/gpt-oss-120b,Thames Head → North Sea (Thames Estuary),Thames Head → North Sea (Thames Estuary),,,46,0.4835,groq_api
+nq-183,openai/gpt-oss-120b,"Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal and","Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal and",,,128,0.4363,groq_api
+nq-486,openai/gpt-oss-120b,Mirror Image,Mirror Image,,,24,0.3275,groq_api
+nq-139,openai/gpt-oss-120b,John DiMaggio,John DiMaggio,,,84,0.6148,groq_api
+nq-3168,openai/gpt-oss-120b,,,,,128,0.3806,groq_api
+nq-2246,openai/gpt-oss-120b,Mahendra Singh Dhoni,Mahendra Singh Dhoni,,,126,0.6569,groq_api
+nq-2486,openai/gpt-oss-120b,July 14 2017,July 14 2017,,,56,0.4017,groq_api
+nq-184,openai/gpt-oss-120b,I don't know.,I don't know.,,,126,0.5573,groq_api
+nq-3286,openai/gpt-oss-120b,Brittany Murphy,Brittany Murphy,,,37,0.2002,groq_api
+nq-2907,openai/gpt-oss-120b,"Off Flamborough Head, England.","Off Flamborough Head, England.",,,62,0.7466,groq_api
+nq-2801,openai/gpt-oss-120b,2024,2024,,,25,0.4003,groq_api
+nq-893,openai/gpt-oss-120b,Message,Message,,,26,0.1415,groq_api
+nq-1338,openai/gpt-oss-120b,Bill Belichick,Bill Belichick,,,25,0.1404,groq_api
+nq-2575,openai/gpt-oss-120b,Drought and poor farming practices.,Drought and poor farming practices.,,,30,0.9291,groq_api
+nq-802,openai/gpt-oss-120b,Kelly.,Kelly.,,,48,0.38,groq_api
+nq-3541,openai/gpt-oss-120b,Around 1940.,Around 1940.,,,27,0.4042,groq_api
+nq-3123,openai/gpt-oss-120b,Thousands per chromosome.,Thousands per chromosome.,,,44,0.4552,groq_api
+nq-2329,openai/gpt-oss-120b,Kamal Haasan,Kamal Haasan,,,117,0.6162,groq_api
+nq-351,openai/gpt-oss-120b,Rudolf Virchow,Rudolf Virchow,,,28,0.1731,groq_api
+nq-1760,openai/gpt-oss-120b,1964,1964,,,39,0.3571,groq_api
+nq-2461,openai/gpt-oss-120b,Rotation,Rotation,,,19,0.1842,groq_api
+nq-479,openai/gpt-oss-120b,,,,,128,0.6592,groq_api
+nq-3397,openai/gpt-oss-120b,Harlem River,Harlem River,,,22,0.1844,groq_api
+nq-2401,openai/gpt-oss-120b,Bingo!,Bingo!,,,30,0.3367,groq_api
+nq-2685,openai/gpt-oss-120b,12,12,,,33,0.1583,groq_api
+nq-291,openai/gpt-oss-120b,"Near Corinth, Greece.","Near Corinth, Greece.",,,37,0.3788,groq_api
+nq-897,openai/gpt-oss-120b,Members of the House of Representatives.,Members of the House of Representatives.,,,31,0.1804,groq_api
+nq-2463,openai/gpt-oss-120b,Dr. B. R. Ambedkar,Dr. B. R. Ambedkar,,,39,0.4297,groq_api
+nq-2922,openai/gpt-oss-120b,13,13,,,26,0.4032,groq_api
+nq-1510,openai/gpt-oss-120b,Malayalam,Malayalam,,,40,0.4709,groq_api
+nq-1298,openai/gpt-oss-120b,Martin Lawrence,Martin Lawrence,,,39,0.4598,groq_api
+nq-3032,openai/gpt-oss-120b,Dollree Mapp and the State of Ohio.,Dollree Mapp and the State of Ohio.,,,38,0.1986,groq_api
+nq-3037,openai/gpt-oss-120b,Shih Tzu / Bichon Frise / Maltese mix.,Shih Tzu / Bichon Frise / Maltese mix.,,,87,0.2947,groq_api
+nq-1729,openai/gpt-oss-120b,Atlantic Ocean,Atlantic Ocean,,,37,0.3592,groq_api
+nq-2153,openai/gpt-oss-120b,1952–1953,1952–1953,,,48,0.4505,groq_api
+nq-2937,openai/gpt-oss-120b,1969.,1969.,,,27,0.1472,groq_api
+nq-2525,openai/gpt-oss-120b,the Taj Mahal garden,the Taj Mahal garden,,,69,0.2335,groq_api
+nq-3232,openai/gpt-oss-120b,Dr. Atul Chandra Hazarika,Dr. Atul Chandra Hazarika,,,87,0.2981,groq_api
+nq-2570,openai/gpt-oss-120b,Michael Phelps,Michael Phelps,,,24,0.1441,groq_api
+nq-670,openai/gpt-oss-120b,"John F. Kennedy,","John F. Kennedy,",,,128,0.5631,groq_api
+nq-2348,openai/gpt-oss-120b,Asexual reproduction,Asexual reproduction,,,40,0.409,groq_api
+nq-299,openai/gpt-oss-120b,,,,,128,0.552,groq_api
+nq-1235,openai/gpt-oss-120b,2001,2001,,,42,0.2059,groq_api
+nq-1491,openai/gpt-oss-120b,Ukraine,Ukraine,,,16,0.1213,groq_api
+nq-2314,openai/gpt-oss-120b,"St. Augustine, Florida","St. Augustine, Florida",,,35,0.3215,groq_api
+nq-599,openai/gpt-oss-120b,I don't know.,I don't know.,,,31,0.428,groq_api
+nq-1423,openai/gpt-oss-120b,Ed Roland,Ed Roland,,,22,0.2581,groq_api
+nq-3235,openai/gpt-oss-120b,13,13,,,68,1.4154,groq_api
+nq-2584,openai/gpt-oss-120b,,,,,128,1.0132,groq_api
+nq-1647,openai/gpt-oss-120b,"≈4,700 sq ft","≈4,700 sq ft",,,39,0.2886,groq_api
+nq-2822,openai/gpt-oss-120b,127 pages,127 pages,,,29,0.2874,groq_api
+nq-1105,openai/gpt-oss-120b,Epinephrine (adrenaline),Epinephrine (adrenaline),,,33,0.4259,groq_api
+nq-3345,openai/gpt-oss-120b,Indo‑Pacific oceans.,Indo‑Pacific oceans.,,,32,0.1991,groq_api
+nq-52,openai/gpt-oss-120b,John McIntire,John McIntire,,,71,0.2364,groq_api
+nq-2194,openai/gpt-oss-120b,"Shawnee, Oklahoma.","Shawnee, Oklahoma.",,,35,0.1895,groq_api
+nq-2746,openai/gpt-oss-120b,"Mouth, gut, respiratory and genitourinary tracts; they protect mucosal surfaces from pathogens.","Mouth, gut, respiratory and genitourinary tracts; they protect mucosal surfaces from pathogens.",,,43,0.2388,groq_api
+nq-2715,openai/gpt-oss-120b,Antarctic Peninsula,Antarctic Peninsula,,,101,0.4493,groq_api
+nq-2644,openai/gpt-oss-120b,Maginot Line,Maginot Line,,,23,0.3981,groq_api
+nq-2902,openai/gpt-oss-120b,I don't know.,I don't know.,,,29,0.3706,groq_api
+nq-1937,openai/gpt-oss-120b,Early Dynastic Period.,Early Dynastic Period.,,,47,0.379,groq_api
+nq-3182,openai/gpt-oss-120b,Rockwell,Rockwell,,,44,0.3719,groq_api
+nq-3602,openai/gpt-oss-120b,Angel Island.,Angel Island.,,,28,0.4283,groq_api
+nq-2825,openai/gpt-oss-120b,I don't know.,I don't know.,,,80,0.3855,groq_api
+nq-358,openai/gpt-oss-120b,₱950 (regular processing),₱950 (regular processing),,,31,0.6948,groq_api
+nq-144,openai/gpt-oss-120b,Real Madrid,Real Madrid,,,27,0.4787,groq_api
+nq-322,openai/gpt-oss-120b,Hit Points,Hit Points,,,21,0.1371,groq_api
+nq-1483,openai/gpt-oss-120b,I don't know.,I don't know.,,,58,0.2893,groq_api
+nq-3384,openai/gpt-oss-120b,"Ontario, Canada","Ontario, Canada",,,88,0.5094,groq_api
+nq-76,openai/gpt-oss-120b,Patrick Swayze,Patrick Swayze,,,33,0.19,groq_api
+nq-3077,openai/gpt-oss-120b,2004,2004,,,22,0.1563,groq_api
+nq-544,openai/gpt-oss-120b,Disha Vakani,Disha Vakani,,,34,0.1887,groq_api
+nq-879,openai/gpt-oss-120b,I don't know.,I don't know.,,,31,0.1782,groq_api
+nq-17,openai/gpt-oss-120b,Anakin Skywalker,Anakin Skywalker,,,25,0.4711,groq_api
+nq-2230,openai/gpt-oss-120b,12.9 km,12.9 km,,,31,0.3476,groq_api
+nq-3330,openai/gpt-oss-120b,The Kids,The Kids,,,72,0.308,groq_api
+nq-1898,openai/gpt-oss-120b,On the tablet she holds.,On the tablet she holds.,,,48,1.0232,groq_api
+nq-2423,openai/gpt-oss-120b,Sarah Michelle Gellar,Sarah Michelle Gellar,,,27,0.8863,groq_api
+nq-925,openai/gpt-oss-120b,White Forest region.,White Forest region.,,,48,0.2043,groq_api
+nq-2954,openai/gpt-oss-120b,diatomic molecule,diatomic molecule,,,27,0.3409,groq_api
+nq-2273,openai/gpt-oss-120b,"Boutique hotel, resort hotel, conference hotel","Boutique hotel, resort hotel, conference hotel",,,39,0.6549,groq_api
+nq-2820,openai/gpt-oss-120b,23 episodes.,23 episodes.,,,28,0.4935,groq_api
+nq-3598,openai/gpt-oss-120b,Ernest Rutherford and James Chadwick,Ernest Rutherford and James Chadwick,,,99,0.4873,groq_api
+nq-289,openai/gpt-oss-120b,I don't know.,I don't know.,,,81,0.4359,groq_api
+nq-3194,openai/gpt-oss-120b,Beloved.,Beloved.,,,26,0.3519,groq_api
+nq-2095,openai/gpt-oss-120b,"In the series finale, “Finale.”","In the series finale, “Finale.”",,,67,0.4194,groq_api
+nq-621,openai/gpt-oss-120b,"Christopher Meloni, Mariska Hargitay, Ice T, Dann Florek, Richard Belzer, Stephanie March.","Christopher Meloni, Mariska Hargitay, Ice T, Dann Florek, Richard Belzer, Stephanie March.",,,66,0.4832,groq_api
+nq-2228,openai/gpt-oss-120b,Chrome 129.,Chrome 129.,,,35,0.352,groq_api
+nq-2996,openai/gpt-oss-120b,Catskill and Delaware watersheds.,Catskill and Delaware watersheds.,,,32,0.1941,groq_api
+nq-1927,openai/gpt-oss-120b,2015,2015,,,24,0.1965,groq_api
+nq-2606,openai/gpt-oss-120b,Neil Armstrong.,Neil Armstrong.,,,16,0.1518,groq_api
+nq-1725,openai/gpt-oss-120b,Processional Way,Processional Way,,,91,0.2715,groq_api
+nq-1289,openai/gpt-oss-120b,Al Green,Al Green,,,64,0.3524,groq_api
+nq-2586,openai/gpt-oss-120b,Kwasi Anin‑Yeboah,Kwasi Anin‑Yeboah,,,48,0.4517,groq_api
+nq-817,openai/gpt-oss-120b,5th,5th,,,22,0.4386,groq_api
+nq-602,openai/gpt-oss-120b,24 episodes.,24 episodes.,,,27,0.4106,groq_api
+nq-997,openai/gpt-oss-120b,Iowa.,Iowa.,,,45,0.3745,groq_api
+nq-3245,openai/gpt-oss-120b,The Chainsmokers,The Chainsmokers,,,102,0.6318,groq_api
+nq-2462,openai/gpt-oss-120b,I don't know.,I don't know.,,,45,0.3778,groq_api
+nq-3558,openai/gpt-oss-120b,Richard Keith,Richard Keith,,,24,0.1389,groq_api
+nq-2247,openai/gpt-oss-120b,"Dubai, United Arab Emirates","Dubai, United Arab Emirates",,,61,0.2642,groq_api
+nq-2602,openai/gpt-oss-120b,Munich,Munich,,,25,0.1653,groq_api
+nq-3247,openai/gpt-oss-120b,"Dodge City, Kansas.","Dodge City, Kansas.",,,28,0.6127,groq_api
+nq-1586,openai/gpt-oss-120b,Edward IV,Edward IV,,,48,0.3791,groq_api
+nq-438,openai/gpt-oss-120b,c. 957 BCE,c. 957 BCE,,,42,0.2079,groq_api
+nq-2196,openai/gpt-oss-120b,Lauren Tom,Lauren Tom,,,24,0.3259,groq_api
+nq-30,openai/gpt-oss-120b,2008,2008,,,25,0.3421,groq_api
+nq-203,openai/gpt-oss-120b,1902,1902,,,67,0.4879,groq_api
+nq-3430,openai/gpt-oss-120b,One.,One.,,,37,0.3619,groq_api
+nq-2464,openai/gpt-oss-120b,Taylor Momsen,Taylor Momsen,,,54,0.2339,groq_api
+nq-1071,openai/gpt-oss-120b,1960,1960,,,23,0.1351,groq_api
+nq-3125,openai/gpt-oss-120b,September 1 1939 – September 2 1945,September 1 1939 – September 2 1945,,,44,0.456,groq_api
+nq-807,openai/gpt-oss-120b,Ventris Gibson,Ventris Gibson,,,48,0.5008,groq_api
+nq-969,openai/gpt-oss-120b,Papai Noel,Papai Noel,,,47,0.3941,groq_api
+nq-2259,openai/gpt-oss-120b,the OASIS,the OASIS,,,26,0.2001,groq_api
+nq-461,openai/gpt-oss-120b,a young elephant,a young elephant,,,45,0.4484,groq_api
+nq-192,openai/gpt-oss-120b,I don't know.,I don't know.,,,20,0.144,groq_api
+nq-3394,openai/gpt-oss-120b,Padawan,Padawan,,,22,0.448,groq_api
+nq-1178,openai/gpt-oss-120b,The Beatles.,The Beatles.,,,21,0.1649,groq_api
+nq-2353,openai/gpt-oss-120b,Luther Ingram,Luther Ingram,,,46,0.2076,groq_api
+nq-2658,openai/gpt-oss-120b,I don't know.,I don't know.,,,82,0.2999,groq_api
+nq-166,openai/gpt-oss-120b,"March 8, 2018","March 8, 2018",,,36,0.4541,groq_api
+nq-3043,openai/gpt-oss-120b,I don't know.,I don't know.,,,59,0.224,groq_api
+nq-1653,openai/gpt-oss-120b,France,France,,,23,0.1275,groq_api
+nq-2057,openai/gpt-oss-120b,I don't know.,I don't know.,,,22,0.4294,groq_api
+nq-2686,openai/gpt-oss-120b,Honus Wagner,Honus Wagner,,,77,0.3027,groq_api
+nq-578,openai/gpt-oss-120b,Brenda.,Brenda.,,,51,0.2237,groq_api
+nq-1592,openai/gpt-oss-120b,electron shells,electron shells,,,27,0.4881,groq_api
+nq-3276,openai/gpt-oss-120b,For life.,For life.,,,25,0.3301,groq_api
+nq-1398,openai/gpt-oss-120b,1998,1998,,,27,0.4291,groq_api
+nq-2817,openai/gpt-oss-120b,Prince Albert,Prince Albert,,,26,0.1721,groq_api
+nq-3030,openai/gpt-oss-120b,,,,,128,0.3706,groq_api
+nq-194,openai/gpt-oss-120b,The Mavericks,The Mavericks,,,85,0.454,groq_api
+nq-2078,openai/gpt-oss-120b,Yul Brynner,Yul Brynner,,,49,0.3688,groq_api
+nq-1553,openai/gpt-oss-120b,Appointed by the governor and confirmed by the Texas Senate.,Appointed by the governor and confirmed by the Texas Senate.,,,34,0.3755,groq_api
+nq-3489,openai/gpt-oss-120b,I don't know.,I don't know.,,,77,0.4396,groq_api
+nq-2855,openai/gpt-oss-120b,373 K,373 K,,,33,0.353,groq_api
+nq-3265,openai/gpt-oss-120b,1994,1994,,,24,0.3276,groq_api
+nq-393,openai/gpt-oss-120b,Mitochondrial inner membrane.,Mitochondrial inner membrane.,,,32,0.4172,groq_api
+nq-2687,openai/gpt-oss-120b,Mercedes‑G Class,Mercedes‑G Class,,,24,0.3948,groq_api
+nq-1064,openai/gpt-oss-120b,,,,,128,0.3937,groq_api
+nq-3387,openai/gpt-oss-120b,First Tuesday after the first Monday in November of even-numbered years.,First Tuesday after the first Monday in November of even-numbered years.,,,49,0.2223,groq_api
+nq-2162,openai/gpt-oss-120b,Eukarya,Eukarya,,,23,0.4004,groq_api
+nq-1242,openai/gpt-oss-120b,Britain.,Britain.,,,23,0.1402,groq_api
+nq-1803,openai/gpt-oss-120b,I don't know.,I don't know.,,,59,0.2391,groq_api
+nq-2752,openai/gpt-oss-120b,Ecliptic,Ecliptic,,,26,0.7952,groq_api
