@@ -13,6 +13,7 @@ pyyaml>=6.0
 pyarrow>=14.0
 packaging>=23.0
 tqdm>=4.66
+groq>=0.15.0
 
 # Visualisation
 matplotlib>=3.7
