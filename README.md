@@ -31,14 +31,14 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 - **How often** open LLMs hallucinate on factual questions (hallucination rate).
 - **Why** they hallucinate, by grouping errors into a small hallucination taxonomy and relating them to question and entity properties (for example, how popular the entity in the question is).
 
-**Main contribution:** a reproducible, model-agnostic hallucination benchmark and error taxonomy. Any causal language model from the Hugging Face Hub can be evaluated by changing one line in `config.yaml`. Three LLMs that fit on a laptop were evaluated locally; results for much larger models (20B–280B parameters), which could not be run on the available hardware, are taken from published studies on the same datasets (Section 7).
+**Main contribution:** a reproducible, model-agnostic hallucination benchmark and error taxonomy. Any causal language model from the Hugging Face Hub can be evaluated by changing one line in `config.yaml`. Three LLMs that fit on a laptop were evaluated locally, and GPT-OSS-120B was evaluated through the Groq API; results for other larger models (20B-280B parameters) are taken from published studies on the same datasets (Section 7).
 
-**Key results (600 questions × 3 models):**
-- The models answered only **10.2%–17.0%** of the questions correctly and **hallucinated on 74.3%–89.7%** of them, while rarely saying "I don't know" (0.2%–13.3%).
-- **77%–81% of hallucinations are confident wrong entities** (e.g., *"The Fan was directed by David Fincher"* – the correct director is Otto Preminger).
-- **Relation type matters far more than entity popularity**: country/capital questions are the easiest, film director/producer/screenwriter questions are almost never answered correctly.
-- **Model confidence is a useful but partial signal**: token log-probability separates correct answers from hallucinations with AUROC 0.71–0.82.
-- The rule-based taxonomy agrees with reviewed labels in **88.3%** of a 60-answer sample (Cohen's κ = 0.61).
+**Key results (600 questions x 4 models):**
+- Lenient accuracy ranges from **10.2% to 37.3%**. GPT-OSS-120B has the highest accuracy, but still hallucinates on **48.5%** of all questions; across all four models, hallucination rates range from **48.5% to 89.7%**.
+- **72%-81% of hallucinations are wrong entity substitutions**, such as naming a plausible but incorrect person for a factual question.
+- GPT-OSS-120B is more accurate on the most popular PopQA entities (58.3%) than on the rarest (33.3%); its popularity correlation is positive but weak (Spearman rho = 0.165). The three local models show no statistically significant correlation in this sample.
+- **Model confidence is a useful but partial signal** for the three local models: token log-probability separates correct answers from hallucinations with AUROC 0.71-0.82. Groq does not provide the log probabilities used by this analysis.
+- The rule-based taxonomy agrees with reviewed labels in **88.3%** of a 60-answer sample (Cohen's kappa = 0.61).
 
 ## 2. Repository structure
 
@@ -192,6 +192,8 @@ flowchart LR
 | Confidence | Mean and minimum log-probability of the generated tokens | Used to test whether models "know when they don't know". |
 | Caching | One CSV per model in `results/tables/` | A finished model is never run twice. |
 
+**API comparison:** GPT-OSS-120B (`openai/gpt-oss-120b`) was run through Groq on the same 600 questions using the shared system prompt. Its responses are evaluated by the same scoring and taxonomy pipeline. It is a separate hosted model run, not a controlled size-only comparison with the local models.
+
 **Hardware constraint:** in half precision a model needs ≈2 bytes per parameter (7B ≈ 14 GB, 70B ≈ 140 GB). Larger open models exceeded the laptop's memory and proprietary models (GPT-4, Claude, …) cannot be downloaded, so they were not run; their published results are reported in Section 7. Evaluating a larger open model only requires changing the model name in `config.yaml` on a machine with enough memory.
 
 ### 5.3 Correctness scoring (`metrics.py`, notebook 03)
@@ -234,7 +236,7 @@ Each hallucination gets exactly one type, checked in this order:
 
 ## 6. Results and discussion
 
-All numbers below come from `results/tables/` and can be reproduced with notebooks 01–04.
+All numbers below come from `results/tables/` and can be reproduced with notebooks 01-04 and, for GPT-OSS-120B, the optional Groq API runner.
 
 ### 6.1 How often do the models hallucinate?
 
@@ -249,47 +251,51 @@ All numbers below come from `results/tables/` and can be reproduced with noteboo
 | SmolLM2-1.7B | PopQA | 13.0% | 13.0% | 79.7% | 7.3% | 86.0% |
 | | NQ-Open | 21.0% | 20.0% | 70.3% | 8.7% | 77.0% |
 | | **All** | **17.0%** | 16.5% | **75.0%** | 8.0% | 81.5% |
+| GPT-OSS-120B (Groq API) | PopQA | 37.3% | 37.3% | 44.3% | 18.3% | 54.3% |
+| | NQ-Open | 37.3% | 36.7% | 52.7% | 10.0% | 58.5% |
+| | **All** | **37.3%** | 37.0% | **48.5%** | 14.2% | 56.5% |
 
 ![Answer outcomes per model](results/figures/outcomes_by_model.png)
 
 **Discussion**
-- All models get **most questions wrong**. Accuracy grows with size (Qwen 0.5B → 1.5B) and is highest for SmolLM2-1.7B; NQ-Open is easier than PopQA for every model.
-- **Lenient vs strict scoring changes accuracy by ≤ 0.5 points** (7 of 1,800 answers). The high hallucination rate is therefore **not an artefact of strict scoring** – the models really invent answers.
-- **Abstention lowers the hallucination rate without adding knowledge:** Qwen2.5-1.5B hallucinates much less than Qwen2.5-0.5B mainly because it says "I don't know" more often (13.3% vs 0.2%), while its PopQA accuracy is identical (9.3%). Hallucination rate must always be read together with accuracy and abstention rate.
+- GPT-OSS-120B has the highest accuracy in this run (37.3%), about 20 percentage points above the best local model, SmolLM2-1.7B (17.0%). It still hallucinates on nearly half of all questions. This is an observed comparison between different model families and inference setups, so it does not isolate the effect of model size alone.
+- NQ-Open is easier than PopQA for the three local models; GPT-OSS-120B has the same lenient accuracy (37.3%) on both datasets, though its strict accuracy is slightly lower on NQ-Open.
+- Lenient vs strict scoring changes overall accuracy by at most 0.5 percentage points for these runs. The high hallucination rate is therefore not an artefact of strict scoring.
+- Abstention lowers the hallucination rate without adding knowledge. GPT-OSS-120B abstains on 14.2% of questions and hallucinates on 48.5%; always read hallucination rate together with accuracy and abstention.
 
 ### 6.2 Which kinds of hallucination occur?
 
-| Type (% of hallucinations) | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B |
-|---|---|---|---|
-| Entity substitution | 79.2 | 81.2 | 76.7 |
-| Numeric error | 11.7 | 11.2 | 11.8 |
-| Partial answer | 4.3 | 7.2 | 4.4 |
-| Verbose fabrication | 4.8 | 0.4 | 7.1 |
+| Type (% of hallucinations) | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B | GPT-OSS-120B (Groq API) |
+|---|---|---|---|---|
+| Entity substitution | 79.2 | 81.2 | 76.7 | 72.5 |
+| Numeric error | 11.7 | 11.2 | 11.8 | 14.4 |
+| Partial answer | 4.3 | 7.2 | 4.4 | 12.7 |
+| Verbose fabrication | 4.8 | 0.4 | 7.1 | 0.4 |
 
 ![Hallucination taxonomy per model](results/figures/taxonomy_by_model.png)
 
-**Discussion:** the dominant failure is a **short, confident, wrong entity of the right type** – the model knows a director is expected and names a famous director. Numeric errors are a stable ~11–12% for all models. Qwen2.5-1.5B almost never produces long fabrications because its answers are the shortest (4.3 tokens on average).
+**Discussion:** entity substitution is the largest hallucination category for every model, including GPT-OSS-120B. The API model has a larger share of partial answers (12.7%) than the local models (4.3%-7.2%). These percentages describe the composition of hallucinations, not the proportion of all questions.
 
 ### 6.3 Does entity popularity matter? (PopQA)
 
-| Bin | Monthly page views | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B |
-|---|---|---|---|---|
-| 1 (rarest) | 28–166 | 13.3% | 11.7% | 11.7% |
-| 2 | 174–510 | 8.3% | 10.0% | 10.0% |
-| 3 | 520–1,642 | 6.7% | 6.7% | 8.3% |
-| 4 | 1,714–8,236 | 5.0% | 1.7% | 11.7% |
-| 5 (most popular) | ≥ 9,285 | 13.3% | 16.7% | 23.3% |
+| Bin | Monthly page views | Qwen2.5-0.5B | Qwen2.5-1.5B | SmolLM2-1.7B | GPT-OSS-120B (Groq API) |
+|---|---|---|---|---|---|
+| 1 (rarest) | 28-166 | 13.3% | 11.7% | 11.7% | 33.3% |
+| 2 | 174-510 | 8.3% | 10.0% | 10.0% | 30.0% |
+| 3 | 520-1,642 | 6.7% | 6.7% | 8.3% | 31.7% |
+| 4 | 1,714-8,236 | 5.0% | 1.7% | 11.7% | 33.3% |
+| 5 (most popular) | >= 9,285 | 13.3% | 16.7% | 23.3% | 58.3% |
 
-*(values = accuracy)* Spearman correlation between page views and correctness: ρ = 0.105 (p = 0.069) for SmolLM2-1.7B, ρ = −0.002 and ρ = 0.018 for the Qwen models – **weak and not significant**.
+*(values = accuracy)* Spearman correlation between page views and correctness is weak and not significant for the local models: rho = 0.105 (p = 0.069) for SmolLM2-1.7B, rho = -0.002 (p = 0.972) for Qwen2.5-0.5B, and rho = 0.018 (p = 0.763) for Qwen2.5-1.5B. For GPT-OSS-120B, the correlation is positive but weak (rho = 0.165, p = 0.004; n = 300).
 
 ![Hallucination vs popularity](results/figures/hallucination_vs_popularity.png)
 
-**Discussion:** only the most popular entities are clearly easier; the rest of the popularity range is uniformly hard. Mallen et al. [1] found a strong popularity effect for larger models – a plausible explanation is that 0.5B–1.7B models memorise only the most frequently mentioned facts. The per-bin samples (60 questions) are small, so this should be confirmed with more data.
+**Discussion:** GPT-OSS-120B performs noticeably better on the most popular bin, but accuracy is similar across bins 1-4. The local models show no clear popularity trend in this 300-question sample. Each bin contains only 60 questions, so small percentage differences represent just a few answers and should be interpreted cautiously.
 
 ### 6.4 Which relation types are hardest? (PopQA)
-- **Easiest:** *country* (43.8%–68.8% accuracy) and *capital* (30.8%–46.2%).
-- **Hardest:** creators of works – *director* (0%–2.4%), *producer* (0%), *screenwriter* (0%–6.5%); also *father*/*mother*.
-- **Discussion:** relation type explains far more of the variation than popularity. For creator questions the models answer with a famous person from the right field (John Hughes, Martin Scorsese, J.K. Rowling…) – a typical entity-substitution pattern.
+- For the three local models, **country** (43.8%-68.8% accuracy) and **capital** (30.8%-46.2%) are among the easiest relations.
+- GPT-OSS-120B also performs best on **country** (87.5%) and **capital** (76.9%). Its lowest accuracy is on **producer** questions (9.8%), followed by screenwriter (16.1%).
+- **Discussion:** relation-level results vary substantially by model. The relation groups are small (6-41 questions each), so these percentages are descriptive and should not be treated as precise rankings.
 
 ### 6.5 Is confidence a hallucination signal?
 
@@ -301,7 +307,7 @@ All numbers below come from `results/tables/` and can be reproduced with noteboo
 
 ![Confidence distribution](results/figures/confidence_distribution.png)
 
-**Discussion:** hallucinations have lower confidence on average, so token probabilities could be used to flag uncertain answers or trigger retrieval. However, the distributions overlap strongly and many hallucinations are produced with high confidence, so confidence alone cannot prevent them.
+**Discussion:** for the three local models, hallucinations have lower confidence on average, so token probabilities could be used to flag uncertain answers or trigger retrieval. However, the distributions overlap strongly and many hallucinations are produced with high confidence, so confidence alone cannot prevent them. Groq does not expose the token log probabilities required for this analysis, so GPT-OSS-120B is not included.
 
 ### 6.6 Validation of the taxonomy
 The rules agree with the reviewed reference labels for **53 of 60** sampled hallucinations (**88.3%, Cohen's κ = 0.61** – substantial agreement). The 7 disagreements show three weaknesses of the rules:
@@ -315,18 +321,19 @@ The rules agree with the reviewed reference labels for **53 of 60** sampled hall
 | Qwen2.5-0.5B | Apple MPS | 0.043 | 7.5 |
 | Qwen2.5-1.5B | Apple MPS | 0.061 | 4.3 |
 | SmolLM2-1.7B | Apple MPS | 0.105 | 9.9 |
+| GPT-OSS-120B (Groq API) | Groq API | 0.388 | 51.1 |
 
-Batching, length sorting, half precision and caching keep the full experiment (1,800 answers) to a few minutes; scoring and analysis run in seconds.
+The API timing is the measured request time and excludes the 2.1-second spacing between requests. Completion-token counts include reasoning tokens, so they are not directly comparable with the local models' generated-answer token counts. Batching, length sorting, half precision and caching keep the local experiment (1,800 answers) to a few minutes; API generation takes longer because requests are rate limited.
 
 ### 6.8 Limitations
-- Only three models of ≤ 1.7B parameters were run (hardware limit); large-model numbers in Section 7 come from studies with different prompts and scoring.
+- Three small models were run locally; GPT-OSS-120B was accessed through Groq. The hosted API uses a different inference setup, exposes no log probabilities, and includes reasoning tokens in its completion-token usage, so speed, token counts and confidence are not directly comparable with local runs.
 - 600 questions, one prompt, greedy decoding.
 - Lexical matching cannot recognise all synonyms and paraphrases (slightly underestimates accuracy).
 - Taxonomy reference labels were LLM pre-labelled and reviewed by the authors, not created by independent annotators; the validation sample is small (60).
 
 ## 7. Comparison with larger models (published results)
 
-The models in this project (0.5B–1.7B parameters) were chosen because they run on a laptop. Much larger models cannot be run locally, so their results are taken from the literature below. **These numbers are reference points, not a direct ranking:** the published studies use different prompts (often few-shot examples), different answer scoring (usually strict exact match or an LLM grader) and, for the newest models, a different and harder dataset.
+The three local models in this project (0.5B-1.7B parameters) were chosen because they run on a laptop. GPT-OSS-120B was evaluated separately through Groq; results for the other larger models below are taken from the literature. **These numbers are reference points, not a direct ranking:** the published studies use different prompts (often few-shot examples), different answer scoring (usually strict exact match or an LLM grader) and, for the newest models, a different and harder dataset.
 
 ### 7.1 Same datasets (PopQA, NQ-Open)
 
