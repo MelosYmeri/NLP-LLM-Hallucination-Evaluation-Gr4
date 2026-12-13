@@ -60,6 +60,7 @@ Large Language Models (LLMs) often produce answers that sound fluent but are fac
 │   ├── metrics.py                   # exact match, token F1, contains match, abstention
 │   ├── taxonomy.py                  # hallucination categories + manual agreement check
 │   ├── analysis.py                  # result tables and plots
+│   ├── api_generation.py            # resumable generation through Groq API
 │   └── pipeline.py                  # end-to-end runner (command line)
 ├── tests/                           # Automated tests (pytest)
 ├── results/
@@ -112,6 +113,31 @@ python -m hallucination_eval.pipeline              # full run with config.yaml
 python -m hallucination_eval.pipeline --sample 20  # quick demo: 20 questions per dataset
 python -m hallucination_eval.pipeline --stage analyze  # only re-create tables and figures
 ```
+
+### Run a larger model through the Groq API
+
+The optional API runner evaluates the Groq-hosted `openai/gpt-oss-120b` model on the same processed question set. It reads `GROQ_API_KEY` from the environment and saves responses to `results/tables/generations_gpt-oss-120b.csv`. The API runner checkpoints every response and resumes an incomplete run; pass `--overwrite` to start it again from the beginning. API log probabilities are not available, so confidence analysis will not include this model.
+
+In PowerShell, from the repository root, install the dependencies and enter the API key without saving it in the source tree:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m pip install -e .
+$secureKey = Read-Host "Groq API key" -AsSecureString
+$env:GROQ_API_KEY = [System.Net.NetworkCredential]::new("", $secureKey).Password
+Remove-Variable secureKey
+```
+
+Create a Groq API key at [console.groq.com/keys](https://console.groq.com/keys). Then run the generation and evaluate/analyze all four models together:
+
+```powershell
+python -m hallucination_eval.api_generation
+python -m hallucination_eval.pipeline --stage evaluate --models Qwen/Qwen2.5-0.5B-Instruct Qwen/Qwen2.5-1.5B-Instruct HuggingFaceTB/SmolLM2-1.7B-Instruct openai/gpt-oss-120b
+python -m hallucination_eval.pipeline --stage analyze
+Remove-Item Env:GROQ_API_KEY
+```
+
+The evaluation and analysis commands overwrite the aggregate tables and figures in `results/`; the per-model generation CSVs remain available. The API runner allows at least 2.1 seconds between calls to stay below the currently published free-tier request rate. The completion-token count includes reasoning tokens and should not be compared directly with the local models' generated-answer token counts.
 
 ### Running the tests
 
