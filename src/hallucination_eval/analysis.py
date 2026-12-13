@@ -141,9 +141,7 @@ def save_tables(tables: Dict[str, pd.DataFrame], out_dir: Path) -> None:
         table.to_csv(out_dir / f"{name}.csv", index=False)
 
 
-# --------------------------------------------------------------------------- #
 # Plots
-# --------------------------------------------------------------------------- #
 def _short(model: str) -> str:
     return model_slug(model)
 

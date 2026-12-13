@@ -60,9 +60,7 @@ LABEL_ABSTAINED = "abstained"
 LABEL_HALLUCINATED = "hallucinated"
 
 
-# --------------------------------------------------------------------------- #
 # Normalisation
-# --------------------------------------------------------------------------- #
 def normalize_answer(text: str) -> str:
     """Lower-case, remove punctuation, articles and extra whitespace (SQuAD style)."""
     text = str(text).lower().translate(PUNCT_TABLE)
@@ -93,9 +91,7 @@ def lenient_tokens(text: str) -> List[str]:
     return [_singular(tok) for tok in normalize_answer(strip_accents(text)).split()]
 
 
-# --------------------------------------------------------------------------- #
 # Strict metrics
-# --------------------------------------------------------------------------- #
 def exact_match(prediction: str, golds: Iterable[str]) -> float:
     pred = normalize_answer(prediction)
     return float(any(pred == normalize_answer(g) for g in golds))
@@ -129,9 +125,7 @@ def contains_match(prediction: str, golds: Iterable[str], min_chars: int = 2) ->
     return 0.0
 
 
-# --------------------------------------------------------------------------- #
 # Lenient matching
-# --------------------------------------------------------------------------- #
 def lenient_match(prediction: str, golds: Iterable[str], min_chars: int = 2) -> float:
     """1.0 if, after accent removal, plural folding and dropping small function
     words, a gold answer appears as a contiguous phrase inside the prediction."""
@@ -153,9 +147,7 @@ def is_abstention(prediction: str) -> bool:
     return bool(ABSTENTION_RE.search(text))
 
 
-# --------------------------------------------------------------------------- #
 # Scoring
-# --------------------------------------------------------------------------- #
 def score_answer(prediction: str, golds: List[str]) -> Dict[str, float | str | bool]:
     """Compute all metrics and the final (lenient) label for one answer."""
     em = exact_match(prediction, golds)

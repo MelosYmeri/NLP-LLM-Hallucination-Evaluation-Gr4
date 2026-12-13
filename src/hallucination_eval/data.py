@@ -34,9 +34,7 @@ POPQA_FILE = "test.tsv"
 NQ_OPEN_FILE = "validation-00000-of-00001.parquet"
 
 
-# --------------------------------------------------------------------------- #
 # Helpers
-# --------------------------------------------------------------------------- #
 def parse_answer_list(value: Any) -> List[str]:
     """Turn a JSON string, list or single string into a clean list of answers."""
     if value is None or (isinstance(value, float) and np.isnan(value)):
@@ -60,9 +58,7 @@ def parse_answer_list(value: Any) -> List[str]:
     return answers
 
 
-# --------------------------------------------------------------------------- #
 # Converters from the raw Hugging Face format to the common schema
-# --------------------------------------------------------------------------- #
 def convert_popqa(raw: pd.DataFrame) -> pd.DataFrame:
     """Convert raw PopQA rows into the common schema."""
     df = pd.DataFrame(
@@ -93,9 +89,7 @@ def convert_nq_open(raw: pd.DataFrame) -> pd.DataFrame:
     return df[COLUMNS]
 
 
-# --------------------------------------------------------------------------- #
 # Reading the raw files from data/raw
-# --------------------------------------------------------------------------- #
 def read_popqa(raw_dir: Path) -> pd.DataFrame:
     """Read the original PopQA file (tab-separated)."""
     path = Path(raw_dir) / POPQA_FILE
@@ -123,9 +117,7 @@ def load_dataset_standardized(name: str, raw_dir: Path) -> pd.DataFrame:
     raise ValueError(f"Unknown dataset: {name}")
 
 
-# --------------------------------------------------------------------------- #
 # Cleaning and sampling
-# --------------------------------------------------------------------------- #
 def clean_questions(df: pd.DataFrame) -> pd.DataFrame:
     """Remove unusable rows: empty questions, no gold answers, duplicates."""
     df = df.copy()
@@ -180,9 +172,7 @@ def build_question_set(
     return pd.concat(parts, ignore_index=True)
 
 
-# --------------------------------------------------------------------------- #
 # Saving / loading the processed question set
-# --------------------------------------------------------------------------- #
 def save_questions(df: pd.DataFrame, path: Path) -> None:
     """Save questions to CSV (answer lists stored as JSON strings)."""
     out = df.copy()
